@@ -1,7 +1,20 @@
 {
-  "count": 91,
-  "updated": "2026-11-28",
+  "count": 92,
+  "updated": "2026-11-29",
   "items": [
+    {
+      "date": "2026-11-29",
+      "dir": "2026-11-29",
+      "title": "Targeting non-genomic androgen receptor signaling in androgenetic alopecia: from membrane receptors to hair follicle pathology",
+      "journal": "Frontiers in cell and developmental biology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101272/",
+      "hook_accent": "남성형 탈모",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-11-29/paper_card.png",
+      "pptx": "2026-11-29/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-11-28",
       "dir": "2026-11-28",

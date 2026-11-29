@@ -1,0 +1,43 @@
+[훅] 남성형 탈모 오늘 나온 최신 연구를 정리했습니다
+
+[논문 정보]
+제목: Targeting non-genomic androgen receptor signaling in androgenetic alopecia: from membrane receptors to hair follicle pathology
+저널: Frontiers in cell and developmental biology
+저자: Huang L, Xu Y, Dai X 외
+발행: 2026
+원문: https://pubmed.ncbi.nlm.nih.gov/43101272/
+
+[한눈에 보기]
+- Androgenetic alopecia (AGA) is a common, progressive form of hair loss with a strong genetic basis, and the androgen receptor (AR) acts as its principal androgen-specific effector.
+- In addition to the classical genomic action of nuclear AR, androgens exert rapid non-genomic effects.
+- Local androgen metabolism further shapes these responses: 5α-reductase generates the more potent dihydrotestosterone (DHT), whereas aldo-keto reductase family 1 member C (AKR1C) enzymes inactivate DHT, and individual mAR subtypes differ in ligand preference.
+
+[상세 내용] (논문 전문 5개 섹션에서 발췌)
+
+◆ 그 밖의 내용 — The current status of AGA research
+  · Additionally, the occurrence of androgenetic alopecia is also associated with age, hormonal changes, environmental factors, and lifestyle (Ho et al., 2023; Kaliyadan et al., 2013; Lolli et al., 2017; Heilmann‐Heimbach et al., 2016; Liu et al., 2024; Hamilton, 1942; Liu et al., 2025).
+  · This controversy, along with the requirement for continuous administration to maintain efficacy, highlights the need for alternative or adjunctive therapeutic strategies that bypass genomic AR signal-ing (Gupta et al., 2021; Rossi et al., 2012; Dhurat et al., 2020).
+
+◆ 그 밖의 내용 — The pathogenesis of AGA and androgen receptors
+  · These processes include the devel-opment of male reproductive organs, the formation of sexual characteristics, and the growth of bones and muscles (Perusquía, 2022; Arnal et al., 2023; Thomas, 2019).
+
+◆ 그 밖의 내용 — Genomic and non-genomic actions of AGA on the androgen receptor
+  · In hair follicle stem cells, Ras signaling acti-vates ERK through MEK and interacts with other pathways such as PI3K/Akt.Affecting hair follicle development and regeneration (Wang X. et al., 2022; Bai et al., 2017) Studies in non-hair cell systems (e.g., neuronal and cancer cell lines) have suggested that androgens can activate the Ras-MAPK pathway through membrane receptors (Michels and Hoppe, 2008; Raji et al., 2023); however, direct evidence in human scalp hair follicles or dermal papilla cells remains limited.
+
+◆ 결론 — Summary
+  · Compared to genomic effects, non-genomic effects involve cellular responses triggered directly by hormones binding to their membrane receptors, bypassing DNA transcription (Holick et al., 2023).
+  · Through the classical pathway of androgens crossing the plasma membrane and binding to AR, or via mechanisms independent of nuclear receptor lig-and-dependent transactivation functions, we comprehensively examined downstream pathways and alterations in downstream factors triggered by membrane androgen re-ceptor activation.
+  · We found these downstream factors are associated with hair follicle damage, inflammatory responses during AGA development, oxidative stress-related pathways, calcium ion (Ca2+) pathways, Ras-Raf-Mek-ERK signaling pathways, and PI3K-Akt-mTOR signaling pathways.
+
+◆ 고찰 — Discussion
+  · Given the extensive crosstalk between genomic and non-genomic AR signaling (Zarif et al., 2015), it is essential to employ experimental strategies that can effectively discriminate between these two modes of action.
+  · First, the temporal kinetics of signaling provide a primary discriminator: genomic effects typically manifest over hours to days, whereas non-genomic effects occur within seconds to minutes (Foradori et al., 2008).
+  · Second, transcription/translation inhibitors such as actinomycin D and cyclo-heximide can block genomic responses while preserving non-genomic signals (Ying et al., 2012).
+  · Third, membrane-impermeable androgen conjugates (e.g., testosterone conjugated to bovine serum albumin, T-BSA) selectively activate membrane-associated AR without entering the nucleus, enabling specific assessment of non-genomic effects (Kampa et al., 2002).
+
+[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
+
+------------------------------------------------------------
+※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).
+   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.
+   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.
