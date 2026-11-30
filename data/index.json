@@ -1,7 +1,20 @@
 {
-  "count": 92,
-  "updated": "2026-11-29",
+  "count": 93,
+  "updated": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "dir": "2026-11-30",
+      "title": "Baseline anti-gliadin antibody positivity and 24-week response to ritlecitinib in moderate-to-severe alopecia areata: A retrospective cohort study",
+      "journal": "Journal of the American Academy of Dermatology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098298/",
+      "hook_accent": "95%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-11-30/paper_card.png",
+      "pptx": "2026-11-30/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-11-29",
       "dir": "2026-11-29",
