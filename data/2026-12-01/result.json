@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-01",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43111477",
+    "title": "Understanding Social Drivers of Health and Healthcare Access Among a Diverse Population with Alopecia Areata: A Cross-Sectional, Web-Based Survey",
+    "journal": "Dermatology and therapy",
+    "pub_date": "2026 Nov 30",
+    "authors": [
+      "Heath CR",
+      "Anderson L",
+      "Damani S"
+    ],
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111477/",
+    "id": "pmid:43111477",
+    "abstract": "Introduction: This study assessed quality-of-life impacts, social drivers of health, and healthcare access and utilization among adults with alopecia areata (AA) from diverse racial and ethnic backgrounds. Methods: An online cross-sectional survey was conducted among US adults with self-reported AA (September-December 2023). Participants were recruited through the National Alopecia Areata Foundation (patient advocacy group) and AmeriSpeak (US national sample panel). Descriptive data were collected using patient-reported outcome measures. Results: A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%). Ethnicity also varied (Hispanic/Latino, n = 12; 7.7%). Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%). Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it \"very important\" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs. Across all races, 60.3% of participants reported that their HCP never or only sometimes asked about their opinions or beliefs about medical care or treatment. Additionally, 38.6% of participants reported taking ≥ 2 months to schedule an appointment from the time they contacted their provider's office. Conclusions: These findings of healthcare experiences among individuals with AA from diverse backgrounds emphasize the burden of AA from various perspectives across racial and ethnic groups. Social drivers of health and barriers to healthcare utilization reported here highlight the importance of integrating social services and care coordination within clinical practice."
+  },
+  "script": {
+    "hook": "84% 이 숫자, 탈모 연구가 새로 내놨습니다",
+    "hook_accent": "84%",
+    "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+    "intro": "《Dermatology and therapy》 - Understanding Social Drivers of Health and Healthcare Access Among a Diverse Population with Alopecia Areata: A Cross-Sectional, Web-Based Survey",
+    "highlights": [
+      "Results: A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).",
+      "Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).",
+      "Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it \"very important\" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Introduction",
+        "kind": "intro",
+        "sentences": [
+          "This study assessed quality-of-life impacts, social drivers of health, and healthcare access and utilization among adults with alopecia areata (AA) from diverse racial and ethnic backgrounds."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods",
+        "kind": "methods",
+        "sentences": [
+          "An online cross-sectional survey was conducted among US adults with self-reported AA (September-December 2023).",
+          "Participants were recruited through the National Alopecia Areata Foundation (patient advocacy group) and AmeriSpeak (US national sample panel).",
+          "Descriptive data were collected using patient-reported outcome measures."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
+        "sentences": [
+          "A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).",
+          "Ethnicity also varied (Hispanic/Latino, n = 12; 7.7%).",
+          "Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).",
+          "Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it \"very important\" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs.",
+          "Across all races, 60.3% of participants reported that their HCP never or only sometimes asked about their opinions or beliefs about medical care or treatment.",
+          "Additionally, 38.6% of participants reported taking ≥ 2 months to schedule an appointment from the time they contacted their provider's office."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusions",
+        "kind": "conclusion",
+        "sentences": [
+          "These findings of healthcare experiences among individuals with AA from diverse backgrounds emphasize the burden of AA from various perspectives across racial and ethnic groups.",
+          "Social drivers of health and barriers to healthcare utilization reported here highlight the importance of integrating social services and care coordination within clinical practice."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 84% 이 숫자, 탈모 연구가 새로 내놨습니다\n\n[논문 정보]\n제목: Understanding Social Drivers of Health and Healthcare Access Among a Diverse Population with Alopecia Areata: A Cross-Sectional, Web-Based Survey\n저널: Dermatology and therapy\n저자: Heath CR, Anderson L, Damani S 외\n발행: 2026 Nov 30\n원문: https://pubmed.ncbi.nlm.nih.gov/43111477/\n\n[한눈에 보기]\n- Results: A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).\n- Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).\n- Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it \"very important\" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs.\n\n[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Introduction\n  · This study assessed quality-of-life impacts, social drivers of health, and healthcare access and utilization among adults with alopecia areata (AA) from diverse racial and ethnic backgrounds.\n\n◆ 연구 방법 — Methods\n  · An online cross-sectional survey was conducted among US adults with self-reported AA (September-December 2023).\n  · Participants were recruited through the National Alopecia Areata Foundation (patient advocacy group) and AmeriSpeak (US national sample panel).\n  · Descriptive data were collected using patient-reported outcome measures.\n\n◆ 주요 결과 — Results\n  · A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).\n  · Ethnicity also varied (Hispanic/Latino, n = 12; 7.7%).\n  · Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).\n  · Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it \"very important\" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs.\n  · Across all races, 60.3% of participants reported that their HCP never or only sometimes asked about their opinions or beliefs about medical care or treatment.\n  · Additionally, 38.6% of participants reported taking ≥ 2 months to schedule an appointment from the time they contacted their provider's office.\n\n◆ 결론 — Conclusions\n  · These findings of healthcare experiences among individuals with AA from diverse backgrounds emphasize the burden of AA from various perspectives across racial and ethnic groups.\n  · Social drivers of health and barriers to healthcare utilization reported here highlight the importance of integrating social services and care coordination within clinical practice.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43111477/",
+    "reference_title": "Understanding Social Drivers of Health and Healthcare Access Among a Diverse Population with Alopecia Areata: A Cross-Sectional, Web-Based Survey",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}

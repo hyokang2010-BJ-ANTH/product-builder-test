@@ -1,7 +1,20 @@
 {
-  "count": 93,
-  "updated": "2026-11-30",
+  "count": 94,
+  "updated": "2026-12-01",
   "items": [
+    {
+      "date": "2026-12-01",
+      "dir": "2026-12-01",
+      "title": "Understanding Social Drivers of Health and Healthcare Access Among a Diverse Population with Alopecia Areata: A Cross-Sectional, Web-Based Survey",
+      "journal": "Dermatology and therapy",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111477/",
+      "hook_accent": "84%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-01/paper_card.png",
+      "pptx": "2026-12-01/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-11-30",
       "dir": "2026-11-30",

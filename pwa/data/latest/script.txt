@@ -1,40 +1,38 @@
-[훅] 95% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 84% 이 숫자, 탈모 연구가 새로 내놨습니다
 
 [논문 정보]
-제목: Baseline anti-gliadin antibody positivity and 24-week response to ritlecitinib in moderate-to-severe alopecia areata: A retrospective cohort study
-저널: Journal of the American Academy of Dermatology
-저자: Xu M, Ding W, Lin T 외
-발행: 2026 Nov 26
-원문: https://pubmed.ncbi.nlm.nih.gov/43098298/
+제목: Understanding Social Drivers of Health and Healthcare Access Among a Diverse Population with Alopecia Areata: A Cross-Sectional, Web-Based Survey
+저널: Dermatology and therapy
+저자: Heath CR, Anderson L, Damani S 외
+발행: 2026 Nov 30
+원문: https://pubmed.ncbi.nlm.nih.gov/43111477/
 
 [한눈에 보기]
-- Outcomes were a ≥75% improvement in Severity of Alopecia Tool (SALT) score relative to baseline (SALT75) and SALT ≤20 at week 24.
-- At week 24, SALT75 rates were 60.7% versus 34.6%, and SALT ≤20 rates were 71.4% versus 50.0%, in AGA-positive versus AGA-negative patients.
-- Adjusted odds ratios were 4.82 (95% CI, 1.42-16.32) and 6.73 (95% CI, 1.24-36.54), respectively.
+- Results: A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).
+- Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).
+- Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it "very important" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs.
 
-[상세 내용] (초록 5개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 배경 — Background
-  · Pretreatment markers of response to ritlecitinib in alopecia areata (AA) remain limited.
-
-◆ 배경 — Objective
-  · To evaluate whether baseline anti-gliadin antibody (AGA) positivity is associated with week-24 response to ritlecitinib.
+◆ 배경 — Introduction
+  · This study assessed quality-of-life impacts, social drivers of health, and healthcare access and utilization among adults with alopecia areata (AA) from diverse racial and ethnic backgrounds.
 
 ◆ 연구 방법 — Methods
-  · This retrospective cohort included 80 patients with moderate-to-severe AA treated with ritlecitinib 50 mg daily.
-  · Outcomes were a ≥75% improvement in Severity of Alopecia Tool (SALT) score relative to baseline (SALT75) and SALT ≤20 at week 24.
-  · Associations were assessed using logistic regression with adjustment for clinical factors.
-  · Baseline serum protein profiles were compared between AGA-positive and AGA-negative patients.
+  · An online cross-sectional survey was conducted among US adults with self-reported AA (September-December 2023).
+  · Participants were recruited through the National Alopecia Areata Foundation (patient advocacy group) and AmeriSpeak (US national sample panel).
+  · Descriptive data were collected using patient-reported outcome measures.
 
 ◆ 주요 결과 — Results
-  · Of the 80 patients, 28 (35.0%) were AGA positive.
-  · At week 24, SALT75 rates were 60.7% versus 34.6%, and SALT ≤20 rates were 71.4% versus 50.0%, in AGA-positive versus AGA-negative patients.
-  · Adjusted odds ratios were 4.82 (95% CI, 1.42-16.32) and 6.73 (95% CI, 1.24-36.54), respectively.
-  · Among 44 patients with baseline proteomic data, no protein remained significant after correction for multiple testing.
-  · Limitations: Retrospective, single-center design and modest sample size.
+  · A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).
+  · Ethnicity also varied (Hispanic/Latino, n = 12; 7.7%).
+  · Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).
+  · Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it "very important" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs.
+  · Across all races, 60.3% of participants reported that their HCP never or only sometimes asked about their opinions or beliefs about medical care or treatment.
+  · Additionally, 38.6% of participants reported taking ≥ 2 months to schedule an appointment from the time they contacted their provider's office.
 
-◆ 결론 — Conclusion
-  · Pretreatment AGA positivity was associated with better week-24 response to ritlecitinib after adjustment for clinical factors.
+◆ 결론 — Conclusions
+  · These findings of healthcare experiences among individuals with AA from diverse backgrounds emphasize the burden of AA from various perspectives across racial and ethnic groups.
+  · Social drivers of health and barriers to healthcare utilization reported here highlight the importance of integrating social services and care coordination within clinical practice.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
