@@ -1,38 +1,43 @@
-[훅] 84% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 남성형 탈모 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Understanding Social Drivers of Health and Healthcare Access Among a Diverse Population with Alopecia Areata: A Cross-Sectional, Web-Based Survey
-저널: Dermatology and therapy
-저자: Heath CR, Anderson L, Damani S 외
-발행: 2026 Nov 30
-원문: https://pubmed.ncbi.nlm.nih.gov/43111477/
+제목: Integrated Multi-Omics Profiling of Androgenetic Alopecia with Spleen-Deficiency Syndrome Identifies Molecular Associations and Candidate Biomarkers
+저널: International journal of general medicine
+저자: Peng L, Xiao C, Wu Y 외
+발행: 2026
+원문: https://pubmed.ncbi.nlm.nih.gov/43121575/
 
 [한눈에 보기]
-- Results: A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).
-- Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).
-- Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it "very important" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs.
+- Differentially expressed genes (DEGs) were defined by |log2 fold change (FC)|≥1 and FDR<0.05; differentially expressed proteins (DEPs) by FC≥1.5 or ≤0.667 and P≤0.05; and differentially expressed metabolites (DEMs) by VIP>1 and P<0.05.
+- OXTR was higher in ASD than in ANSD and HC (93.60±41.55 vs 34.73±5.01 and 34.44±3.31 pg/mL; both adjusted P<0.001).
+- PLA2G4A was also higher (34.93±21.19 vs 13.50±1.17 μg/L, adjusted P<0.001; vs 14.71±1.54 μg/L, adjusted P<0.01), whereas EEF2 was lower (208.75±24.81 vs 377.73±99.05 and 344.12±126.58 pg/mL; both adjusted P<0.001).
 
-[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (논문 전문 4개 섹션에서 발췌)
 
 ◆ 배경 — Introduction
-  · This study assessed quality-of-life impacts, social drivers of health, and healthcare access and utilization among adults with alopecia areata (AA) from diverse racial and ethnic backgrounds.
+  · Androgenetic alopecia (AGA), commonly known as male- and female-pattern hair loss, is the most prevalent form of hair loss, affecting up to 80% of men and 50% of women over their lifetimes.1,2 The condition is characterized by a progressive miniaturization of hair follicles, leading to thinning of the scalp hair and, ultimately, to varying degrees of baldness.3 Beyond its aesthetic implications, AGA significantly impacts quality of life, often contributing to psychological distress, reduced self-esteem, and social anxiety.4 The pathogenesis of AGA is multifactorial, involving genetic predisposition, hormonal influences, and environmental factors.5 Genome-wide association studies have further expanded our understanding of the genetic architecture of AGA, implicating genes involved in androgen metabolism, Wnt signaling, and extracellular matrix remodeling.6,7 However, the precise molecular mechanisms by which these genetic variants contribute to follicular miniaturization remain incompletely understood.
+  · Traditional Chinese Medicine (TCM) offers a symptom-based framework for classifying systemic variation in AGA.
+  · Omics studies of AGA have identified transcriptional, proteomic and metabolomic changes in scalp tissue, dermal papilla cells and serum, but most studies have analyzed individual molecular layers or compared AGA with controls without phenotypic stratification.10–12 Integrating multiple omics layers can reveal coordinated molecular programs that are not apparent from single-platform analyses.11 Our study applies transcriptomic, proteomic and metabolomic profiling to the same clinically defined ASD, ANSD and HC groups and links these layers through matched cross-omics correlations and network centrality.
 
 ◆ 연구 방법 — Methods
-  · An online cross-sectional survey was conducted among US adults with self-reported AA (September-December 2023).
-  · Participants were recruited through the National Alopecia Areata Foundation (patient advocacy group) and AmeriSpeak (US national sample panel).
-  · Descriptive data were collected using patient-reported outcome measures.
+  · Transcriptomic quality control retained 27 ASD, 12 ANSD and 25 HC samples; proteomic and metabolomic analyses included all 30 ASD, 14 ANSD and 30 HC samples.
+  · A 200-μL aliquot of supernatant was held at −20°C for 30 min and centrifuged at 12,000 rpm for 3 min at 4°C; 180 μL was transferred for analysis.
+  · At α=0.05 and 80% power, the minimum detectable standardized effect size was d=0.93 for a comparison of 14 versus 30 participants and d=1.10 for a comparison of 14 versus 14 participants.
 
 ◆ 주요 결과 — Results
-  · A total of 156 participants with AA completed the survey (mean [SD] age, 48.6 [15.6] years; 84.0% female), representing various races: white (n = 102; 65.4%), Black/African American (n = 34; 21.8%), Asian (n = 5; 3.2%), American Indian/Alaska Native (n = 1; 0.6%), Native Hawaiian/other Pacific Islander (n = 1; 0.6%), and ≥ 2 races (n = 13; 8.3%).
-  · Ethnicity also varied (Hispanic/Latino, n = 12; 7.7%).
-  · Most participants reported hair loss affecting ≥ 50% of the scalp (64.1%) and eyebrow or eyelash involvement (69.2%).
-  · Overall, 50% (17/34) and 40% (2/5) of Black/African American and Asian participants, respectively, considered it "very important" to see a healthcare provider (HCP) with cultural similarities, and many participants across races delayed and/or avoided AA care due to race, language, or cultural differences with their HCPs.
-  · Across all races, 60.3% of participants reported that their HCP never or only sometimes asked about their opinions or beliefs about medical care or treatment.
-  · Additionally, 38.6% of participants reported taking ≥ 2 months to schedule an appointment from the time they contacted their provider's office.
+  · Age Was Compared Using the Kruskal–Wallis Test, and Gender Was Compared Using the Chi-Square TestAlopecia PatientsHealthy Control (n=30)P ValueSpleen-Deficiency Syndrome (n=30)Non- Spleen-Deficiency Syndrome (n=14)Age (year)31.8±8.2929.57±7.7433.6±8.240.308Gender (female%)16(53.3%)9(64.3%)21(70%)0.406Abbreviations: ASD, androgenetic alopecia with spleen-deficiency syndrome; ANSD, androgenetic alopecia without spleen-deficiency syndrome; HC, healthy controls; SD, standard deviation.
+  · ASD-versus-HC identified 515 DEGs (320 upregulated and 195 downregulated), ANSD-versus-HC identified 704 (615 upregulated and 89 downregulated), and ASD-versus-ANSD identified 316 (22 upregulated and 294 downregulated) (Figure 1A and B).
+  · Values shown above bars: AGA-versus-HC up 225 and down 526; ASD-versus-HC up 320 and down 195; ANSD-versus-HC up 615 and down 89; ASD-versus-ANSD up 22 and down 294.
+  · ASD-versus-HC identified 726 DEPs (106 upregulated and 620 downregulated), ANSD-versus-HC identified 851 (21 upregulated and 830 downregulated), and ASD-versus-ANSD identified 135 (110 upregulated and 25 downregulated) (Figure 2A and B).
+  · OXTR was higher in ASD (93.60±41.55 pg/mL) than in ANSD (34.73±5.01 pg/mL; Bonferroni-adjusted P<0.001) and HC (34.44±3.31 pg/mL; adjusted P<0.001).
+  · PLA2G4A was also higher in ASD (34.93±21.19 μg/L) than in ANSD (13.50±1.17 μg/L; adjusted P<0.001) and HC (14.71±1.54 μg/L; adjusted P<0.01).
+  · EEF2 was lower in ASD (208.75±24.81 pg/mL) than in ANSD (377.73±99.05 pg/mL; adjusted P<0.001) and HC (344.12±126.58 pg/mL; adjusted P<0.001).
 
-◆ 결론 — Conclusions
-  · These findings of healthcare experiences among individuals with AA from diverse backgrounds emphasize the burden of AA from various perspectives across racial and ethnic groups.
-  · Social drivers of health and barriers to healthcare utilization reported here highlight the importance of integrating social services and care coordination within clinical practice.
+◆ 고찰 — Discussion
+  · NETs release DNA, histones and neutrophil granule proteins into the extracellular space and can amplify local inflammatory signaling.13,14 NETs can also promote Th17 responses, providing a mechanistic link between neutrophil activation and IL-17 production.15 TNF and IL-17 further reinforce inflammatory circuits by stimulating chemokine production and leukocyte recruitment, and dysregulation of these cytokine pathways has been reported across inflammatory hair and skin disorders.16–18 In ASD, concurrent enrichment of NET-, TNF-, IL-17- and chemokine-related programs therefore points to an interconnected inflammatory state rather than isolated pathway changes.
+  · Amino-acid pathways supply substrates for protein synthesis and intermediary metabolism, purine metabolism reflects nucleotide turnover and cellular energetic demand, and glycolytic/HIF-1 programs regulate ATP production under changing oxygen and nutrient conditions.19,20,24,25 Their joint alteration suggests that SD in AGA may involve a broader disturbance in substrate utilization and cellular energy regulation rather than a single isolated metabolic defect.
+  · Androgen signaling is prominent in male-pattern hair loss, whereas estrogen-responsive Wnt and gap-junction pathways contribute to female-pattern susceptibility.1,32–34 Serum lipidomic, scalp proteomic and genetic studies have also identified sex-specific molecular profiles in AGA.10,12,33 We did not estimate sex-stratified omics contrasts, and these findings should be tested in cohorts with adequate representation of both sexes.
+  · A greater burden of gastrointestinal and constitutional SD manifestations may coincide with progressively impaired nutrient availability and systemic energy handling.8,9 AGA itself is associated with dyslipidemia, glycemic abnormalities and other components of metabolic syndrome, while metabolic measures have also been linked with AGA grade and early-onset phenotypes.35–38 A meta-analysis of 19 studies found a higher prevalence of metabolic syndrome in AGA and less favorable profiles of body mass index, waist circumference, fasting glucose, blood lipids and blood pressure.39 At the follicular level, impaired glycolysis, reduced ATP production and mitochondrial dysfunction can compromise dermal papilla activity and hair-follicle stem-cell activation.21,22,40 Together, these observations suggest a continuum in which increasing SD burden may accompany greater systemic metabolic dysregulation, while the same disturbance in glucose, lipid and energy metabolism can create a less favorable metabolic environment for follicular growth and may accompany more advanced AGA.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
