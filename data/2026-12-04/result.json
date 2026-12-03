@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-04",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43129863",
+    "title": "Oral janus kinase inhibitors in severe alopecia areata: response trajectories across trials",
+    "journal": "Expert opinion on pharmacotherapy",
+    "pub_date": "2026 Dec 3",
+    "authors": [
+      "Gallo G",
+      "Quaglino P",
+      "Ribero S"
+    ],
+    "pubtypes": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129863/",
+    "id": "pmid:43129863",
+    "abstract": "Introduction: Oral Janus kinase (JAK) inhibitors have expanded treatment options for severe alopecia areata (AA), but response timing and durability vary, and randomized head-to-head evidence is lacking. Areas covered: This narrative review evaluates baricitinib, ritlecitinib, upadacitinib and deuruxolitinib using targeted PubMed searches (January 2020-October 2026), citation tracking and regulatory sources. In BRAVE-AA1/2, Severity of Alopecia Tool (SALT) ≤20 responses with baricitinib 4 mg increased from 28.4-30.6% at Week 24 to 36.8-40.9% at Week 52; withdrawal frequently resulted in loss of benefit. With ritlecitinib 50 mg, SALT ≤ 20 increased from 23.0% at Week 24 to approximately 43% at Week 48, including delayed responders. At Week 24, UP-AA1/2 reported SALT ≤ 20 in 44.6-45.2% and 54.3-55.0% with upadacitinib 15 and 30 mg, respectively; THRIVE-AA1/2 reported 29.6-33.0% with deuruxolitinib 8 mg twice daily. Facial-hair and patient-reported outcomes are also considered. Expert opinion: These findings do not establish relative efficacy: baseline severity, episode duration, endpoint hierarchy and missing-data methods differ across programmes. Ongoing regrowth despite SALT > 20 at Week 24 may justify reassessment rather than automatic discontinuation, where product-specific guidance permits. Decisions should integrate response trajectories, eyebrow/eyelash recovery, patient-reported benefit and safety."
+  },
+  "script": {
+    "hook": "55% 이 숫자, 탈모 연구가 새로 내놨습니다",
+    "hook_accent": "55%",
+    "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+    "intro": "《Expert opinion on pharmacotherapy》 - Oral janus kinase inhibitors in severe alopecia areata: response trajectories across trials",
+    "highlights": [
+      "In BRAVE-AA1/2, Severity of Alopecia Tool (SALT) ≤20 responses with baricitinib 4 mg increased from 28.4-30.6% at Week 24 to 36.8-40.9% at Week 52; withdrawal frequently resulted in loss of benefit.",
+      "With ritlecitinib 50 mg, SALT ≤ 20 increased from 23.0% at Week 24 to approximately 43% at Week 48, including delayed responders.",
+      "At Week 24, UP-AA1/2 reported SALT ≤ 20 in 44.6-45.2% and 54.3-55.0% with upadacitinib 15 and 30 mg, respectively; THRIVE-AA1/2 reported 29.6-33.0% with deuruxolitinib 8 mg twice daily."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Background (자동 구분)",
+        "kind": "intro",
+        "sentences": [
+          "Introduction: Oral Janus kinase (JAK) inhibitors have expanded treatment options for severe alopecia areata (AA), but response timing and durability vary, and randomized head-to-head evidence is lacking."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods (자동 구분)",
+        "kind": "methods",
+        "sentences": [
+          "Areas covered: This narrative review evaluates baricitinib, ritlecitinib, upadacitinib and deuruxolitinib using targeted PubMed searches (January 2020-October 2026), citation tracking and regulatory sources."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results (자동 구분)",
+        "kind": "results",
+        "sentences": [
+          "In BRAVE-AA1/2, Severity of Alopecia Tool (SALT) ≤20 responses with baricitinib 4 mg increased from 28.4-30.6% at Week 24 to 36.8-40.9% at Week 52; withdrawal frequently resulted in loss of benefit.",
+          "With ritlecitinib 50 mg, SALT ≤ 20 increased from 23.0% at Week 24 to approximately 43% at Week 48, including delayed responders.",
+          "At Week 24, UP-AA1/2 reported SALT ≤ 20 in 44.6-45.2% and 54.3-55.0% with upadacitinib 15 and 30 mg, respectively; THRIVE-AA1/2 reported 29.6-33.0% with deuruxolitinib 8 mg twice daily.",
+          "Facial-hair and patient-reported outcomes are also considered.",
+          "Expert opinion: These findings do not establish relative efficacy: baseline severity, episode duration, endpoint hierarchy and missing-data methods differ across programmes.",
+          "Ongoing regrowth despite SALT > 20 at Week 24 may justify reassessment rather than automatic discontinuation, where product-specific guidance permits.",
+          "Decisions should integrate response trajectories, eyebrow/eyelash recovery, patient-reported benefit and safety."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 55% 이 숫자, 탈모 연구가 새로 내놨습니다\n\n[논문 정보]\n제목: Oral janus kinase inhibitors in severe alopecia areata: response trajectories across trials\n저널: Expert opinion on pharmacotherapy\n저자: Gallo G, Quaglino P, Ribero S 외\n발행: 2026 Dec 3\n원문: https://pubmed.ncbi.nlm.nih.gov/43129863/\n\n[한눈에 보기]\n- In BRAVE-AA1/2, Severity of Alopecia Tool (SALT) ≤20 responses with baricitinib 4 mg increased from 28.4-30.6% at Week 24 to 36.8-40.9% at Week 52; withdrawal frequently resulted in loss of benefit.\n- With ritlecitinib 50 mg, SALT ≤ 20 increased from 23.0% at Week 24 to approximately 43% at Week 48, including delayed responders.\n- At Week 24, UP-AA1/2 reported SALT ≤ 20 in 44.6-45.2% and 54.3-55.0% with upadacitinib 15 and 30 mg, respectively; THRIVE-AA1/2 reported 29.6-33.0% with deuruxolitinib 8 mg twice daily.\n\n[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · Introduction: Oral Janus kinase (JAK) inhibitors have expanded treatment options for severe alopecia areata (AA), but response timing and durability vary, and randomized head-to-head evidence is lacking.\n\n◆ 연구 방법 — Methods (자동 구분)\n  · Areas covered: This narrative review evaluates baricitinib, ritlecitinib, upadacitinib and deuruxolitinib using targeted PubMed searches (January 2020-October 2026), citation tracking and regulatory sources.\n\n◆ 주요 결과 — Results (자동 구분)\n  · In BRAVE-AA1/2, Severity of Alopecia Tool (SALT) ≤20 responses with baricitinib 4 mg increased from 28.4-30.6% at Week 24 to 36.8-40.9% at Week 52; withdrawal frequently resulted in loss of benefit.\n  · With ritlecitinib 50 mg, SALT ≤ 20 increased from 23.0% at Week 24 to approximately 43% at Week 48, including delayed responders.\n  · At Week 24, UP-AA1/2 reported SALT ≤ 20 in 44.6-45.2% and 54.3-55.0% with upadacitinib 15 and 30 mg, respectively; THRIVE-AA1/2 reported 29.6-33.0% with deuruxolitinib 8 mg twice daily.\n  · Facial-hair and patient-reported outcomes are also considered.\n  · Expert opinion: These findings do not establish relative efficacy: baseline severity, episode duration, endpoint hierarchy and missing-data methods differ across programmes.\n  · Ongoing regrowth despite SALT > 20 at Week 24 may justify reassessment rather than automatic discontinuation, where product-specific guidance permits.\n  · Decisions should integrate response trajectories, eyebrow/eyelash recovery, patient-reported benefit and safety.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43129863/",
+    "reference_title": "Oral janus kinase inhibitors in severe alopecia areata: response trajectories across trials",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}

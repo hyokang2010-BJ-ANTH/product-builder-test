@@ -1,7 +1,20 @@
 {
-  "count": 95,
-  "updated": "2026-12-03",
+  "count": 96,
+  "updated": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "dir": "2026-12-04",
+      "title": "Oral janus kinase inhibitors in severe alopecia areata: response trajectories across trials",
+      "journal": "Expert opinion on pharmacotherapy",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129863/",
+      "hook_accent": "55%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-04/paper_card.png",
+      "pptx": "2026-12-04/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-03",
       "dir": "2026-12-03",
