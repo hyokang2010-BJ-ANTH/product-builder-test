@@ -1,7 +1,20 @@
 {
-  "count": 96,
-  "updated": "2026-12-04",
+  "count": 97,
+  "updated": "2026-12-05",
   "items": [
+    {
+      "date": "2026-12-05",
+      "dir": "2026-12-05",
+      "title": "Twenty-Four-Month Follow-Up of Autologous Dermal Sheath Cup Cell Therapy for Pattern Hair Loss: Sustained Safety and Sequential Evolution From Objective Improvement to Patient-Perceived Benefits",
+      "journal": "The Journal of dermatology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136029/",
+      "hook_accent": "65.7%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-05/paper_card.png",
+      "pptx": "2026-12-05/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-04",
       "dir": "2026-12-04",

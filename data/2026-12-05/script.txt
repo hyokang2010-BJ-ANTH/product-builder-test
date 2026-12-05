@@ -1,0 +1,37 @@
+[훅] 65.7% 이 숫자, 탈모 연구가 새로 내놨습니다
+
+[논문 정보]
+제목: Twenty-Four-Month Follow-Up of Autologous Dermal Sheath Cup Cell Therapy for Pattern Hair Loss: Sustained Safety and Sequential Evolution From Objective Improvement to Patient-Perceived Benefits
+저널: The Journal of dermatology
+저자: Harada K, Ohyama M, Niiyama S 외
+발행: 2026 Dec 4
+원문: https://pubmed.ncbi.nlm.nih.gov/43136029/
+
+[한눈에 보기]
+- Treatment efficacy was assessed up to 18 months after the initial injection using phototrichogram parameters, global photographic assessments, and patient-reported outcomes, whereas safety was monitored for up to 24 months.
+- Improvements in phototrichogram parameters, defined as a ≥ 5% increase in cumulative hair cross-sectional area, peaked earlier at 12 months, with an overall response rate of 45.7%.
+- This was followed by a gradual improvement in global photographic assessment, with response rates increasing over time and reaching 37.1% at 15 months after the initial injection.
+
+[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+
+◆ 배경 — Background (자동 구분)
+  · However, long-term outcomes, particularly under a clinically relevant treatment design involving the entire affected scalp area, have not been fully characterized.
+
+◆ 연구 방법 — Methods (자동 구분)
+  · We conducted a long-term observational analysis of 36 participants who received two intradermal injections of cultured autologous dermal sheath cup cells.
+  · Treatment efficacy was assessed up to 18 months after the initial injection using phototrichogram parameters, global photographic assessments, and patient-reported outcomes, whereas safety was monitored for up to 24 months.
+
+◆ 주요 결과 — Results (자동 구분)
+  · Autologous dermal sheath cup cell therapy has emerged as a promising regenerative treatment for female and male pattern hair loss, with demonstrated efficacy across multiple clinical studies with follow-up periods of up to 12 months.
+  · Distinct temporal patterns of treatment response were observed across evaluation modalities.
+  · Improvements in phototrichogram parameters, defined as a ≥ 5% increase in cumulative hair cross-sectional area, peaked earlier at 12 months, with an overall response rate of 45.7%.
+  · This was followed by a gradual improvement in global photographic assessment, with response rates increasing over time and reaching 37.1% at 15 months after the initial injection.
+  · The peak response in phototrichogram analysis preceded that in global photographic assessment by approximately 3 months.
+  · Patient-reported outcomes showed a sustained response, with improvement observed in 65.7% of participants at 18 months, maintaining a high level of perceived benefit.
+
+[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
+
+------------------------------------------------------------
+※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).
+   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.
+   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.
