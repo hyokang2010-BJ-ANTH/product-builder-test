@@ -1,7 +1,20 @@
 {
-  "count": 97,
-  "updated": "2026-12-05",
+  "count": 98,
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-06",
+      "dir": "2026-12-06",
+      "title": "New-Onset Alopecia Areata After Dupilumab in a Child With Atopic Dermatitis: Successful Reinitiation Without Recurrence",
+      "journal": "Pediatric dermatology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140290/",
+      "hook_accent": "원형탈모",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-06/paper_card.png",
+      "pptx": "2026-12-06/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-05",
       "dir": "2026-12-05",
