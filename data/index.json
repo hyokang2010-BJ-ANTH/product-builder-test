@@ -1,7 +1,20 @@
 {
-  "count": 98,
-  "updated": "2026-12-06",
+  "count": 99,
+  "updated": "2026-12-07",
   "items": [
+    {
+      "date": "2026-12-07",
+      "dir": "2026-12-07",
+      "title": "Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study",
+      "journal": "Journal of maxillofacial and oral surgery",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143861/",
+      "hook_accent": "마이크로니들",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-07/paper_card.png",
+      "pptx": "2026-12-07/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-06",
       "dir": "2026-12-06",

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-07",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43143861",
+    "title": "Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study",
+    "journal": "Journal of maxillofacial and oral surgery",
+    "pub_date": "2026 Dec",
+    "authors": [
+      "Shetty P",
+      "Basu P",
+      "Hegde P"
+    ],
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143861/",
+    "id": "pmid:43143861",
+    "abstract": "Background: Because of the side effects of oral finasteride and topical minoxidil, platelet-rich plasma(PRP) and injectable platelet-rich fibrin (i-PRF), along with microneedling, had becomepopular alternative treatments for androgenetic alopecia (AGA). Purpose: The purpose of the study was to compare the effectiveness of i-PRF mesotherapyalone and i-PRF mesotherapy with microneedling in the management of male AGA. Study design: A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A. B. ShettyMemorial Institute of Dental Sciences, with a desire for hair growth. Hair-specific bloodinvestigations were carried out. Patients were divided into two groups by the lotterymethod. Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings. For the 5th and 6th sittings,patients were called at an interval of 1 month. Evaluation was done using the maleandrogenetic alopecia questionnaire and scoring of global photography. Predictor variable: The predictor variables were i-PRF mesotherapy alone and i-PRF mesotherapy withmicroneedling, to which 23 patients in each group were randomly subjected. Outcome variable: The outcome variable of the study was hair growth, documented using the male hairgrowth questionnaire and global photography index score after 4 sittings of therapy at15-day intervals, followed by 2 subsequent months of post-therapy follow-up. Covariates: The study covariates included demographic and surgical characteristics. Analyses: Descriptive statistics were used to summarize the data and were presented as tables and graphs. For comparison between the two groups, an independent samples t-testwas used, and within-group comparisons at two time points were done using a pairedsample t-test. Statistical significance was inferred at p ≤ 0.05. Results: Considering questionnaire-based assessment of the performance of each modality forhair growth, it was found that, among the five questions asked, the majority ofrespondents scored in favour of Group 2 at each subsequent visit. Global photographywas scored by two investigators, which showed better scores in favour of Group 2 fromthe third sitting onwards. Conclusion: Both groups led to an increase in hair growth in patients with male androgeneticalopecia; however, combination therapy performed better in promoting hair growthcompared with monotherapy, as seen in other studies discussed. In conclusion, similarto previously reported studies in the literature, combination therapy of i-PRF andmicroneedling was more effective for hair growth compared to monotherapy with i-PRFalone."
+  },
+  "script": {
+    "hook": "마이크로니들 오늘 나온 최신 연구를 정리했습니다",
+    "hook_accent": "마이크로니들",
+    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+    "intro": "《Journal of maxillofacial and oral surgery》 - Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study",
+    "highlights": [
+      "Study design: A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.",
+      "Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.",
+      "Outcome variable: The outcome variable of the study was hair growth, documented using the male hairgrowth questionnaire and global photography index score after 4 sittings of therapy at15-day intervals, followed by 2 subsequent months of post-therapy follow-up."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Background",
+        "kind": "intro",
+        "sentences": [
+          "Because of the side effects of oral finasteride and topical minoxidil, platelet-rich plasma(PRP) and injectable platelet-rich fibrin (i-PRF), along with microneedling, had becomepopular alternative treatments for androgenetic alopecia (AGA)."
+        ]
+      },
+      {
+        "label": "배경",
+        "title": "Purpose",
+        "kind": "intro",
+        "sentences": [
+          "The purpose of the study was to compare the effectiveness of i-PRF mesotherapyalone and i-PRF mesotherapy with microneedling in the management of male AGA."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Design",
+        "kind": "methods",
+        "sentences": [
+          "A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.",
+          "ShettyMemorial Institute of Dental Sciences, with a desire for hair growth.",
+          "Hair-specific bloodinvestigations were carried out.",
+          "Patients were divided into two groups by the lotterymethod.",
+          "Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.",
+          "For the 5th and 6th sittings,patients were called at an interval of 1 month."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
+        "sentences": [
+          "Considering questionnaire-based assessment of the performance of each modality forhair growth, it was found that, among the five questions asked, the majority ofrespondents scored in favour of Group 2 at each subsequent visit.",
+          "Global photographywas scored by two investigators, which showed better scores in favour of Group 2 fromthe third sitting onwards."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusion",
+        "kind": "conclusion",
+        "sentences": [
+          "Both groups led to an increase in hair growth in patients with male androgeneticalopecia; however, combination therapy performed better in promoting hair growthcompared with monotherapy, as seen in other studies discussed.",
+          "In conclusion, similarto previously reported studies in the literature, combination therapy of i-PRF andmicroneedling was more effective for hair growth compared to monotherapy with i-PRFalone."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 마이크로니들 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study\n저널: Journal of maxillofacial and oral surgery\n저자: Shetty P, Basu P, Hegde P 외\n발행: 2026 Dec\n원문: https://pubmed.ncbi.nlm.nih.gov/43143861/\n\n[한눈에 보기]\n- Study design: A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.\n- Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.\n- Outcome variable: The outcome variable of the study was hair growth, documented using the male hairgrowth questionnaire and global photography index score after 4 sittings of therapy at15-day intervals, followed by 2 subsequent months of post-therapy follow-up.\n\n[상세 내용] (초록 5개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background\n  · Because of the side effects of oral finasteride and topical minoxidil, platelet-rich plasma(PRP) and injectable platelet-rich fibrin (i-PRF), along with microneedling, had becomepopular alternative treatments for androgenetic alopecia (AGA).\n\n◆ 배경 — Purpose\n  · The purpose of the study was to compare the effectiveness of i-PRF mesotherapyalone and i-PRF mesotherapy with microneedling in the management of male AGA.\n\n◆ 연구 방법 — Design\n  · A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.\n  · ShettyMemorial Institute of Dental Sciences, with a desire for hair growth.\n  · Hair-specific bloodinvestigations were carried out.\n  · Patients were divided into two groups by the lotterymethod.\n  · Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.\n  · For the 5th and 6th sittings,patients were called at an interval of 1 month.\n\n◆ 주요 결과 — Results\n  · Considering questionnaire-based assessment of the performance of each modality forhair growth, it was found that, among the five questions asked, the majority ofrespondents scored in favour of Group 2 at each subsequent visit.\n  · Global photographywas scored by two investigators, which showed better scores in favour of Group 2 fromthe third sitting onwards.\n\n◆ 결론 — Conclusion\n  · Both groups led to an increase in hair growth in patients with male androgeneticalopecia; however, combination therapy performed better in promoting hair growthcompared with monotherapy, as seen in other studies discussed.\n  · In conclusion, similarto previously reported studies in the literature, combination therapy of i-PRF andmicroneedling was more effective for hair growth compared to monotherapy with i-PRFalone.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43143861/",
+    "reference_title": "Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "재사용 가능 여부 불명",
+    "paper_figure_note": null
+  }
+}

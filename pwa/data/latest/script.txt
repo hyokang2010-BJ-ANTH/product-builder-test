@@ -1,30 +1,40 @@
-[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다
+[훅] 마이크로니들 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: New-Onset Alopecia Areata After Dupilumab in a Child With Atopic Dermatitis: Successful Reinitiation Without Recurrence
-저널: Pediatric dermatology
-저자: Fujita Y, Kaminaga T, Miyamoto M 외
-발행: 2026 Dec 4
-원문: https://pubmed.ncbi.nlm.nih.gov/43140290/
+제목: Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study
+저널: Journal of maxillofacial and oral surgery
+저자: Shetty P, Basu P, Hegde P 외
+발행: 2026 Dec
+원문: https://pubmed.ncbi.nlm.nih.gov/43143861/
 
 [한눈에 보기]
-- Dupilumab can paradoxically induce or worsen alopecia areata (AA) despite reports of AA improvement during treatment.
-- We report a 13-year-old boy with atopic dermatitis who developed localized AA 12 days after his first dupilumab dose, prompting temporary discontinuation.
-- After complete hair regrowth, dupilumab was reinitiated using the standard pediatric weight-based regimen, with improvement of atopic dermatitis and no AA recurrence during 1 year of follow-up.
+- Study design: A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.
+- Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.
+- Outcome variable: The outcome variable of the study was hair growth, documented using the male hairgrowth questionnaire and global photography index score after 4 sittings of therapy at15-day intervals, followed by 2 subsequent months of post-therapy follow-up.
 
-[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (초록 5개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 배경 — Background (자동 구분)
-  · Dupilumab can paradoxically induce or worsen alopecia areata (AA) despite reports of AA improvement during treatment.
+◆ 배경 — Background
+  · Because of the side effects of oral finasteride and topical minoxidil, platelet-rich plasma(PRP) and injectable platelet-rich fibrin (i-PRF), along with microneedling, had becomepopular alternative treatments for androgenetic alopecia (AGA).
 
-◆ 연구 방법 — Methods (자동 구분)
-  · After complete hair regrowth, dupilumab was reinitiated using the standard pediatric weight-based regimen, with improvement of atopic dermatitis and no AA recurrence during 1 year of follow-up.
+◆ 배경 — Purpose
+  · The purpose of the study was to compare the effectiveness of i-PRF mesotherapyalone and i-PRF mesotherapy with microneedling in the management of male AGA.
 
-◆ 주요 결과 — Results (자동 구분)
-  · We report a 13-year-old boy with atopic dermatitis who developed localized AA 12 days after his first dupilumab dose, prompting temporary discontinuation.
+◆ 연구 방법 — Design
+  · A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.
+  · ShettyMemorial Institute of Dental Sciences, with a desire for hair growth.
+  · Hair-specific bloodinvestigations were carried out.
+  · Patients were divided into two groups by the lotterymethod.
+  · Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.
+  · For the 5th and 6th sittings,patients were called at an interval of 1 month.
 
-◆ 결론 — Conclusion (자동 구분)
-  · This case highlights the need to individualize decisions regarding continuation, interruption, and reinitiation of dupilumab when AA develops.
+◆ 주요 결과 — Results
+  · Considering questionnaire-based assessment of the performance of each modality forhair growth, it was found that, among the five questions asked, the majority ofrespondents scored in favour of Group 2 at each subsequent visit.
+  · Global photographywas scored by two investigators, which showed better scores in favour of Group 2 fromthe third sitting onwards.
+
+◆ 결론 — Conclusion
+  · Both groups led to an increase in hair growth in patients with male androgeneticalopecia; however, combination therapy performed better in promoting hair growthcompared with monotherapy, as seen in other studies discussed.
+  · In conclusion, similarto previously reported studies in the literature, combination therapy of i-PRF andmicroneedling was more effective for hair growth compared to monotherapy with i-PRFalone.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
