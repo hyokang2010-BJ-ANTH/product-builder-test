@@ -1,0 +1,57 @@
+[훅] 오늘의 논문 Archives of internal medicine research에 실린 새 연구입니다
+
+[논문 정보]
+제목: Unlocking the Immune Mechanisms of Alopecia: Clinical Realities and Epidemiology
+저널: Archives of internal medicine research
+저자: Pathak A, Jaoude AA, Patel H 외
+발행: 2026 Dec
+원문: https://pubmed.ncbi.nlm.nih.gov/43141628/
+
+[한눈에 보기]
+- Alopecia areata (AA) is an autoimmune disease that causes patterned, nonscarring hair loss.
+- As a result, there is persistent inflammation from cytokine factors such as IFN-α, IFN-γ, IL-2, IL-15, and IL-17 which leads to destruction and the balding pattern.
+- Additionally, there have been developments in more specific monoclonal antibodies that can target certain activation or proliferative pathways, such as JAK-STAT, as well as inflammatory cytokines IL-4, IL-13, or IL-17A.
+
+[상세 내용] (논문 전문 9개 섹션에서 발췌)
+
+◆ 배경 — Introduction
+  · Alopecia is a nonspecific term for hair loss that is evaluated based on the pattern of hair loss and, when indicated, histological analysis of scalp biopsies.
+  · Globally, alopecia affects approximately 2% of the population, and in the United States alone, nearly 80 million individuals experience some form of hair loss.
+  · Onset frequently occurs early in life, with approximately 40% of cases beginning by age 20 and nearly 80% by age 40.
+
+◆ 그 밖의 내용 — Hair Follicle Biology
+  · The hair follicle is an organ-like structure composed of several anatomically distinct regions that each play specialized roles in hair development and cycling.
+  · These regions include the hair bulb, suprabulbar zone, isthmus, infundibulum, and dermal papilla.
+
+◆ 그 밖의 내용 — Breakdown of Immune Privilege in Alopecia Areata
+  · This protection is further supported by TGF-β, IL-10, and α-MSH.
+
+◆ 그 밖의 내용 — Immune Cells Involved in Alopecia Areata
+  · These cells stimulate the production of cytokines such as IFN-γ, interleukin-12 (IL-12), and interleukin-17 (IL-17), which further enhance immune activation and promote the recruitment of additional inflammatory cells to the follicle.
+
+◆ 그 밖의 내용 — Cytokine Networks and Intracellular Signaling
+  · Interferon-gamma (IFN-γ) and cytokines such as IL-2, IL-15, and IL-17 are key components of the inflammatory network, creating feedback loops that allow follicular attack to continue.
+
+◆ 그 밖의 내용 — The Gut–Skin–Hair Axis
+  · Specific taxa, including Ruminococcaceae UCG-003 and UCG-004/UCG-010, have also been associated with alopecia areata.
+
+◆ 그 밖의 내용 — Clinical Correlations
+  · The classic histological finding in AA is described as a “swarm of bees.” This presents as a lymphocytic infiltrate during the acute phase.
+
+◆ 고찰 — Therapeutic Implications
+  · Mechanistically, interferon-γ (IFN-γ) and interleukin-15 (IL-15) play a central role in disease pathogenesis by inducing ectopic expression of major histocompatibility complex class I (MHC I) molecules on hair follicle epithelial cells.
+  · Clinical studies have reported hair regrowth in approximately 60–67% of treated patients, with the greatest therapeutic response observed in individuals with less than 50% scalp involvement.
+  · These agents specifically inhibit the JAK-STAT signaling pathway, which mediates downstream signaling of several cytokines implicated in AA pathogenesis, including IFN-γ and IL-15.
+  · For example, dupilumab targets IL-4Rα to inhibit both interleukin-4 (IL-4) and interleukin-13 (IL-13) signaling, which are involved in type 2 immune responses, while secukinumab functions by neutralizing interleukin-17A (IL-17A).
+
+◆ 결론 — Conclusion
+  · This protection is further supported by immunosuppressive factors such as TGF-β, IL-10, and α-MSH.
+  · Inflammation is further amplified through the IL-15/ IFN-γ and JAK-STAT pathways, with APCs and CD4+ T cells also contributing to the inflammatory response.
+  · Current research has substantially advanced the understanding of alopecia areata by identifying the collapse of hair follicle immune privilege, CD8+ T-cell–mediated injury, and the IFN-γ/IL-15 feedback loop as central mechanisms underlying disease pathogenesis.
+
+[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
+
+------------------------------------------------------------
+※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).
+   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.
+   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.

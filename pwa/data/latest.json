@@ -1,70 +1,103 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "topic": {
     "source_type": "paper",
-    "pmid": "43143861",
-    "title": "Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study",
-    "journal": "Journal of maxillofacial and oral surgery",
+    "pmid": "43141628",
+    "title": "Unlocking the Immune Mechanisms of Alopecia: Clinical Realities and Epidemiology",
+    "journal": "Archives of internal medicine research",
     "pub_date": "2026 Dec",
     "authors": [
-      "Shetty P",
-      "Basu P",
-      "Hegde P"
+      "Pathak A",
+      "Jaoude AA",
+      "Patel H"
     ],
     "pubtypes": [
       "Journal Article"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43143861/",
-    "id": "pmid:43143861",
-    "abstract": "Background: Because of the side effects of oral finasteride and topical minoxidil, platelet-rich plasma(PRP) and injectable platelet-rich fibrin (i-PRF), along with microneedling, had becomepopular alternative treatments for androgenetic alopecia (AGA). Purpose: The purpose of the study was to compare the effectiveness of i-PRF mesotherapyalone and i-PRF mesotherapy with microneedling in the management of male AGA. Study design: A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A. B. ShettyMemorial Institute of Dental Sciences, with a desire for hair growth. Hair-specific bloodinvestigations were carried out. Patients were divided into two groups by the lotterymethod. Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings. For the 5th and 6th sittings,patients were called at an interval of 1 month. Evaluation was done using the maleandrogenetic alopecia questionnaire and scoring of global photography. Predictor variable: The predictor variables were i-PRF mesotherapy alone and i-PRF mesotherapy withmicroneedling, to which 23 patients in each group were randomly subjected. Outcome variable: The outcome variable of the study was hair growth, documented using the male hairgrowth questionnaire and global photography index score after 4 sittings of therapy at15-day intervals, followed by 2 subsequent months of post-therapy follow-up. Covariates: The study covariates included demographic and surgical characteristics. Analyses: Descriptive statistics were used to summarize the data and were presented as tables and graphs. For comparison between the two groups, an independent samples t-testwas used, and within-group comparisons at two time points were done using a pairedsample t-test. Statistical significance was inferred at p ≤ 0.05. Results: Considering questionnaire-based assessment of the performance of each modality forhair growth, it was found that, among the five questions asked, the majority ofrespondents scored in favour of Group 2 at each subsequent visit. Global photographywas scored by two investigators, which showed better scores in favour of Group 2 fromthe third sitting onwards. Conclusion: Both groups led to an increase in hair growth in patients with male androgeneticalopecia; however, combination therapy performed better in promoting hair growthcompared with monotherapy, as seen in other studies discussed. In conclusion, similarto previously reported studies in the literature, combination therapy of i-PRF andmicroneedling was more effective for hair growth compared to monotherapy with i-PRFalone."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141628/",
+    "id": "pmid:43141628",
+    "abstract": "Alopecia areata (AA) is an autoimmune disease that causes patterned, nonscarring hair loss. This disease can onset in the early 20s and continues to progress throughout a person's life. AA may cause significant psychological stress including feelings of insecurity, body dysmorphia, and anxiety. The purpose of this literature review is to analyze the underlying immune mechanism responsible for the pathophysiology associated with AA. Furthermore, we investigate current treatment and therapeutic modalities. Database such as Google Scholar and PubMed were used to source articles surrounding alopecia areata. Key terms such as alopecia areata, immune privilege, and immune mechanism of alopecia, were used to find relevant articles on this topic. Compromising immune privilege is the primary driver for the development of AA. This can occur due to genetic predisposition, viral infection, or prolonged oxidative stress. The immune system activates various responses including cytotoxic CD8 T-cell proliferation, CD4+ Helper T Cell modulation, and NK chemotaxis toward hair follicles. As a result, there is persistent inflammation from cytokine factors such as IFN-α, IFN-γ, IL-2, IL-15, and IL-17 which leads to destruction and the balding pattern. Currently, the most widely used treatment options include immunosuppressants such as methotrexate, cyclosporine, and glucocorticoids to reduce system-wide immune response. Additionally, there have been developments in more specific monoclonal antibodies that can target certain activation or proliferative pathways, such as JAK-STAT, as well as inflammatory cytokines IL-4, IL-13, or IL-17A. This review demonstrates how alopecia areata is a multi-facet disease that has various components contributing to pathophysiology and treatment.",
+    "pmcid": "PMC13838145"
   },
   "script": {
-    "hook": "마이크로니들 오늘 나온 최신 연구를 정리했습니다",
-    "hook_accent": "마이크로니들",
-    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
-    "intro": "《Journal of maxillofacial and oral surgery》 - Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study",
+    "hook": "오늘의 논문 Archives of internal medicine research에 실린 새 연구입니다",
+    "hook_accent": "오늘의 논문",
+    "hook_sub": "Archives of internal medicine research에 실린 새 연구입니다",
+    "intro": "《Archives of internal medicine research》 - Unlocking the Immune Mechanisms of Alopecia: Clinical Realities and Epidemiology",
     "highlights": [
-      "Study design: A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.",
-      "Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.",
-      "Outcome variable: The outcome variable of the study was hair growth, documented using the male hairgrowth questionnaire and global photography index score after 4 sittings of therapy at15-day intervals, followed by 2 subsequent months of post-therapy follow-up."
+      "Alopecia areata (AA) is an autoimmune disease that causes patterned, nonscarring hair loss.",
+      "As a result, there is persistent inflammation from cytokine factors such as IFN-α, IFN-γ, IL-2, IL-15, and IL-17 which leads to destruction and the balding pattern.",
+      "Additionally, there have been developments in more specific monoclonal antibodies that can target certain activation or proliferative pathways, such as JAK-STAT, as well as inflammatory cytokines IL-4, IL-13, or IL-17A."
     ],
     "sections": [
       {
         "label": "배경",
-        "title": "Background",
+        "title": "Introduction",
         "kind": "intro",
         "sentences": [
-          "Because of the side effects of oral finasteride and topical minoxidil, platelet-rich plasma(PRP) and injectable platelet-rich fibrin (i-PRF), along with microneedling, had becomepopular alternative treatments for androgenetic alopecia (AGA)."
+          "Alopecia is a nonspecific term for hair loss that is evaluated based on the pattern of hair loss and, when indicated, histological analysis of scalp biopsies.",
+          "Globally, alopecia affects approximately 2% of the population, and in the United States alone, nearly 80 million individuals experience some form of hair loss.",
+          "Onset frequently occurs early in life, with approximately 40% of cases beginning by age 20 and nearly 80% by age 40."
         ]
       },
       {
-        "label": "배경",
-        "title": "Purpose",
-        "kind": "intro",
+        "label": "그 밖의 내용",
+        "title": "Hair Follicle Biology",
+        "kind": "other",
         "sentences": [
-          "The purpose of the study was to compare the effectiveness of i-PRF mesotherapyalone and i-PRF mesotherapy with microneedling in the management of male AGA."
+          "The hair follicle is an organ-like structure composed of several anatomically distinct regions that each play specialized roles in hair development and cycling.",
+          "These regions include the hair bulb, suprabulbar zone, isthmus, infundibulum, and dermal papilla."
         ]
       },
       {
-        "label": "연구 방법",
-        "title": "Design",
-        "kind": "methods",
+        "label": "그 밖의 내용",
+        "title": "Breakdown of Immune Privilege in Alopecia Areata",
+        "kind": "other",
         "sentences": [
-          "A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.",
-          "ShettyMemorial Institute of Dental Sciences, with a desire for hair growth.",
-          "Hair-specific bloodinvestigations were carried out.",
-          "Patients were divided into two groups by the lotterymethod.",
-          "Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.",
-          "For the 5th and 6th sittings,patients were called at an interval of 1 month."
+          "This protection is further supported by TGF-β, IL-10, and α-MSH."
         ]
       },
       {
-        "label": "주요 결과",
-        "title": "Results",
-        "kind": "results",
+        "label": "그 밖의 내용",
+        "title": "Immune Cells Involved in Alopecia Areata",
+        "kind": "other",
         "sentences": [
-          "Considering questionnaire-based assessment of the performance of each modality forhair growth, it was found that, among the five questions asked, the majority ofrespondents scored in favour of Group 2 at each subsequent visit.",
-          "Global photographywas scored by two investigators, which showed better scores in favour of Group 2 fromthe third sitting onwards."
+          "These cells stimulate the production of cytokines such as IFN-γ, interleukin-12 (IL-12), and interleukin-17 (IL-17), which further enhance immune activation and promote the recruitment of additional inflammatory cells to the follicle."
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "Cytokine Networks and Intracellular Signaling",
+        "kind": "other",
+        "sentences": [
+          "Interferon-gamma (IFN-γ) and cytokines such as IL-2, IL-15, and IL-17 are key components of the inflammatory network, creating feedback loops that allow follicular attack to continue."
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "The Gut–Skin–Hair Axis",
+        "kind": "other",
+        "sentences": [
+          "Specific taxa, including Ruminococcaceae UCG-003 and UCG-004/UCG-010, have also been associated with alopecia areata."
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "Clinical Correlations",
+        "kind": "other",
+        "sentences": [
+          "The classic histological finding in AA is described as a “swarm of bees.” This presents as a lymphocytic infiltrate during the acute phase."
+        ]
+      },
+      {
+        "label": "고찰",
+        "title": "Therapeutic Implications",
+        "kind": "discussion",
+        "sentences": [
+          "Mechanistically, interferon-γ (IFN-γ) and interleukin-15 (IL-15) play a central role in disease pathogenesis by inducing ectopic expression of major histocompatibility complex class I (MHC I) molecules on hair follicle epithelial cells.",
+          "Clinical studies have reported hair regrowth in approximately 60–67% of treated patients, with the greatest therapeutic response observed in individuals with less than 50% scalp involvement.",
+          "These agents specifically inhibit the JAK-STAT signaling pathway, which mediates downstream signaling of several cytokines implicated in AA pathogenesis, including IFN-γ and IL-15.",
+          "For example, dupilumab targets IL-4Rα to inhibit both interleukin-4 (IL-4) and interleukin-13 (IL-13) signaling, which are involved in type 2 immune responses, while secukinumab functions by neutralizing interleukin-17A (IL-17A)."
         ]
       },
       {
@@ -72,15 +105,16 @@
         "title": "Conclusion",
         "kind": "conclusion",
         "sentences": [
-          "Both groups led to an increase in hair growth in patients with male androgeneticalopecia; however, combination therapy performed better in promoting hair growthcompared with monotherapy, as seen in other studies discussed.",
-          "In conclusion, similarto previously reported studies in the literature, combination therapy of i-PRF andmicroneedling was more effective for hair growth compared to monotherapy with i-PRFalone."
+          "This protection is further supported by immunosuppressive factors such as TGF-β, IL-10, and α-MSH.",
+          "Inflammation is further amplified through the IL-15/ IFN-γ and JAK-STAT pathways, with APCs and CD4+ T cells also contributing to the inflammatory response.",
+          "Current research has substantially advanced the understanding of alopecia areata by identifying the collapse of hair follicle immune privilege, CD8+ T-cell–mediated injury, and the IFN-γ/IL-15 feedback loop as central mechanisms underlying disease pathogenesis."
         ]
       }
     ],
     "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
-    "full_script": "[훅] 마이크로니들 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study\n저널: Journal of maxillofacial and oral surgery\n저자: Shetty P, Basu P, Hegde P 외\n발행: 2026 Dec\n원문: https://pubmed.ncbi.nlm.nih.gov/43143861/\n\n[한눈에 보기]\n- Study design: A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.\n- Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.\n- Outcome variable: The outcome variable of the study was hair growth, documented using the male hairgrowth questionnaire and global photography index score after 4 sittings of therapy at15-day intervals, followed by 2 subsequent months of post-therapy follow-up.\n\n[상세 내용] (초록 5개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background\n  · Because of the side effects of oral finasteride and topical minoxidil, platelet-rich plasma(PRP) and injectable platelet-rich fibrin (i-PRF), along with microneedling, had becomepopular alternative treatments for androgenetic alopecia (AGA).\n\n◆ 배경 — Purpose\n  · The purpose of the study was to compare the effectiveness of i-PRF mesotherapyalone and i-PRF mesotherapy with microneedling in the management of male AGA.\n\n◆ 연구 방법 — Design\n  · A prospective randomized study was carried out on 46 patients with male androgeneticalopecia reporting to the Department of Oral and Maxillofacial Surgery, A.\n  · ShettyMemorial Institute of Dental Sciences, with a desire for hair growth.\n  · Hair-specific bloodinvestigations were carried out.\n  · Patients were divided into two groups by the lotterymethod.\n  · Group 1 received only i-PRF therapy, whereas Group 2 received i-PRF withmicroneedling at an interval of 2 weeks for 4 sittings.\n  · For the 5th and 6th sittings,patients were called at an interval of 1 month.\n\n◆ 주요 결과 — Results\n  · Considering questionnaire-based assessment of the performance of each modality forhair growth, it was found that, among the five questions asked, the majority ofrespondents scored in favour of Group 2 at each subsequent visit.\n  · Global photographywas scored by two investigators, which showed better scores in favour of Group 2 fromthe third sitting onwards.\n\n◆ 결론 — Conclusion\n  · Both groups led to an increase in hair growth in patients with male androgeneticalopecia; however, combination therapy performed better in promoting hair growthcompared with monotherapy, as seen in other studies discussed.\n  · In conclusion, similarto previously reported studies in the literature, combination therapy of i-PRF andmicroneedling was more effective for hair growth compared to monotherapy with i-PRFalone.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
-    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43143861/",
-    "reference_title": "Evaluation of Effectiveness of i-PRF Mesotherapy and i-PRF Mesotherapy with Microneedling in Treatment of Male Androgenetic Alopecia: A Comparative Study",
+    "full_script": "[훅] 오늘의 논문 Archives of internal medicine research에 실린 새 연구입니다\n\n[논문 정보]\n제목: Unlocking the Immune Mechanisms of Alopecia: Clinical Realities and Epidemiology\n저널: Archives of internal medicine research\n저자: Pathak A, Jaoude AA, Patel H 외\n발행: 2026 Dec\n원문: https://pubmed.ncbi.nlm.nih.gov/43141628/\n\n[한눈에 보기]\n- Alopecia areata (AA) is an autoimmune disease that causes patterned, nonscarring hair loss.\n- As a result, there is persistent inflammation from cytokine factors such as IFN-α, IFN-γ, IL-2, IL-15, and IL-17 which leads to destruction and the balding pattern.\n- Additionally, there have been developments in more specific monoclonal antibodies that can target certain activation or proliferative pathways, such as JAK-STAT, as well as inflammatory cytokines IL-4, IL-13, or IL-17A.\n\n[상세 내용] (논문 전문 9개 섹션에서 발췌)\n\n◆ 배경 — Introduction\n  · Alopecia is a nonspecific term for hair loss that is evaluated based on the pattern of hair loss and, when indicated, histological analysis of scalp biopsies.\n  · Globally, alopecia affects approximately 2% of the population, and in the United States alone, nearly 80 million individuals experience some form of hair loss.\n  · Onset frequently occurs early in life, with approximately 40% of cases beginning by age 20 and nearly 80% by age 40.\n\n◆ 그 밖의 내용 — Hair Follicle Biology\n  · The hair follicle is an organ-like structure composed of several anatomically distinct regions that each play specialized roles in hair development and cycling.\n  · These regions include the hair bulb, suprabulbar zone, isthmus, infundibulum, and dermal papilla.\n\n◆ 그 밖의 내용 — Breakdown of Immune Privilege in Alopecia Areata\n  · This protection is further supported by TGF-β, IL-10, and α-MSH.\n\n◆ 그 밖의 내용 — Immune Cells Involved in Alopecia Areata\n  · These cells stimulate the production of cytokines such as IFN-γ, interleukin-12 (IL-12), and interleukin-17 (IL-17), which further enhance immune activation and promote the recruitment of additional inflammatory cells to the follicle.\n\n◆ 그 밖의 내용 — Cytokine Networks and Intracellular Signaling\n  · Interferon-gamma (IFN-γ) and cytokines such as IL-2, IL-15, and IL-17 are key components of the inflammatory network, creating feedback loops that allow follicular attack to continue.\n\n◆ 그 밖의 내용 — The Gut–Skin–Hair Axis\n  · Specific taxa, including Ruminococcaceae UCG-003 and UCG-004/UCG-010, have also been associated with alopecia areata.\n\n◆ 그 밖의 내용 — Clinical Correlations\n  · The classic histological finding in AA is described as a “swarm of bees.” This presents as a lymphocytic infiltrate during the acute phase.\n\n◆ 고찰 — Therapeutic Implications\n  · Mechanistically, interferon-γ (IFN-γ) and interleukin-15 (IL-15) play a central role in disease pathogenesis by inducing ectopic expression of major histocompatibility complex class I (MHC I) molecules on hair follicle epithelial cells.\n  · Clinical studies have reported hair regrowth in approximately 60–67% of treated patients, with the greatest therapeutic response observed in individuals with less than 50% scalp involvement.\n  · These agents specifically inhibit the JAK-STAT signaling pathway, which mediates downstream signaling of several cytokines implicated in AA pathogenesis, including IFN-γ and IL-15.\n  · For example, dupilumab targets IL-4Rα to inhibit both interleukin-4 (IL-4) and interleukin-13 (IL-13) signaling, which are involved in type 2 immune responses, while secukinumab functions by neutralizing interleukin-17A (IL-17A).\n\n◆ 결론 — Conclusion\n  · This protection is further supported by immunosuppressive factors such as TGF-β, IL-10, and α-MSH.\n  · Inflammation is further amplified through the IL-15/ IFN-γ and JAK-STAT pathways, with APCs and CD4+ T cells also contributing to the inflammatory response.\n  · Current research has substantially advanced the understanding of alopecia areata by identifying the collapse of hair follicle immune privilege, CD8+ T-cell–mediated injury, and the IFN-γ/IL-15 feedback loop as central mechanisms underlying disease pathogenesis.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43141628/",
+    "reference_title": "Unlocking the Immune Mechanisms of Alopecia: Clinical Realities and Epidemiology",
     "reference_type": "paper"
   },
   "assets": {
@@ -100,8 +134,11 @@
     "pptx": "slides.pptx",
     "paper_figures": [],
     "paper_tables": [],
-    "paper_source": null,
-    "paper_skip_reason": "재사용 가능 여부 불명",
-    "paper_figure_note": null
+    "paper_source": {
+      "pmcid": "PMC13838145",
+      "license_note": "재사용 가능 라이선스"
+    },
+    "paper_skip_reason": null,
+    "paper_figure_note": "이 논문에는 그림 2개가 있지만 PMC가 이미지 직접 접근을 막아 자동으로 가져오지 못했습니다. 원문(PMC13838145)에서 직접 캡처해 쓰세요."
   }
 }
