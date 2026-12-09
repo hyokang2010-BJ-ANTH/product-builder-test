@@ -1,7 +1,20 @@
 {
-  "count": 100,
-  "updated": "2026-12-08",
+  "count": 101,
+  "updated": "2026-12-09",
   "items": [
+    {
+      "date": "2026-12-09",
+      "dir": "2026-12-09",
+      "title": "Pre-procedural Scalp Priming in Androgenetic Alopecia: A Mechanistic Literature Review and Proposed Multimodal Clinical Framework",
+      "journal": "Cureus",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151991/",
+      "hook_accent": "남성형 탈모",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-09/paper_card.png",
+      "pptx": "2026-12-09/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-08",
       "dir": "2026-12-08",

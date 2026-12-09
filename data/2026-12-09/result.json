@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-09",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43151991",
+    "title": "Pre-procedural Scalp Priming in Androgenetic Alopecia: A Mechanistic Literature Review and Proposed Multimodal Clinical Framework",
+    "journal": "Cureus",
+    "pub_date": "2026 Dec",
+    "authors": [
+      "Ismail AH"
+    ],
+    "pubtypes": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151991/",
+    "id": "pmid:43151991",
+    "abstract": "Androgenetic alopecia is a progressive, androgen-dependent disorder characterized by follicular miniaturization, perifollicular microvascular rarefaction, chronic low-grade micro-inflammation, and fibrotic remodeling of the dermal extracellular matrix. Although autologous regenerative interventions, particularly mechanical homologous tissue micrografting and platelet-rich plasma, have shown encouraging results in early-to-moderate pattern hair loss, clinical responses remain heterogeneous across published cohorts. A critical biological factor limiting efficacy may be the implantation of non-vascularized progenitor cell suspensions directly into an ischemic, inflamed, and dihydrotestosterone-saturated recipient scalp microenvironment, which promotes early cellular apoptosis and blunts anagen reactivation. This narrative review synthesizes molecular, preclinical, and clinical literature from PubMed/MEDLINE, Embase, and Scopus through November 2026 to evaluate the biological rationale for pre-procedural scalp priming prior to autologous cellular delivery. Evidence across individual modalities indicates that conditioning the recipient follicular niche with localized dual 5-alpha-reductase inhibition via intradermal dutasteride, sub-ablative 1927 nm fractional thulium fiber laser photothermolysis, autologous platelet-rich plasma, and topical copper tripeptide-1 can substantially lower local follicular dihydrotestosterone, upregulate vascular endothelial growth factor and heat shock protein-70, attenuate perifollicular inflammatory infiltrates, and enhance transdermal delivery via laser-assisted drug delivery. Integrating these complementary mechanisms, we propose a device-neutral, staged multimodal clinical framework and standardized trichoscopic monitoring protocol for Norwood-Hamilton Grades I-III and Ludwig Grades I-II androgenetic alopecia. Prospective, randomized, split-scalp controlled trials are warranted to validate this hypothesis-generating framework in clinical practice.",
+    "pmcid": "PMC13843380"
+  },
+  "script": {
+    "hook": "남성형 탈모 오늘 나온 최신 연구를 정리했습니다",
+    "hook_accent": "남성형 탈모",
+    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+    "intro": "《Cureus》 - Pre-procedural Scalp Priming in Androgenetic Alopecia: A Mechanistic Literature Review and Proposed Multimodal Clinical Framework",
+    "highlights": [
+      "Androgenetic alopecia is a progressive, androgen-dependent disorder characterized by follicular miniaturization, perifollicular microvascular rarefaction, chronic low-grade micro-inflammation, and fibrotic remodeling of the dermal extracellular matrix.",
+      "This narrative review synthesizes molecular, preclinical, and clinical literature from PubMed/MEDLINE, Embase, and Scopus through November 2026 to evaluate the biological rationale for pre-procedural scalp priming prior to autologous cellular delivery.",
+      "Evidence across individual modalities indicates that conditioning the recipient follicular niche with localized dual 5-alpha-reductase inhibition via intradermal dutasteride, sub-ablative 1927 nm fractional thulium fiber laser photothermolysis, autologous platelet-rich plasma, and topical copper tripeptide-1 can substantially lower local follicular dihydrotestosterone, upregulate vascular endothelial growth factor and heat shock protein-70, attenuate perifollicular inflammatory infiltrates, and enhance transdermal delivery via laser-assisted drug delivery."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Introduction and background",
+        "kind": "intro",
+        "sentences": [
+          "Androgenetic alopecia (AGA) is the most common form of progressive hair loss worldwide, affecting a substantial proportion of men and women across their lifespans.",
+          "Pathogenetically, AGA is characterized by the gradual, androgen-dependent transformation of terminal hair follicles into miniaturized, vellus-like hairs (short, fine, lightly pigmented shafts) across genetically susceptible frontotemporal and vertex scalp zones.",
+          "Nevertheless, published clinical outcomes remain variable, with non-responder rates reported between 20% and 45% across studies."
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "Review",
+        "kind": "other",
+        "sentences": [
+          "Thulium (atomic number 69) is a rare-earth lanthanide element used as the active doping medium in 1,927 nm NAFTL; this wavelength targets tissue water as its primary chromophore, with an intermediate absorption profile between that of 1550 nm erbium-doped lasers and ablative 2940 nm erbium-doped yttrium aluminum garnet (Er:YAG) or 10,600 nm carbon dioxide (CO₂) platforms.",
+          "At low-to-moderate pulse energies (5-6 mJ), 1,927 nm NAFTL creates microscopic thermal zones (MTZs) extending through the epidermis into the papillary and upper reticular dermis (150-350 µm in depth) while preserving an intact stratum corneum."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusions",
+        "kind": "conclusion",
+        "sentences": [
+          "The biological performance of autologous cellular therapies in androgenetic alopecia depends not only on progenitor cell yield but also on the receptivity of the recipient scalp microenvironment.",
+          "Delivering non-vascularized micrografts into an unconditioned, hypoxic, inflamed, and dihydrotestosterone-dominant tissue bed may contribute substantially to early cellular attrition and inconsistent clinical responses.",
+          "Preconditioning the follicular niche through a structured, multiweek priming phase combining a 1,927-nm NAFTL, intradermal dutasteride mesotherapy, autologous PRP, and topical copper tripeptide-1 provides a biologically coherent, device-neutral clinical framework for early-to-moderate androgenetic alopecia."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 남성형 탈모 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Pre-procedural Scalp Priming in Androgenetic Alopecia: A Mechanistic Literature Review and Proposed Multimodal Clinical Framework\n저널: Cureus\n저자: Ismail AH 외\n발행: 2026 Dec\n원문: https://pubmed.ncbi.nlm.nih.gov/43151991/\n\n[한눈에 보기]\n- Androgenetic alopecia is a progressive, androgen-dependent disorder characterized by follicular miniaturization, perifollicular microvascular rarefaction, chronic low-grade micro-inflammation, and fibrotic remodeling of the dermal extracellular matrix.\n- This narrative review synthesizes molecular, preclinical, and clinical literature from PubMed/MEDLINE, Embase, and Scopus through November 2026 to evaluate the biological rationale for pre-procedural scalp priming prior to autologous cellular delivery.\n- Evidence across individual modalities indicates that conditioning the recipient follicular niche with localized dual 5-alpha-reductase inhibition via intradermal dutasteride, sub-ablative 1927 nm fractional thulium fiber laser photothermolysis, autologous platelet-rich plasma, and topical copper tripeptide-1 can substantially lower local follicular dihydrotestosterone, upregulate vascular endothelial growth factor and heat shock protein-70, attenuate perifollicular inflammatory infiltrates, and enhance transdermal delivery via laser-assisted drug delivery.\n\n[상세 내용] (논문 전문 3개 섹션에서 발췌)\n\n◆ 배경 — Introduction and background\n  · Androgenetic alopecia (AGA) is the most common form of progressive hair loss worldwide, affecting a substantial proportion of men and women across their lifespans.\n  · Pathogenetically, AGA is characterized by the gradual, androgen-dependent transformation of terminal hair follicles into miniaturized, vellus-like hairs (short, fine, lightly pigmented shafts) across genetically susceptible frontotemporal and vertex scalp zones.\n  · Nevertheless, published clinical outcomes remain variable, with non-responder rates reported between 20% and 45% across studies.\n\n◆ 그 밖의 내용 — Review\n  · Thulium (atomic number 69) is a rare-earth lanthanide element used as the active doping medium in 1,927 nm NAFTL; this wavelength targets tissue water as its primary chromophore, with an intermediate absorption profile between that of 1550 nm erbium-doped lasers and ablative 2940 nm erbium-doped yttrium aluminum garnet (Er:YAG) or 10,600 nm carbon dioxide (CO₂) platforms.\n  · At low-to-moderate pulse energies (5-6 mJ), 1,927 nm NAFTL creates microscopic thermal zones (MTZs) extending through the epidermis into the papillary and upper reticular dermis (150-350 µm in depth) while preserving an intact stratum corneum.\n\n◆ 결론 — Conclusions\n  · The biological performance of autologous cellular therapies in androgenetic alopecia depends not only on progenitor cell yield but also on the receptivity of the recipient scalp microenvironment.\n  · Delivering non-vascularized micrografts into an unconditioned, hypoxic, inflamed, and dihydrotestosterone-dominant tissue bed may contribute substantially to early cellular attrition and inconsistent clinical responses.\n  · Preconditioning the follicular niche through a structured, multiweek priming phase combining a 1,927-nm NAFTL, intradermal dutasteride mesotherapy, autologous PRP, and topical copper tripeptide-1 provides a biologically coherent, device-neutral clinical framework for early-to-moderate androgenetic alopecia.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43151991/",
+    "reference_title": "Pre-procedural Scalp Priming in Androgenetic Alopecia: A Mechanistic Literature Review and Proposed Multimodal Clinical Framework",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_05_paper_table.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [
+      {
+        "kind": "table",
+        "label": "Table 1",
+        "caption": "Proposed multimodal scalp priming and regenerative treatment schedule for early-to-moderate androgenetic alopecia.Proposed staged multimodal framework for Norwood-Hamilton Grades I-III and Ludwig Grades I-II androgenetic alopecia.NAFTL, non-ablative fractional thulium fiber laser; MTZ, microscopic thermal zone; 5αR, 5-alpha-reductase; VEGF, vascular endothelial growth factor; PRP, platelet-rich plasma; DHT, dihydrotestosterone; LADD, laser-assisted drug delivery; GHK-Cu, copper tripeptide-1; W, watts; mJ, millijoules; G, gauge; W16, Week 16; W20, Week 20",
+        "rows": [
+          [
+            "Protocol stage",
+            "Visit timeline",
+            "Core interventions",
+            "Mechanistic and proposed clinical endpoint"
+          ],
+          [
+            "Phase I: Priming",
+            "Week 0 (Initiation 1)",
+            "1. Baseline trichoscopy [10]; 2. 1,927 nm NAFTL (5 W, 5 mJ, 100 MTZ/cm²) [21,23]; 3. Intradermal dutasteride (0.05%, 0.05 mL/site, 1 cm grid) [25,27]; 4. Autologous PRP (30G, 2.0 mm depth, 0.1 mL/cm²) [30,32]",
+            "Create initial MTZs; initiate local 5αR I/II blockade; stimulate VEGF expression and dermal papilla Akt phosphorylation [21,24,32]"
+          ],
+          [
+            "Phase I: Priming",
+            "Week 2 (Initiation 2)",
+            "1. 1,927 nm NAFTL (5 W, 5 mJ, 100 MTZ/cm²) [21,23]; 2. Intradermal dutasteride (0.05%, 1 cm grid) [27]; 3. Autologous PRP (0.1 mL/cm²) [30]",
+            "Reinforce local DHT suppression; expand perifollicular microcapillary bed; attenuate peripilar T-cell infiltration [21,26,32]"
+          ],
+          [
+            "Phase II: Latency",
+            "Weeks 3-5",
+            "No invasive procedures",
+            "Epidermal barrier recovery; resolution of transient inflammation; stabilization of neoangiogenesis [21,22]"
+          ],
+          [
+            "Phase III: Master Session",
+            "Week 6 (Engraftment)",
+            "1. Pre-Master trichoscopy [10]; 2. Harvest 3 × 2.5 mm occipital biopsies + mechanical disaggregation (50 µm filter, 1.5 mL saline) [16,35,36]; 3. Dual-spin PRP (4-6× baseline) [30]; 4. Tri-Pass 1,927 nm NAFTL + micrograft and deep PRP injection [16,21,32]; 5. Topical sterile GHK-Cu under 20-min silicone occlusion [22,39]",
+            "Deliver viable homologous progenitor cells into a hyper-perfused, DHT-depleted, quiescent dermal niche with LADD peptide support [16,22,39]"
+          ],
+          [
+            "Phase IV: Protection",
+            "Weeks 7-9",
+            "No invasive procedures",
+            "Undisturbed cellular adherence, plasma imbibition, and microcapillary integration [18,19]"
+          ],
+          [
+            "Phase V: Consolidation",
+            "Week 10 (and every two weeks through W16 for Grades I-II or W20 for Grade III)",
+            "1. 1,927 nm NAFTL (3 W, 4 mJ, 100 MTZ/cm²) [21]; 2. Intradermal dutasteride (0.05%) [27]; 3. Autologous PRP [17,34]",
+            "Sustain anagen signaling and localized 5αR blockade; support vellus-to-terminal conversion [17,21,27]"
+          ],
+          [
+            "Phase VI: Maintenance",
+            "Week 20+",
+            "Final trichoscopy assessment [10]; transition to quarterly single sessions (every 12-16 weeks) [27]",
+            "Long-term preservation of follicular density and shaft caliber [18,27]"
+          ]
+        ]
+      }
+    ],
+    "paper_source": {
+      "pmcid": "PMC13843380",
+      "license_note": "재사용 가능 라이선스"
+    },
+    "paper_skip_reason": null,
+    "paper_figure_note": null
+  }
+}
