@@ -1,0 +1,34 @@
+[훅] 두타스테리드 오늘 나온 최신 연구를 정리했습니다
+
+[논문 정보]
+제목: Comprehensive Analytical Profiling of Dutasteride and Tadalafil: From Method Development and Validation to Stability Assessment and Regulatory Compliance
+저널: Critical reviews in analytical chemistry
+저자: Valand N, Kachhiya HM, Chhalotiya U 외
+발행: 2026 Dec 7
+원문: https://pubmed.ncbi.nlm.nih.gov/43150735/
+
+[한눈에 보기]
+- The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.
+- However, their distinct physicochemical properties pose significant analytical challenges.
+- This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements.
+
+[상세 내용] (초록 2개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+
+◆ 배경 — Background (자동 구분)
+  · The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.
+  · However, their distinct physicochemical properties pose significant analytical challenges.
+
+◆ 주요 결과 — Results (자동 구분)
+  · This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements.
+  · Published evidence involving individual drugs and combination products is critically assessed to distinguish directly established findings from transferable methodological approaches.
+  · Particular attention is given to chromatographic selectivity, sample preparation, method robustness, degradation product separation, sustainability, and analytical lifecycle management.
+  · A major research gap is identified regarding the limited availability of validated, stability-indicating methods for simultaneous Dutasteride and Tadalafil analysis.
+  · RP-HPLC offers a practical platform for routine quality control, while PDA/DAD and mass spectrometry provide complementary capabilities for selectivity assessment and degradation product characterisation.
+  · Accordingly, an integrated analytical development strategy incorporating analytical target profiling, risk assessment, DoE-based optimisation, forced degradation, orthogonal characterisation, and validation in accordance with ICH Q2(R2) is proposed to achieve robust, sustainable, and regulatory-compliant analytical control.
+
+[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
+
+------------------------------------------------------------
+※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).
+   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.
+   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.

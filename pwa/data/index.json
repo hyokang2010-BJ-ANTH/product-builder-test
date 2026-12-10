@@ -1,7 +1,20 @@
 {
-  "count": 101,
-  "updated": "2026-12-09",
+  "count": 102,
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-10",
+      "dir": "2026-12-10",
+      "title": "Comprehensive Analytical Profiling of Dutasteride and Tadalafil: From Method Development and Validation to Stability Assessment and Regulatory Compliance",
+      "journal": "Critical reviews in analytical chemistry",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150735/",
+      "hook_accent": "두타스테리드",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-10/paper_card.png",
+      "pptx": "2026-12-10/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-09",
       "dir": "2026-12-09",

@@ -1,32 +1,30 @@
-[훅] 남성형 탈모 오늘 나온 최신 연구를 정리했습니다
+[훅] 두타스테리드 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Pre-procedural Scalp Priming in Androgenetic Alopecia: A Mechanistic Literature Review and Proposed Multimodal Clinical Framework
-저널: Cureus
-저자: Ismail AH 외
-발행: 2026 Dec
-원문: https://pubmed.ncbi.nlm.nih.gov/43151991/
+제목: Comprehensive Analytical Profiling of Dutasteride and Tadalafil: From Method Development and Validation to Stability Assessment and Regulatory Compliance
+저널: Critical reviews in analytical chemistry
+저자: Valand N, Kachhiya HM, Chhalotiya U 외
+발행: 2026 Dec 7
+원문: https://pubmed.ncbi.nlm.nih.gov/43150735/
 
 [한눈에 보기]
-- Androgenetic alopecia is a progressive, androgen-dependent disorder characterized by follicular miniaturization, perifollicular microvascular rarefaction, chronic low-grade micro-inflammation, and fibrotic remodeling of the dermal extracellular matrix.
-- This narrative review synthesizes molecular, preclinical, and clinical literature from PubMed/MEDLINE, Embase, and Scopus through November 2026 to evaluate the biological rationale for pre-procedural scalp priming prior to autologous cellular delivery.
-- Evidence across individual modalities indicates that conditioning the recipient follicular niche with localized dual 5-alpha-reductase inhibition via intradermal dutasteride, sub-ablative 1927 nm fractional thulium fiber laser photothermolysis, autologous platelet-rich plasma, and topical copper tripeptide-1 can substantially lower local follicular dihydrotestosterone, upregulate vascular endothelial growth factor and heat shock protein-70, attenuate perifollicular inflammatory infiltrates, and enhance transdermal delivery via laser-assisted drug delivery.
+- The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.
+- However, their distinct physicochemical properties pose significant analytical challenges.
+- This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements.
 
-[상세 내용] (논문 전문 3개 섹션에서 발췌)
+[상세 내용] (초록 2개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 배경 — Introduction and background
-  · Androgenetic alopecia (AGA) is the most common form of progressive hair loss worldwide, affecting a substantial proportion of men and women across their lifespans.
-  · Pathogenetically, AGA is characterized by the gradual, androgen-dependent transformation of terminal hair follicles into miniaturized, vellus-like hairs (short, fine, lightly pigmented shafts) across genetically susceptible frontotemporal and vertex scalp zones.
-  · Nevertheless, published clinical outcomes remain variable, with non-responder rates reported between 20% and 45% across studies.
+◆ 배경 — Background (자동 구분)
+  · The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.
+  · However, their distinct physicochemical properties pose significant analytical challenges.
 
-◆ 그 밖의 내용 — Review
-  · Thulium (atomic number 69) is a rare-earth lanthanide element used as the active doping medium in 1,927 nm NAFTL; this wavelength targets tissue water as its primary chromophore, with an intermediate absorption profile between that of 1550 nm erbium-doped lasers and ablative 2940 nm erbium-doped yttrium aluminum garnet (Er:YAG) or 10,600 nm carbon dioxide (CO₂) platforms.
-  · At low-to-moderate pulse energies (5-6 mJ), 1,927 nm NAFTL creates microscopic thermal zones (MTZs) extending through the epidermis into the papillary and upper reticular dermis (150-350 µm in depth) while preserving an intact stratum corneum.
-
-◆ 결론 — Conclusions
-  · The biological performance of autologous cellular therapies in androgenetic alopecia depends not only on progenitor cell yield but also on the receptivity of the recipient scalp microenvironment.
-  · Delivering non-vascularized micrografts into an unconditioned, hypoxic, inflamed, and dihydrotestosterone-dominant tissue bed may contribute substantially to early cellular attrition and inconsistent clinical responses.
-  · Preconditioning the follicular niche through a structured, multiweek priming phase combining a 1,927-nm NAFTL, intradermal dutasteride mesotherapy, autologous PRP, and topical copper tripeptide-1 provides a biologically coherent, device-neutral clinical framework for early-to-moderate androgenetic alopecia.
+◆ 주요 결과 — Results (자동 구분)
+  · This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements.
+  · Published evidence involving individual drugs and combination products is critically assessed to distinguish directly established findings from transferable methodological approaches.
+  · Particular attention is given to chromatographic selectivity, sample preparation, method robustness, degradation product separation, sustainability, and analytical lifecycle management.
+  · A major research gap is identified regarding the limited availability of validated, stability-indicating methods for simultaneous Dutasteride and Tadalafil analysis.
+  · RP-HPLC offers a practical platform for routine quality control, while PDA/DAD and mass spectrometry provide complementary capabilities for selectivity assessment and degradation product characterisation.
+  · Accordingly, an integrated analytical development strategy incorporating analytical target profiling, risk assessment, DoE-based optimisation, forced degradation, orthogonal characterisation, and validation in accordance with ICH Q2(R2) is proposed to achieve robust, sustainable, and regulatory-compliant analytical control.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
