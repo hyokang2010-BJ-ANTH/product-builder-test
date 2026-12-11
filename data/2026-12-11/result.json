@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-11",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43164994",
+    "title": "[Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]",
+    "journal": "Dermatologie (Heidelberg, Germany)",
+    "pub_date": "2026 Dec 10",
+    "authors": [
+      "Schneller A",
+      "Welzel J"
+    ],
+    "pubtypes": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164994/",
+    "id": "pmid:43164994",
+    "abstract": "A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil. After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography. Acuity and symptoms normalized within 3 weeks after discontinuation. We classify the case as a possible adverse drug reaction."
+  },
+  "script": {
+    "hook": "미녹시딜 오늘 나온 최신 연구를 정리했습니다",
+    "hook_accent": "미녹시딜",
+    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+    "intro": "《Dermatologie (Heidelberg, Germany)》 - [Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]",
+    "highlights": [
+      "A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil.",
+      "After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.",
+      "Acuity and symptoms normalized within 3 weeks after discontinuation."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Background (자동 구분)",
+        "kind": "intro",
+        "sentences": [
+          "A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results (자동 구분)",
+        "kind": "results",
+        "sentences": [
+          "After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.",
+          "Acuity and symptoms normalized within 3 weeks after discontinuation.",
+          "We classify the case as a possible adverse drug reaction."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 미녹시딜 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: [Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]\n저널: Dermatologie (Heidelberg, Germany)\n저자: Schneller A, Welzel J 외\n발행: 2026 Dec 10\n원문: https://pubmed.ncbi.nlm.nih.gov/43164994/\n\n[한눈에 보기]\n- A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil.\n- After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.\n- Acuity and symptoms normalized within 3 weeks after discontinuation.\n\n[상세 내용] (초록 2개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil.\n\n◆ 주요 결과 — Results (자동 구분)\n  · After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.\n  · Acuity and symptoms normalized within 3 weeks after discontinuation.\n  · We classify the case as a possible adverse drug reaction.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43164994/",
+    "reference_title": "[Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}

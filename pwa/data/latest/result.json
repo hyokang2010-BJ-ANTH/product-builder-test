@@ -1,33 +1,32 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "topic": {
     "source_type": "paper",
-    "pmid": "43150735",
-    "title": "Comprehensive Analytical Profiling of Dutasteride and Tadalafil: From Method Development and Validation to Stability Assessment and Regulatory Compliance",
-    "journal": "Critical reviews in analytical chemistry",
-    "pub_date": "2026 Dec 7",
+    "pmid": "43164994",
+    "title": "[Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]",
+    "journal": "Dermatologie (Heidelberg, Germany)",
+    "pub_date": "2026 Dec 10",
     "authors": [
-      "Valand N",
-      "Kachhiya HM",
-      "Chhalotiya U"
+      "Schneller A",
+      "Welzel J"
     ],
     "pubtypes": [
-      "Journal Article",
-      "Review"
+      "English Abstract",
+      "Journal Article"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43150735/",
-    "id": "pmid:43150735",
-    "abstract": "The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination. However, their distinct physicochemical properties pose significant analytical challenges. This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements. Published evidence involving individual drugs and combination products is critically assessed to distinguish directly established findings from transferable methodological approaches. Particular attention is given to chromatographic selectivity, sample preparation, method robustness, degradation product separation, sustainability, and analytical lifecycle management. A major research gap is identified regarding the limited availability of validated, stability-indicating methods for simultaneous Dutasteride and Tadalafil analysis. RP-HPLC offers a practical platform for routine quality control, while PDA/DAD and mass spectrometry provide complementary capabilities for selectivity assessment and degradation product characterisation. Accordingly, an integrated analytical development strategy incorporating analytical target profiling, risk assessment, DoE-based optimisation, forced degradation, orthogonal characterisation, and validation in accordance with ICH Q2(R2) is proposed to achieve robust, sustainable, and regulatory-compliant analytical control."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164994/",
+    "id": "pmid:43164994",
+    "abstract": "A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil. After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography. Acuity and symptoms normalized within 3 weeks after discontinuation. We classify the case as a possible adverse drug reaction."
   },
   "script": {
-    "hook": "두타스테리드 오늘 나온 최신 연구를 정리했습니다",
-    "hook_accent": "두타스테리드",
+    "hook": "미녹시딜 오늘 나온 최신 연구를 정리했습니다",
+    "hook_accent": "미녹시딜",
     "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
-    "intro": "《Critical reviews in analytical chemistry》 - Comprehensive Analytical Profiling of Dutasteride and Tadalafil: From Method Development and Validation to Stability Assessment and Regulatory Compliance",
+    "intro": "《Dermatologie (Heidelberg, Germany)》 - [Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]",
     "highlights": [
-      "The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.",
-      "However, their distinct physicochemical properties pose significant analytical challenges.",
-      "This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements."
+      "A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil.",
+      "After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.",
+      "Acuity and symptoms normalized within 3 weeks after discontinuation."
     ],
     "sections": [
       {
@@ -35,8 +34,7 @@
         "title": "Background (자동 구분)",
         "kind": "intro",
         "sentences": [
-          "The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.",
-          "However, their distinct physicochemical properties pose significant analytical challenges."
+          "A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil."
         ]
       },
       {
@@ -44,19 +42,16 @@
         "title": "Results (자동 구분)",
         "kind": "results",
         "sentences": [
-          "This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements.",
-          "Published evidence involving individual drugs and combination products is critically assessed to distinguish directly established findings from transferable methodological approaches.",
-          "Particular attention is given to chromatographic selectivity, sample preparation, method robustness, degradation product separation, sustainability, and analytical lifecycle management.",
-          "A major research gap is identified regarding the limited availability of validated, stability-indicating methods for simultaneous Dutasteride and Tadalafil analysis.",
-          "RP-HPLC offers a practical platform for routine quality control, while PDA/DAD and mass spectrometry provide complementary capabilities for selectivity assessment and degradation product characterisation.",
-          "Accordingly, an integrated analytical development strategy incorporating analytical target profiling, risk assessment, DoE-based optimisation, forced degradation, orthogonal characterisation, and validation in accordance with ICH Q2(R2) is proposed to achieve robust, sustainable, and regulatory-compliant analytical control."
+          "After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.",
+          "Acuity and symptoms normalized within 3 weeks after discontinuation.",
+          "We classify the case as a possible adverse drug reaction."
         ]
       }
     ],
     "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
-    "full_script": "[훅] 두타스테리드 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Comprehensive Analytical Profiling of Dutasteride and Tadalafil: From Method Development and Validation to Stability Assessment and Regulatory Compliance\n저널: Critical reviews in analytical chemistry\n저자: Valand N, Kachhiya HM, Chhalotiya U 외\n발행: 2026 Dec 7\n원문: https://pubmed.ncbi.nlm.nih.gov/43150735/\n\n[한눈에 보기]\n- The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.\n- However, their distinct physicochemical properties pose significant analytical challenges.\n- This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements.\n\n[상세 내용] (초록 2개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · The increasing importance of Dutasteride and Tadalafil in combination therapy for benign prostatic hyperplasia highlights the need for reliable analytical methods for their simultaneous quantification, stability assessment, and degradation product discrimination.\n  · However, their distinct physicochemical properties pose significant analytical challenges.\n\n◆ 주요 결과 — Results (자동 구분)\n  · This critical review evaluates current analytical approaches, including reversed-phase high-performance liquid chromatography (RP-HPLC), high-performance thin-layer chromatography (HPTLC), spectroscopic techniques, LC-MS/MS, stability-indicating methods, forced degradation studies, dissolution analysis, analytical quality by design, design of experiments (DoE), green analytical chemistry, and regulatory requirements.\n  · Published evidence involving individual drugs and combination products is critically assessed to distinguish directly established findings from transferable methodological approaches.\n  · Particular attention is given to chromatographic selectivity, sample preparation, method robustness, degradation product separation, sustainability, and analytical lifecycle management.\n  · A major research gap is identified regarding the limited availability of validated, stability-indicating methods for simultaneous Dutasteride and Tadalafil analysis.\n  · RP-HPLC offers a practical platform for routine quality control, while PDA/DAD and mass spectrometry provide complementary capabilities for selectivity assessment and degradation product characterisation.\n  · Accordingly, an integrated analytical development strategy incorporating analytical target profiling, risk assessment, DoE-based optimisation, forced degradation, orthogonal characterisation, and validation in accordance with ICH Q2(R2) is proposed to achieve robust, sustainable, and regulatory-compliant analytical control.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
-    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43150735/",
-    "reference_title": "Comprehensive Analytical Profiling of Dutasteride and Tadalafil: From Method Development and Validation to Stability Assessment and Regulatory Compliance",
+    "full_script": "[훅] 미녹시딜 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: [Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]\n저널: Dermatologie (Heidelberg, Germany)\n저자: Schneller A, Welzel J 외\n발행: 2026 Dec 10\n원문: https://pubmed.ncbi.nlm.nih.gov/43164994/\n\n[한눈에 보기]\n- A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil.\n- After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.\n- Acuity and symptoms normalized within 3 weeks after discontinuation.\n\n[상세 내용] (초록 2개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · A 32-year-old man with androgenetic alopecia (Norwood-Hamilton grade I) was switched to oral minoxidil 1.25 mg daily after 6 months of unsuccessful topical minoxidil.\n\n◆ 주요 결과 — Results (자동 구분)\n  · After 3 weeks, he developed reduced visual acuity (uncorrected 0.2 right, 0.5 left) and an acute increase in pre-existing floaters, with unchanged refraction and unremarkable slit-lamp examination, fundoscopy, and optical coherence tomography.\n  · Acuity and symptoms normalized within 3 weeks after discontinuation.\n  · We classify the case as a possible adverse drug reaction.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43164994/",
+    "reference_title": "[Reversible visual disturbance under oral minoxidil : Case report on ocular side effects of low-dose therapy for androgenetic alopecia]",
     "reference_type": "paper"
   },
   "assets": {
