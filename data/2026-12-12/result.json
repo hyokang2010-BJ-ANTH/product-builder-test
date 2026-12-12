@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-12",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43170858",
+    "title": "Dosimetric predictors of radiation-induced persistent alopecia in brain tumor patients using photogrammetry",
+    "journal": "Journal of neuro-oncology",
+    "pub_date": "2026 Dec 11",
+    "authors": [
+      "Topal HK",
+      "Korkmaz Kadıoğlu Ö",
+      "Dağdelen M"
+    ],
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170858/",
+    "id": "pmid:43170858",
+    "abstract": "Background: The aim of this study was to investigate the association between radiation dose-volume parameters and the development of alopecia using a photogrammetric method in patients undergoing cranial radiotherapy (RT). Methods: A total of 72 patients who received RT for brain tumors were included in the analysis, 18 of whom developed score 2-3 alopecia. Patients with alopecia constituted the study group, whereas those without hair loss constituted the control group. For each patient, the scalp hair follicle layer was contoured to a depth of 4 mm from the skin surface. Alopecia volume was quantitatively assessed in 18 patients using photogrammetry, a technique for estimating 3-dimensional (3D) models from overlapping 2-dimensional (2D) image sequences. Whole-scalp dose-volume data, predicted scalp doses and volumes, and alopecia region volumes (available for this subset of patients) were analyzed using the Mann-Whitney U test, Chi-square test, and Spearman correlation. Results: The median follow-up duration was 28.5 (range: 6-75) months. Analysis of the whole scalp dose and volume in patients with persistent alopecia revealed V25Gy (volume receiving at least 25 Gy), V30Gy (volume receiving at least 30 Gy), V35Gy (volume receiving at least 35 Gy), Dmax (maximum dose received by the structure) and Dmean (mean dose received by the structure) were significantly associated with alopecia (p = 0.004, 0.006, 0.015, 0.022, 0.008, respectively). Additionally, analysis of predicted scalp volumes and doses demonstrated significant associations between persistent alopecia and V25Gy (p < 0.001), V30Gy (p = 0.001), V35Gy (p = 0.008), D50% (dose received by 50% of the structure volume) (p < 0.001) and Dmean (p < 0.001). Conclusion: For permanent alopecia due to radiotherapy, statistical significance was shown at different doses and volumes in our study. In addition, photogrammetry is a noninvasive and feasible method for the evaluation of alopecia volumes."
+  },
+  "script": {
+    "hook": "50% 이 숫자, 탈모 연구가 새로 내놨습니다",
+    "hook_accent": "50%",
+    "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+    "intro": "《Journal of neuro-oncology》 - Dosimetric predictors of radiation-induced persistent alopecia in brain tumor patients using photogrammetry",
+    "highlights": [
+      "Methods: A total of 72 patients who received RT for brain tumors were included in the analysis, 18 of whom developed score 2-3 alopecia.",
+      "Analysis of the whole scalp dose and volume in patients with persistent alopecia revealed V25Gy (volume receiving at least 25 Gy), V30Gy (volume receiving at least 30 Gy), V35Gy (volume receiving at least 35 Gy), Dmax (maximum dose received by the structure) and Dmean (mean dose received by the structure) were significantly associated with alopecia (p = 0.004, 0.006, 0.015, 0.022, 0.008, respectively).",
+      "Additionally, analysis of predicted scalp volumes and doses demonstrated significant associations between persistent alopecia and V25Gy (p < 0.001), V30Gy (p = 0.001), V35Gy (p = 0.008), D50% (dose received by 50% of the structure volume) (p < 0.001) and Dmean (p < 0.001)."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Background",
+        "kind": "intro",
+        "sentences": [
+          "The aim of this study was to investigate the association between radiation dose-volume parameters and the development of alopecia using a photogrammetric method in patients undergoing cranial radiotherapy (RT)."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods",
+        "kind": "methods",
+        "sentences": [
+          "A total of 72 patients who received RT for brain tumors were included in the analysis, 18 of whom developed score 2-3 alopecia.",
+          "Patients with alopecia constituted the study group, whereas those without hair loss constituted the control group.",
+          "For each patient, the scalp hair follicle layer was contoured to a depth of 4 mm from the skin surface.",
+          "Alopecia volume was quantitatively assessed in 18 patients using photogrammetry, a technique for estimating 3-dimensional (3D) models from overlapping 2-dimensional (2D) image sequences.",
+          "Whole-scalp dose-volume data, predicted scalp doses and volumes, and alopecia region volumes (available for this subset of patients) were analyzed using the Mann-Whitney U test, Chi-square test, and Spearman correlation."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
+        "sentences": [
+          "The median follow-up duration was 28.5 (range: 6-75) months.",
+          "Analysis of the whole scalp dose and volume in patients with persistent alopecia revealed V25Gy (volume receiving at least 25 Gy), V30Gy (volume receiving at least 30 Gy), V35Gy (volume receiving at least 35 Gy), Dmax (maximum dose received by the structure) and Dmean (mean dose received by the structure) were significantly associated with alopecia (p = 0.004, 0.006, 0.015, 0.022, 0.008, respectively).",
+          "Additionally, analysis of predicted scalp volumes and doses demonstrated significant associations between persistent alopecia and V25Gy (p < 0.001), V30Gy (p = 0.001), V35Gy (p = 0.008), D50% (dose received by 50% of the structure volume) (p < 0.001) and Dmean (p < 0.001)."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusion",
+        "kind": "conclusion",
+        "sentences": [
+          "For permanent alopecia due to radiotherapy, statistical significance was shown at different doses and volumes in our study.",
+          "In addition, photogrammetry is a noninvasive and feasible method for the evaluation of alopecia volumes."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 50% 이 숫자, 탈모 연구가 새로 내놨습니다\n\n[논문 정보]\n제목: Dosimetric predictors of radiation-induced persistent alopecia in brain tumor patients using photogrammetry\n저널: Journal of neuro-oncology\n저자: Topal HK, Korkmaz Kadıoğlu Ö, Dağdelen M 외\n발행: 2026 Dec 11\n원문: https://pubmed.ncbi.nlm.nih.gov/43170858/\n\n[한눈에 보기]\n- Methods: A total of 72 patients who received RT for brain tumors were included in the analysis, 18 of whom developed score 2-3 alopecia.\n- Analysis of the whole scalp dose and volume in patients with persistent alopecia revealed V25Gy (volume receiving at least 25 Gy), V30Gy (volume receiving at least 30 Gy), V35Gy (volume receiving at least 35 Gy), Dmax (maximum dose received by the structure) and Dmean (mean dose received by the structure) were significantly associated with alopecia (p = 0.004, 0.006, 0.015, 0.022, 0.008, respectively).\n- Additionally, analysis of predicted scalp volumes and doses demonstrated significant associations between persistent alopecia and V25Gy (p < 0.001), V30Gy (p = 0.001), V35Gy (p = 0.008), D50% (dose received by 50% of the structure volume) (p < 0.001) and Dmean (p < 0.001).\n\n[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background\n  · The aim of this study was to investigate the association between radiation dose-volume parameters and the development of alopecia using a photogrammetric method in patients undergoing cranial radiotherapy (RT).\n\n◆ 연구 방법 — Methods\n  · A total of 72 patients who received RT for brain tumors were included in the analysis, 18 of whom developed score 2-3 alopecia.\n  · Patients with alopecia constituted the study group, whereas those without hair loss constituted the control group.\n  · For each patient, the scalp hair follicle layer was contoured to a depth of 4 mm from the skin surface.\n  · Alopecia volume was quantitatively assessed in 18 patients using photogrammetry, a technique for estimating 3-dimensional (3D) models from overlapping 2-dimensional (2D) image sequences.\n  · Whole-scalp dose-volume data, predicted scalp doses and volumes, and alopecia region volumes (available for this subset of patients) were analyzed using the Mann-Whitney U test, Chi-square test, and Spearman correlation.\n\n◆ 주요 결과 — Results\n  · The median follow-up duration was 28.5 (range: 6-75) months.\n  · Analysis of the whole scalp dose and volume in patients with persistent alopecia revealed V25Gy (volume receiving at least 25 Gy), V30Gy (volume receiving at least 30 Gy), V35Gy (volume receiving at least 35 Gy), Dmax (maximum dose received by the structure) and Dmean (mean dose received by the structure) were significantly associated with alopecia (p = 0.004, 0.006, 0.015, 0.022, 0.008, respectively).\n  · Additionally, analysis of predicted scalp volumes and doses demonstrated significant associations between persistent alopecia and V25Gy (p < 0.001), V30Gy (p = 0.001), V35Gy (p = 0.008), D50% (dose received by 50% of the structure volume) (p < 0.001) and Dmean (p < 0.001).\n\n◆ 결론 — Conclusion\n  · For permanent alopecia due to radiotherapy, statistical significance was shown at different doses and volumes in our study.\n  · In addition, photogrammetry is a noninvasive and feasible method for the evaluation of alopecia volumes.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43170858/",
+    "reference_title": "Dosimetric predictors of radiation-induced persistent alopecia in brain tumor patients using photogrammetry",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}

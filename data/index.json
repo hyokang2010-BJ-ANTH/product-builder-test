@@ -1,7 +1,20 @@
 {
-  "count": 103,
-  "updated": "2026-12-11",
+  "count": 104,
+  "updated": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-12",
+      "dir": "2026-12-12",
+      "title": "Dosimetric predictors of radiation-induced persistent alopecia in brain tumor patients using photogrammetry",
+      "journal": "Journal of neuro-oncology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170858/",
+      "hook_accent": "50%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-12/paper_card.png",
+      "pptx": "2026-12-12/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-11",
       "dir": "2026-12-11",
