@@ -1,37 +1,48 @@
-[훅] 50% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 오늘의 논문 Biology에 실린 새 연구입니다
 
 [논문 정보]
-제목: Dosimetric predictors of radiation-induced persistent alopecia in brain tumor patients using photogrammetry
-저널: Journal of neuro-oncology
-저자: Topal HK, Korkmaz Kadıoğlu Ö, Dağdelen M 외
-발행: 2026 Dec 11
-원문: https://pubmed.ncbi.nlm.nih.gov/43170858/
+제목: ANXA1-RAC2 Interaction Accompanies Stage-Dependent JNK Activation and Apoptosis-Related Signaling During Hair Follicle Cycling
+저널: Biology
+저자: Li Y, Wang R, Xu Z 외
+발행: 2026 Nov 30
+원문: https://pubmed.ncbi.nlm.nih.gov/43177407/
 
 [한눈에 보기]
-- Methods: A total of 72 patients who received RT for brain tumors were included in the analysis, 18 of whom developed score 2-3 alopecia.
-- Analysis of the whole scalp dose and volume in patients with persistent alopecia revealed V25Gy (volume receiving at least 25 Gy), V30Gy (volume receiving at least 30 Gy), V35Gy (volume receiving at least 35 Gy), Dmax (maximum dose received by the structure) and Dmean (mean dose received by the structure) were significantly associated with alopecia (p = 0.004, 0.006, 0.015, 0.022, 0.008, respectively).
-- Additionally, analysis of predicted scalp volumes and doses demonstrated significant associations between persistent alopecia and V25Gy (p < 0.001), V30Gy (p = 0.001), V35Gy (p = 0.008), D50% (dose received by 50% of the structure volume) (p < 0.001) and Dmean (p < 0.001).
+- We examined genotype-associated phenotypes and molecular changes in a depilation-synchronized C57BL/6 mouse model with wild-type, Anxa1-knockout (KO), and Anxa1-overexpressing (OE) groups.
+- Co-immunoprecipitation coupled with mass spectrometry identified 283 candidate ANXA1-associated proteins, and RAC2 was selected for further investigation.
+- During anagen, ANXA1 overexpression was associated with increased JNK activation, a reduced BCL2/BAX ratio, and increased Caspase-3 cleavage.
 
-[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (논문 전문 5개 섹션에서 발췌)
 
-◆ 배경 — Background
-  · The aim of this study was to investigate the association between radiation dose-volume parameters and the development of alopecia using a photogrammetric method in patients undergoing cranial radiotherapy (RT).
+◆ 배경 — 1. Introduction
+  · Hair follicles are mammalian skin appendage organs that persist throughout life and possess cyclic regeneration abilities, undergoing continuous self-renewal during the lifespan of the organism.
+  · Hair follicle growth and cycling comprise three main stages: anagen, catagen, and telogen.
+  · Cyclical changes are precisely regulated by multiple growth factors and signaling pathways, which coordinate to maintain the dynamic balance of hair follicle cycle transitions and cell fate determination.
 
-◆ 연구 방법 — Methods
-  · A total of 72 patients who received RT for brain tumors were included in the analysis, 18 of whom developed score 2-3 alopecia.
-  · Patients with alopecia constituted the study group, whereas those without hair loss constituted the control group.
-  · For each patient, the scalp hair follicle layer was contoured to a depth of 4 mm from the skin surface.
-  · Alopecia volume was quantitatively assessed in 18 patients using photogrammetry, a technique for estimating 3-dimensional (3D) models from overlapping 2-dimensional (2D) image sequences.
-  · Whole-scalp dose-volume data, predicted scalp doses and volumes, and alopecia region volumes (available for this subset of patients) were analyzed using the Mann-Whitney U test, Chi-square test, and Spearman correlation.
+◆ 연구 방법 — 2. Materials and Methods
+  · Skin tissues were fixed in 4% paraformaldehyde solution (Beijing Solarbio Science & Technology Co., Ltd., Beijing, China) at room temperature, then dehydrated in 60%, 70%, 80%, 95%, and 100% ethanol solutions for 40 min each.
+  · The LC gradient was set from 9% to 38% of mobile phase B over 20 min, increased to 100% at 22 min, and maintained for 30 min.
+  · The cycling program consisted of initial denaturation at 95 °C for 3–10 min, followed by 40 cycles of denaturation at 95 °C for 15 s and annealing/extension at 60 °C for 30 s, with fluorescence acquisition during the 60 °C step.
 
-◆ 주요 결과 — Results
-  · The median follow-up duration was 28.5 (range: 6-75) months.
-  · Analysis of the whole scalp dose and volume in patients with persistent alopecia revealed V25Gy (volume receiving at least 25 Gy), V30Gy (volume receiving at least 30 Gy), V35Gy (volume receiving at least 35 Gy), Dmax (maximum dose received by the structure) and Dmean (mean dose received by the structure) were significantly associated with alopecia (p = 0.004, 0.006, 0.015, 0.022, 0.008, respectively).
-  · Additionally, analysis of predicted scalp volumes and doses demonstrated significant associations between persistent alopecia and V25Gy (p < 0.001), V30Gy (p = 0.001), V35Gy (p = 0.008), D50% (dose received by 50% of the structure volume) (p < 0.001) and Dmean (p < 0.001).
+◆ 주요 결과 — 3. Results
+  · Mass spectrometry analysis identified 876 proteins in the ANXA1 immunoprecipitation group, of which 283 were detected specifically in the ANXA1-IP group and 593 were shared with the IgG control group.
+  · Co-IP results showed that both ANXA1 (~37 kDa) and RAC2 (~21 kDa) were detectable in skin tissue lysates.
+  · The highest-ranked model had an HDOCK score of −224.28 and a score-derived empirical confidence value of 0.8154.
+  · Using an interprotein heavy-atom distance threshold of 5.0 Å, the predicted interface contained 29 ANXA1 residues and 24 RAC2 residues.
+  · During anagen, Rac2 mRNA and RAC2 protein levels in OE mice were significantly increased to 1.61- and 1.44-fold those in WT mice, respectively.
+  · During catagen, Rac2 mRNA and RAC2 protein levels in OE mice were significantly reduced to 0.38- and 0.45-fold those in WT mice, respectively.
+  · In contrast, Rac2 mRNA and RAC2 protein levels in KO mice were significantly increased to 1.10- and 1.27-fold the WT levels, respectively.
 
-◆ 결론 — Conclusion
-  · For permanent alopecia due to radiotherapy, statistical significance was shown at different doses and volumes in our study.
-  · In addition, photogrammetry is a noninvasive and feasible method for the evaluation of alopecia volumes.
+◆ 고찰 — 4. Discussion
+  · As an important member of the annexin family, ANXA1 plays critical roles in diverse biological processes, including inflammation regulation, membrane trafficking, and apoptosis.
+  · Our previous study showed that Anxa1 knockout increased the expression of EGF, NOTCH1, and MKK7, as well as the phosphorylation levels of AKT1 and ERK1/2, whereas ANXA1 overexpression exhibited opposite changes, suggesting the involvement of EGF-related signaling in ANXA1-associated hair follicle growth.
+  · However, the broader network of ANXA1-associated proteins and its potential relationship with molecular changes across different stages of the hair follicle cycle remained incompletely understood.
+  · In the present study, 283 ANXA1-specific associated proteins were identified using Co-IP and MS.
+
+◆ 결론 — 5. Conclusions
+  · Our study demonstrates that altered ANXA1 expression is associated with hair follicle cycle progression, with Anxa1 deficiency associated with more advanced anagen features and Anxa1 overexpression associated with less advanced features.
+  · Reciprocal co-immunoprecipitation and immunofluorescence supported the interaction and spatial overlap of ANXA1 and RAC2 in hair follicles.
+  · RAC2 expression, JNK activation, and apoptosis-related signaling exhibited stage-dependent changes associated with ANXA1 status.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
