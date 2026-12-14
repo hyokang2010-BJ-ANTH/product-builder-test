@@ -1,7 +1,20 @@
 {
-  "count": 105,
-  "updated": "2026-12-13",
+  "count": 106,
+  "updated": "2026-12-14",
   "items": [
+    {
+      "date": "2026-12-14",
+      "dir": "2026-12-14",
+      "title": "Microfluidic-templated super stem cell spheroids enable targeted mitochondrial transfer for minimally invasive androgenetic alopecia treatment",
+      "journal": "Biomaterials",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179754/",
+      "hook_accent": "91.1%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-14/paper_card.png",
+      "pptx": "2026-12-14/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-13",
       "dir": "2026-12-13",
