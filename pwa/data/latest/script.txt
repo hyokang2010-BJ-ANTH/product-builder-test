@@ -1,33 +1,40 @@
-[훅] 91.1% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Microfluidic-templated super stem cell spheroids enable targeted mitochondrial transfer for minimally invasive androgenetic alopecia treatment
-저널: Biomaterials
-저자: Zhang H, Wu X, Yang N 외
-발행: 2026 Dec 9
-원문: https://pubmed.ncbi.nlm.nih.gov/43179754/
+제목: The parent and child experience of alopecia areata: An interpretative phenomenological analysis
+저널: British journal of health psychology
+저자: Raman AS, Hughes O, Thompson AR 외
+발행: 2027 Feb
+원문: https://pubmed.ncbi.nlm.nih.gov/43189052/
 
 [한눈에 보기]
-- Androgenetic alopecia (AGA) is a chronic progressive disorder characterized by hair follicle miniaturization and thinning, closely associated with abnormal androgen metabolism and microenvironmental imbalance.
-- Current therapies offer limited efficacy and frequent recurrence.
-- In a testosterone-induced AGA mouse model, this combined therapy robustly promoted hair regrowth, with average hair length reaching 0.46 cm, skin thickness and hair follicle number in the AGA model group being 58.16% and 91.10% lower than those in the hMito-SCSs group, while effectively suppressing androgen receptor expression and enhancing proliferating cells and microvascular density.
+- Introduction: Alopecia areata (AA) is an inflammatory condition that causes loss of hair on the scalp and body.
+- AA typically begins before the age of 20 and there is no cure.
+- Changes to appearance can have a negative psychosocial impact on people with AA, including anxiety and depression.
 
-[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 배경 — Background (자동 구분)
-  · Androgenetic alopecia (AGA) is a chronic progressive disorder characterized by hair follicle miniaturization and thinning, closely associated with abnormal androgen metabolism and microenvironmental imbalance.
-  · Current therapies offer limited efficacy and frequent recurrence.
+◆ 배경 — Introduction
+  · Alopecia areata (AA) is an inflammatory condition that causes loss of hair on the scalp and body.
+  · AA typically begins before the age of 20 and there is no cure.
+  · Changes to appearance can have a negative psychosocial impact on people with AA, including anxiety and depression.
+  · Despite the frequency of onset in childhood, most of the psychological research into AA focuses on adults.
+  · There is also a gap in the literature for studies examining the psychological impact of childhood AA on children and their parents.
 
-◆ 연구 방법 — Methods (자동 구분)
-  · In this study, we present a microfluidic-templated super stem cell spheroid platform that integrates mitochondrial transplantation with a photo-responsive hydrogel delivery system for AGA treatment.
+◆ 연구 방법 — Methods
+  · This study used Interpretative Phenomenological Analysis (IPA) to investigate the experiences of children with AA and their parents as well as the joint parent-child experience of adjusting to the condition.
 
-◆ 주요 결과 — Results (자동 구분)
-  · Bone marrow mesenchymal stem cells efficiently internalized structurally intact mitochondria and were subsequently compacted into uniform 3D spheroids (Mito-SCSs) via microwell-based microfluidic technology.
-  · The resulting Mito-SCSs exhibited significantly enhanced viability, antioxidant capacity, migratory activity, and mechanical stiffness compared with unloaded spheroids.
-  · In a dihydrotestosterone-induced 3D skin-on-a-chip model, Mito-SCSs achieved targeted mitochondrial transfer to damaged cells, effectively suppressed pro-inflammatory cytokine secretion, and restored mitochondrial energy metabolism-related gene expression.
-  · Transcriptome analysis further revealed significant changes in the expression of genes related to inflammation and metabolism.
-  · After treatment with Mito-SCSs, the MAPK, PI3K-Akt and Wnt signaling pathways were significantly enriched.
-  · For in vivo application, Mito-SCSs were encapsulated in a photo-responsive hydrogel for minimally invasive delivery.
+◆ 주요 결과 — Results
+  · Semi-structured interviews were conducted with four parent-child dyads.
+  · Analysis revealed four super-ordinate themes: 'discovering alopecia', 'a shared experience', 'secrecy and disclosure', and 'towards acceptance'; and fourteen subordinate themes.
+  · Parent-child dyads underwent a similar sequence of stages.
+  · Parents felt dismissed by doctors and were prone to self-blame.
+  · Key sources of distress for parents and children were real and anticipated experiences of stigmatization.
+  · There was a particular burden for female participants related to wig use.
+
+◆ 결론 — Conclusion
+  · Findings highlight the need for parent, teacher, and child specific psychoeducational resources about AA and what to expect, as well as dealing with stigmatisation.
+  · The findings represent the first in-depth analysis of the impact of AA on children and their parents.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

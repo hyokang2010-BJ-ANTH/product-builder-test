@@ -1,7 +1,20 @@
 {
-  "count": 106,
-  "updated": "2026-12-14",
+  "count": 107,
+  "updated": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-15",
+      "dir": "2026-12-15",
+      "title": "The parent and child experience of alopecia areata: An interpretative phenomenological analysis",
+      "journal": "British journal of health psychology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189052/",
+      "hook_accent": "원형탈모",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-15/paper_card.png",
+      "pptx": "2026-12-15/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-14",
       "dir": "2026-12-14",
