@@ -1,7 +1,20 @@
 {
-  "count": 107,
-  "updated": "2026-12-15",
+  "count": 108,
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-16",
+      "dir": "2026-12-16",
+      "title": "From microinjury to hair regrowth: therapeutic potential, treatment parameters, and clinical efficacy of fractional CO₂ laser in alopecia-a systematic review",
+      "journal": "Lasers in medical science",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187830/",
+      "hook_accent": "906명",
+      "hook_sub": "대규모 연구에서 나온 결과입니다",
+      "thumb": "2026-12-16/paper_card.png",
+      "pptx": "2026-12-16/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-15",
       "dir": "2026-12-15",
