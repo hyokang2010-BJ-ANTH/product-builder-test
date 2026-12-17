@@ -1,7 +1,20 @@
 {
-  "count": 109,
-  "updated": "2026-12-17",
+  "count": 110,
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "dir": "2026-12-18",
+      "title": "Single-Cell Transcriptomic Characterization of Regulatory T Cell Dysfunction in Alopecia Areata",
+      "journal": "Immunological investigations",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200834/",
+      "hook_accent": "원형탈모",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-18/paper_card.png",
+      "pptx": "2026-12-18/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-17",
       "dir": "2026-12-17",

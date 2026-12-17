@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-18",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43200834",
+    "title": "Single-Cell Transcriptomic Characterization of Regulatory T Cell Dysfunction in Alopecia Areata",
+    "journal": "Immunological investigations",
+    "pub_date": "2026 Dec 17",
+    "authors": [
+      "Chai S",
+      "Yang X",
+      "Wei J"
+    ],
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200834/",
+    "id": "pmid:43200834",
+    "abstract": "Introduction: Alopecia areata (AA) is an autoimmune hair disease closely linked to immune dysregulation and abnormal immune cell infiltration, but its key regulatory genes and core cell subsets remain unclear. Methods: Public single-cell and bulk transcriptomic datasets were analyzed. Immune cell subsets were clustered and annotated, and a disease-contribution score prioritized Treg cells for downstream analysis. A five-gene diagnostic signature was constructed via LASSO regression, with immune infiltration, enrichment and pseudotime analyses characterizing Treg-associated transcriptional heterogeneity. Results: Several immune cell subsets differed between AA and control skin, with reduced CD4+ regulatory T (Treg) cell proportion. The five-gene (FCGR2A, APOL6, OTUB2, CSDC2, CST1) signature yielded an AUC of 1.000 in the training cohort and 0.911 in the external cohort; training performance may be optimistic as feature discovery and evaluation used the same dataset. APOL6, OTUB2 and CSDC2 positively correlated with Treg abundance, while CST1 correlated negatively. Gene-stratified Treg subsets showed distinct transcriptional programs and altered pseudotime distributions. Conclusions: Treg-associated immune dysregulation is a prominent component of AA immune remodeling. The five genes represent exploratory candidate biomarkers, and these findings generate testable hypotheses for future experimental and clinical validation."
+  },
+  "script": {
+    "hook": "원형탈모 오늘 나온 최신 연구를 정리했습니다",
+    "hook_accent": "원형탈모",
+    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+    "intro": "《Immunological investigations》 - Single-Cell Transcriptomic Characterization of Regulatory T Cell Dysfunction in Alopecia Areata",
+    "highlights": [
+      "Introduction: Alopecia areata (AA) is an autoimmune hair disease closely linked to immune dysregulation and abnormal immune cell infiltration, but its key regulatory genes and core cell subsets remain unclear.",
+      "Methods: Public single-cell and bulk transcriptomic datasets were analyzed.",
+      "The five-gene (FCGR2A, APOL6, OTUB2, CSDC2, CST1) signature yielded an AUC of 1.000 in the training cohort and 0.911 in the external cohort; training performance may be optimistic as feature discovery and evaluation used the same dataset."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Introduction",
+        "kind": "intro",
+        "sentences": [
+          "Alopecia areata (AA) is an autoimmune hair disease closely linked to immune dysregulation and abnormal immune cell infiltration, but its key regulatory genes and core cell subsets remain unclear."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods",
+        "kind": "methods",
+        "sentences": [
+          "Public single-cell and bulk transcriptomic datasets were analyzed.",
+          "Immune cell subsets were clustered and annotated, and a disease-contribution score prioritized Treg cells for downstream analysis.",
+          "A five-gene diagnostic signature was constructed via LASSO regression, with immune infiltration, enrichment and pseudotime analyses characterizing Treg-associated transcriptional heterogeneity."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
+        "sentences": [
+          "Several immune cell subsets differed between AA and control skin, with reduced CD4+ regulatory T (Treg) cell proportion.",
+          "The five-gene (FCGR2A, APOL6, OTUB2, CSDC2, CST1) signature yielded an AUC of 1.000 in the training cohort and 0.911 in the external cohort; training performance may be optimistic as feature discovery and evaluation used the same dataset.",
+          "APOL6, OTUB2 and CSDC2 positively correlated with Treg abundance, while CST1 correlated negatively.",
+          "Gene-stratified Treg subsets showed distinct transcriptional programs and altered pseudotime distributions."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusions",
+        "kind": "conclusion",
+        "sentences": [
+          "Treg-associated immune dysregulation is a prominent component of AA immune remodeling.",
+          "The five genes represent exploratory candidate biomarkers, and these findings generate testable hypotheses for future experimental and clinical validation."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Single-Cell Transcriptomic Characterization of Regulatory T Cell Dysfunction in Alopecia Areata\n저널: Immunological investigations\n저자: Chai S, Yang X, Wei J 외\n발행: 2026 Dec 17\n원문: https://pubmed.ncbi.nlm.nih.gov/43200834/\n\n[한눈에 보기]\n- Introduction: Alopecia areata (AA) is an autoimmune hair disease closely linked to immune dysregulation and abnormal immune cell infiltration, but its key regulatory genes and core cell subsets remain unclear.\n- Methods: Public single-cell and bulk transcriptomic datasets were analyzed.\n- The five-gene (FCGR2A, APOL6, OTUB2, CSDC2, CST1) signature yielded an AUC of 1.000 in the training cohort and 0.911 in the external cohort; training performance may be optimistic as feature discovery and evaluation used the same dataset.\n\n[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Introduction\n  · Alopecia areata (AA) is an autoimmune hair disease closely linked to immune dysregulation and abnormal immune cell infiltration, but its key regulatory genes and core cell subsets remain unclear.\n\n◆ 연구 방법 — Methods\n  · Public single-cell and bulk transcriptomic datasets were analyzed.\n  · Immune cell subsets were clustered and annotated, and a disease-contribution score prioritized Treg cells for downstream analysis.\n  · A five-gene diagnostic signature was constructed via LASSO regression, with immune infiltration, enrichment and pseudotime analyses characterizing Treg-associated transcriptional heterogeneity.\n\n◆ 주요 결과 — Results\n  · Several immune cell subsets differed between AA and control skin, with reduced CD4+ regulatory T (Treg) cell proportion.\n  · The five-gene (FCGR2A, APOL6, OTUB2, CSDC2, CST1) signature yielded an AUC of 1.000 in the training cohort and 0.911 in the external cohort; training performance may be optimistic as feature discovery and evaluation used the same dataset.\n  · APOL6, OTUB2 and CSDC2 positively correlated with Treg abundance, while CST1 correlated negatively.\n  · Gene-stratified Treg subsets showed distinct transcriptional programs and altered pseudotime distributions.\n\n◆ 결론 — Conclusions\n  · Treg-associated immune dysregulation is a prominent component of AA immune remodeling.\n  · The five genes represent exploratory candidate biomarkers, and these findings generate testable hypotheses for future experimental and clinical validation.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43200834/",
+    "reference_title": "Single-Cell Transcriptomic Characterization of Regulatory T Cell Dysfunction in Alopecia Areata",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}
