@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-17",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43197375",
+    "title": "A Dietary Supplement for Androgenetic Alopecia and Chronic Telogen Effluvium: a Randomized Clinical Trial",
+    "journal": "Dermatology and therapy",
+    "pub_date": "2026 Dec 16",
+    "authors": [
+      "Morgado-Carrasco D",
+      "Martínez-Mera C",
+      "Delgado Ojeda J"
+    ],
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197375/",
+    "id": "pmid:43197375",
+    "abstract": "Introduction: Dietary supplements are widely used for androgenetic alopecia (AGA) and chronic telogen effluvium (CTE), although high-quality randomized evidence remains limited. The objective of this study was to evaluate the efficacy and tolerability of an oral dietary supplement containing Serenoa repens, Cucurbita pepo, Humulus lupulus, and Boswellia serrata, vitamins, and micronutrients in capsule and drinkable formulations, in reducing hair loss in men and women with AGA or CTE. Methods: A 24-week, randomized, double-blind, placebo-controlled study was conducted. A total of 264 patients with AGA or CTE were randomized (mean age 44.7 years ± 12.2, 84.1% women) to receive either one capsule daily or a once-daily drinkable formulation, assigned to four groups: group A (active capsules), group B (placebo capsules), group C (active drinkable), and group D (placebo drinkable). Efficacy was assessed by phototrichogram at baseline (T0), 12 weeks (T12w), and 24 weeks (T24w), measuring total hair density (THD) and anagen and telogen hair density and percentages. Results: Active supplementation across both formulations showed a significant improvement in most phototrichogram parameters at T24w in AGA and CTE compared with placebo. In group A (active capsules), the placebo-adjusted difference in THD change from baseline at T24w was +8.26 hairs/cm2 [95% confidence interval (CI) 3.97 to 12.54; p < 0.001]; in the AGA subgroup, +10.50 hairs/cm2 (95% CI 4.76 to 16.24; p < 0.001); and in the CTE subgroup, +6.02 hairs/cm2 (95% CI -0.62 to 12.65; p = 0.074). In group C (active drinkable), this difference was +7.85 hairs/cm2 (95% CI 3.96 to 11.73; p < 0.001). No significant changes were observed in the placebo groups. No serious adverse events occurred, and participants reported high satisfaction. Conclusions: A dietary supplement provided in capsule and drinkable formats demonstrated significant improvements in most objective hair growth parameters with good tolerability in subjects with AGA and CTE. Trial registration: The study was retrospectively registered with ClinicalTrials.gov (NCT07358403) on 22 January 2026."
+  },
+  "script": {
+    "hook": "95% 이 숫자, 탈모 연구가 새로 내놨습니다",
+    "hook_accent": "95%",
+    "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+    "intro": "《Dermatology and therapy》 - A Dietary Supplement for Androgenetic Alopecia and Chronic Telogen Effluvium: a Randomized Clinical Trial",
+    "highlights": [
+      "A total of 264 patients with AGA or CTE were randomized (mean age 44.7 years ± 12.2, 84.1% women) to receive either one capsule daily or a once-daily drinkable formulation, assigned to four groups: group A (active capsules), group B (placebo capsules), group C (active drinkable), and group D (placebo drinkable).",
+      "In group A (active capsules), the placebo-adjusted difference in THD change from baseline at T24w was +8.26 hairs/cm2 [95% confidence interval (CI) 3.97 to 12.54; p < 0.001]; in the AGA subgroup, +10.50 hairs/cm2 (95% CI 4.76 to 16.24; p < 0.001); and in the CTE subgroup, +6.02 hairs/cm2 (95% CI -0.62 to 12.65; p = 0.074).",
+      "In group C (active drinkable), this difference was +7.85 hairs/cm2 (95% CI 3.96 to 11.73; p < 0.001)."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Introduction",
+        "kind": "intro",
+        "sentences": [
+          "Dietary supplements are widely used for androgenetic alopecia (AGA) and chronic telogen effluvium (CTE), although high-quality randomized evidence remains limited.",
+          "The objective of this study was to evaluate the efficacy and tolerability of an oral dietary supplement containing Serenoa repens, Cucurbita pepo, Humulus lupulus, and Boswellia serrata, vitamins, and micronutrients in capsule and drinkable formulations, in reducing hair loss in men and women with AGA or CTE."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods",
+        "kind": "methods",
+        "sentences": [
+          "A 24-week, randomized, double-blind, placebo-controlled study was conducted.",
+          "A total of 264 patients with AGA or CTE were randomized (mean age 44.7 years ± 12.2, 84.1% women) to receive either one capsule daily or a once-daily drinkable formulation, assigned to four groups: group A (active capsules), group B (placebo capsules), group C (active drinkable), and group D (placebo drinkable).",
+          "Efficacy was assessed by phototrichogram at baseline (T0), 12 weeks (T12w), and 24 weeks (T24w), measuring total hair density (THD) and anagen and telogen hair density and percentages."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
+        "sentences": [
+          "Active supplementation across both formulations showed a significant improvement in most phototrichogram parameters at T24w in AGA and CTE compared with placebo.",
+          "In group A (active capsules), the placebo-adjusted difference in THD change from baseline at T24w was +8.26 hairs/cm2 [95% confidence interval (CI) 3.97 to 12.54; p < 0.001]; in the AGA subgroup, +10.50 hairs/cm2 (95% CI 4.76 to 16.24; p < 0.001); and in the CTE subgroup, +6.02 hairs/cm2 (95% CI -0.62 to 12.65; p = 0.074).",
+          "In group C (active drinkable), this difference was +7.85 hairs/cm2 (95% CI 3.96 to 11.73; p < 0.001).",
+          "No significant changes were observed in the placebo groups.",
+          "No serious adverse events occurred, and participants reported high satisfaction."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusions",
+        "kind": "conclusion",
+        "sentences": [
+          "A dietary supplement provided in capsule and drinkable formats demonstrated significant improvements in most objective hair growth parameters with good tolerability in subjects with AGA and CTE.",
+          "Trial registration: The study was retrospectively registered with ClinicalTrials.gov (NCT07358403) on 22 January 2026."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 95% 이 숫자, 탈모 연구가 새로 내놨습니다\n\n[논문 정보]\n제목: A Dietary Supplement for Androgenetic Alopecia and Chronic Telogen Effluvium: a Randomized Clinical Trial\n저널: Dermatology and therapy\n저자: Morgado-Carrasco D, Martínez-Mera C, Delgado Ojeda J 외\n발행: 2026 Dec 16\n원문: https://pubmed.ncbi.nlm.nih.gov/43197375/\n\n[한눈에 보기]\n- A total of 264 patients with AGA or CTE were randomized (mean age 44.7 years ± 12.2, 84.1% women) to receive either one capsule daily or a once-daily drinkable formulation, assigned to four groups: group A (active capsules), group B (placebo capsules), group C (active drinkable), and group D (placebo drinkable).\n- In group A (active capsules), the placebo-adjusted difference in THD change from baseline at T24w was +8.26 hairs/cm2 [95% confidence interval (CI) 3.97 to 12.54; p < 0.001]; in the AGA subgroup, +10.50 hairs/cm2 (95% CI 4.76 to 16.24; p < 0.001); and in the CTE subgroup, +6.02 hairs/cm2 (95% CI -0.62 to 12.65; p = 0.074).\n- In group C (active drinkable), this difference was +7.85 hairs/cm2 (95% CI 3.96 to 11.73; p < 0.001).\n\n[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Introduction\n  · Dietary supplements are widely used for androgenetic alopecia (AGA) and chronic telogen effluvium (CTE), although high-quality randomized evidence remains limited.\n  · The objective of this study was to evaluate the efficacy and tolerability of an oral dietary supplement containing Serenoa repens, Cucurbita pepo, Humulus lupulus, and Boswellia serrata, vitamins, and micronutrients in capsule and drinkable formulations, in reducing hair loss in men and women with AGA or CTE.\n\n◆ 연구 방법 — Methods\n  · A 24-week, randomized, double-blind, placebo-controlled study was conducted.\n  · A total of 264 patients with AGA or CTE were randomized (mean age 44.7 years ± 12.2, 84.1% women) to receive either one capsule daily or a once-daily drinkable formulation, assigned to four groups: group A (active capsules), group B (placebo capsules), group C (active drinkable), and group D (placebo drinkable).\n  · Efficacy was assessed by phototrichogram at baseline (T0), 12 weeks (T12w), and 24 weeks (T24w), measuring total hair density (THD) and anagen and telogen hair density and percentages.\n\n◆ 주요 결과 — Results\n  · Active supplementation across both formulations showed a significant improvement in most phototrichogram parameters at T24w in AGA and CTE compared with placebo.\n  · In group A (active capsules), the placebo-adjusted difference in THD change from baseline at T24w was +8.26 hairs/cm2 [95% confidence interval (CI) 3.97 to 12.54; p < 0.001]; in the AGA subgroup, +10.50 hairs/cm2 (95% CI 4.76 to 16.24; p < 0.001); and in the CTE subgroup, +6.02 hairs/cm2 (95% CI -0.62 to 12.65; p = 0.074).\n  · In group C (active drinkable), this difference was +7.85 hairs/cm2 (95% CI 3.96 to 11.73; p < 0.001).\n  · No significant changes were observed in the placebo groups.\n  · No serious adverse events occurred, and participants reported high satisfaction.\n\n◆ 결론 — Conclusions\n  · A dietary supplement provided in capsule and drinkable formats demonstrated significant improvements in most objective hair growth parameters with good tolerability in subjects with AGA and CTE.\n  · Trial registration: The study was retrospectively registered with ClinicalTrials.gov (NCT07358403) on 22 January 2026.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43197375/",
+    "reference_title": "A Dietary Supplement for Androgenetic Alopecia and Chronic Telogen Effluvium: a Randomized Clinical Trial",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}

@@ -1,7 +1,20 @@
 {
-  "count": 108,
-  "updated": "2026-12-16",
+  "count": 109,
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "dir": "2026-12-17",
+      "title": "A Dietary Supplement for Androgenetic Alopecia and Chronic Telogen Effluvium: a Randomized Clinical Trial",
+      "journal": "Dermatology and therapy",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197375/",
+      "hook_accent": "95%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-17/paper_card.png",
+      "pptx": "2026-12-17/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-16",
       "dir": "2026-12-16",
