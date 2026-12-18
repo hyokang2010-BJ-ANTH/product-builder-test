@@ -1,36 +1,41 @@
-[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다
+[훅] 95% 이 숫자, 탈모 연구가 새로 내놨습니다
 
 [논문 정보]
-제목: Single-Cell Transcriptomic Characterization of Regulatory T Cell Dysfunction in Alopecia Areata
-저널: Immunological investigations
-저자: Chai S, Yang X, Wei J 외
-발행: 2026 Dec 17
-원문: https://pubmed.ncbi.nlm.nih.gov/43200834/
+제목: Preparation Method Influences Platelet-Rich Plasma Quality and Six-Month Outcomes in Androgenetic Alopecia: A Multicentre Randomized Trial
+저널: Dermatology and therapy
+저자: Wang H, Chen X, Pan W 외
+발행: 2026 Dec 18
+원문: https://pubmed.ncbi.nlm.nih.gov/43210366/
 
 [한눈에 보기]
-- Introduction: Alopecia areata (AA) is an autoimmune hair disease closely linked to immune dysregulation and abnormal immune cell infiltration, but its key regulatory genes and core cell subsets remain unclear.
-- Methods: Public single-cell and bulk transcriptomic datasets were analyzed.
-- The five-gene (FCGR2A, APOL6, OTUB2, CSDC2, CST1) signature yielded an AUC of 1.000 in the training cohort and 0.911 in the external cohort; training performance may be optimistic as feature discovery and evaluation used the same dataset.
+- Mean (standard deviation) terminal hair density increases were 8.2 (10.7), 16.2 (10.9) and 22.2 (12.8) hairs/cm2 in groups A, B and C, respectively.
+- The adjusted C-versus-A difference was 14.0 hairs/cm2 (95% confidence interval 10.1-17.9; Holm-adjusted p < 0.001); the group-by-time interaction was significant (p < 0.001).
+- Mean platelet recovery was 12.2%, 22.0% and 40.4%, and preparation time was 31.1, 26.8 and 14.7 min in groups A, B and C, respectively (both p < 0.001).
 
 [상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
 ◆ 배경 — Introduction
-  · Alopecia areata (AA) is an autoimmune hair disease closely linked to immune dysregulation and abnormal immune cell infiltration, but its key regulatory genes and core cell subsets remain unclear.
+  · Platelet-rich plasma (PRP) is increasingly used to treat androgenetic alopecia (AGA), but preparation methods vary markedly and may contribute to inconsistent clinical outcomes.
+  · In this study, we compared three PRP preparation methods for efficacy, product quality, preparation efficiency and safety.
 
 ◆ 연구 방법 — Methods
-  · Public single-cell and bulk transcriptomic datasets were analyzed.
-  · Immune cell subsets were clustered and annotated, and a disease-contribution score prioritized Treg cells for downstream analysis.
-  · A five-gene diagnostic signature was constructed via LASSO regression, with immune infiltration, enrichment and pseudotime analyses characterizing Treg-associated transcriptional heterogeneity.
+  · In this multicentre, randomized, assessor-blinded, three-arm trial, 99 adults with AGA were allocated to one of three PRP preparation groups: conventional citrate-tube double-spin PRP preparation method (group A), three-chamber separator double-spin PRP preparation method (group B) or two-chamber separator single-spin PRP preparation method (group C).
+  · Scalp injections (target: 3.0 mL/session) were administered at months 0, 1 and 3, with a 6-month follow-up.
+  · The primary endpoint was change in target-area terminal hair density at month 6.
+  · A linear mixed-effects model included treatment group, time, group-by-time interaction, baseline terminal hair density and centre.
+  · Group C versus group A (C-versus-A) was the prespecified confirmatory contrast.
 
 ◆ 주요 결과 — Results
-  · Several immune cell subsets differed between AA and control skin, with reduced CD4+ regulatory T (Treg) cell proportion.
-  · The five-gene (FCGR2A, APOL6, OTUB2, CSDC2, CST1) signature yielded an AUC of 1.000 in the training cohort and 0.911 in the external cohort; training performance may be optimistic as feature discovery and evaluation used the same dataset.
-  · APOL6, OTUB2 and CSDC2 positively correlated with Treg abundance, while CST1 correlated negatively.
-  · Gene-stratified Treg subsets showed distinct transcriptional programs and altered pseudotime distributions.
+  · Of the 99 adults allotted to the treatment groups, 97 had assessments at the month-6 time point.
+  · Mean (standard deviation) terminal hair density increases were 8.2 (10.7), 16.2 (10.9) and 22.2 (12.8) hairs/cm2 in groups A, B and C, respectively.
+  · The adjusted C-versus-A difference was 14.0 hairs/cm2 (95% confidence interval 10.1-17.9; Holm-adjusted p < 0.001); the group-by-time interaction was significant (p < 0.001).
+  · Mean platelet recovery was 12.2%, 22.0% and 40.4%, and preparation time was 31.1, 26.8 and 14.7 min in groups A, B and C, respectively (both p < 0.001).
+  · PRP platelet concentrations were 265.4, 462.1 and 792.3 × 109/L in groups A, B and C, respectively; erythrocyte residual rate decreased, and leukocyte content was lowest in A, and P-selectin (CD62P) expression did not differ between groups (p = 0.797).
+  · No serious adverse events occurred.
 
-◆ 결론 — Conclusions
-  · Treg-associated immune dysregulation is a prominent component of AA immune remodeling.
-  · The five genes represent exploratory candidate biomarkers, and these findings generate testable hypotheses for future experimental and clinical validation.
+◆ 결론 — Conclusion
+  · Among the workflows tested, treatment with PRP obtained with the two-chamber single-spin method produced greater 6-month terminal hair density improvement, had higher platelet recovery and had shorter preparation time than that with PRP obtained with the conventional citrate-tube method, without a detectable increase in CD62P expression.
+  · Trial registration: Medical Research Registration Information System (Registration No.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

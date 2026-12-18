@@ -1,7 +1,20 @@
 {
-  "count": 110,
-  "updated": "2026-12-18",
+  "count": 111,
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-19",
+      "dir": "2026-12-19",
+      "title": "Preparation Method Influences Platelet-Rich Plasma Quality and Six-Month Outcomes in Androgenetic Alopecia: A Multicentre Randomized Trial",
+      "journal": "Dermatology and therapy",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210366/",
+      "hook_accent": "95%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-19/paper_card.png",
+      "pptx": "2026-12-19/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-18",
       "dir": "2026-12-18",
