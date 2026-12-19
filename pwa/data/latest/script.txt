@@ -1,41 +1,33 @@
-[훅] 95% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 마이크로니들 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Preparation Method Influences Platelet-Rich Plasma Quality and Six-Month Outcomes in Androgenetic Alopecia: A Multicentre Randomized Trial
-저널: Dermatology and therapy
-저자: Wang H, Chen X, Pan W 외
+제목: Hierarchical Bilayer Microneedles with Dual Nanodrugs Delivery for Combined Treatment of Androgenetic Alopecia
+저널: ACS applied materials & interfaces
+저자: Pan S, Huang Q, Ren X 외
 발행: 2026 Dec 18
-원문: https://pubmed.ncbi.nlm.nih.gov/43210366/
+원문: https://pubmed.ncbi.nlm.nih.gov/43210091/
 
 [한눈에 보기]
-- Mean (standard deviation) terminal hair density increases were 8.2 (10.7), 16.2 (10.9) and 22.2 (12.8) hairs/cm2 in groups A, B and C, respectively.
-- The adjusted C-versus-A difference was 14.0 hairs/cm2 (95% confidence interval 10.1-17.9; Holm-adjusted p < 0.001); the group-by-time interaction was significant (p < 0.001).
-- Mean platelet recovery was 12.2%, 22.0% and 40.4%, and preparation time was 31.1, 26.8 and 14.7 min in groups A, B and C, respectively (both p < 0.001).
+- Androgenetic alopecia (AGA) is a prevalent dermatologic condition imposing a considerable psychological burden, yet conventional therapies are hampered by low bioavailability and frequent dosing, which calls for safer and more effective strategies.
+- Within the hair follicle's longitudinal functional zonation, hair follicle stem cells (HFSCs) in the upper bulge region are susceptible to oxidative and inflammatory stress, whereas human dermal papilla cells (HDPCs) in the basal dermal papilla serve as the primary site of androgen metabolism.
+- The upper layer carries quercetin-loaded zeolitic imidazolate framework-8 nanoparticles (Qu@ZIF-8), while the needle tips contain finasteride-loaded nanostructured lipid carriers (FIN-NLC).
 
-[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 배경 — Introduction
-  · Platelet-rich plasma (PRP) is increasingly used to treat androgenetic alopecia (AGA), but preparation methods vary markedly and may contribute to inconsistent clinical outcomes.
-  · In this study, we compared three PRP preparation methods for efficacy, product quality, preparation efficiency and safety.
+◆ 배경 — Background (자동 구분)
+  · Androgenetic alopecia (AGA) is a prevalent dermatologic condition imposing a considerable psychological burden, yet conventional therapies are hampered by low bioavailability and frequent dosing, which calls for safer and more effective strategies.
+  · Within the hair follicle's longitudinal functional zonation, hair follicle stem cells (HFSCs) in the upper bulge region are susceptible to oxidative and inflammatory stress, whereas human dermal papilla cells (HDPCs) in the basal dermal papilla serve as the primary site of androgen metabolism.
+  · Here, we report a hierarchical bilayer dissolving microneedle (MN) system designed for the combined treatment of AGA.
 
-◆ 연구 방법 — Methods
-  · In this multicentre, randomized, assessor-blinded, three-arm trial, 99 adults with AGA were allocated to one of three PRP preparation groups: conventional citrate-tube double-spin PRP preparation method (group A), three-chamber separator double-spin PRP preparation method (group B) or two-chamber separator single-spin PRP preparation method (group C).
-  · Scalp injections (target: 3.0 mL/session) were administered at months 0, 1 and 3, with a 6-month follow-up.
-  · The primary endpoint was change in target-area terminal hair density at month 6.
-  · A linear mixed-effects model included treatment group, time, group-by-time interaction, baseline terminal hair density and centre.
-  · Group C versus group A (C-versus-A) was the prespecified confirmatory contrast.
+◆ 주요 결과 — Results (자동 구분)
+  · The bilayer architecture allows the two nanodrugs to be loaded in separate compartments, thereby preventing their mutual interaction during fabrication and enabling release at different skin depths after insertion, so that each drug can exert its local effect at the corresponding cell regions while avoiding waste.
+  · The upper layer carries quercetin-loaded zeolitic imidazolate framework-8 nanoparticles (Qu@ZIF-8), while the needle tips contain finasteride-loaded nanostructured lipid carriers (FIN-NLC).
+  · This design provides complementary therapeutic actions, namely antioxidant and stem cell support from the upper layer, and localized inhibition of dihydrotestosterone production from the lower layer.
+  · In vitro studies confirm favorable release profiles and cellular effects on both HFSCs and HDPCs.
+  · In an AGA mouse model, the bilayer system (FZQ-MN) shows enhanced hair regrowth vs minoxidil control and single-drug MNs, with lower toxicity and improved hair quality.
 
-◆ 주요 결과 — Results
-  · Of the 99 adults allotted to the treatment groups, 97 had assessments at the month-6 time point.
-  · Mean (standard deviation) terminal hair density increases were 8.2 (10.7), 16.2 (10.9) and 22.2 (12.8) hairs/cm2 in groups A, B and C, respectively.
-  · The adjusted C-versus-A difference was 14.0 hairs/cm2 (95% confidence interval 10.1-17.9; Holm-adjusted p < 0.001); the group-by-time interaction was significant (p < 0.001).
-  · Mean platelet recovery was 12.2%, 22.0% and 40.4%, and preparation time was 31.1, 26.8 and 14.7 min in groups A, B and C, respectively (both p < 0.001).
-  · PRP platelet concentrations were 265.4, 462.1 and 792.3 × 109/L in groups A, B and C, respectively; erythrocyte residual rate decreased, and leukocyte content was lowest in A, and P-selectin (CD62P) expression did not differ between groups (p = 0.797).
-  · No serious adverse events occurred.
-
-◆ 결론 — Conclusion
-  · Among the workflows tested, treatment with PRP obtained with the two-chamber single-spin method produced greater 6-month terminal hair density improvement, had higher platelet recovery and had shorter preparation time than that with PRP obtained with the conventional citrate-tube method, without a detectable increase in CD62P expression.
-  · Trial registration: Medical Research Registration Information System (Registration No.
+◆ 결론 — Conclusion (자동 구분)
+  · The enhanced efficacy of hierarchical FZQ-MN arises from the combined action of the two nanodrugs delivered in a spatially separated manner, offering a promising strategy for effective AGA management.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
