@@ -1,33 +1,33 @@
-[훅] 마이크로니들 오늘 나온 최신 연구를 정리했습니다
+[훅] 줄기세포 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Hierarchical Bilayer Microneedles with Dual Nanodrugs Delivery for Combined Treatment of Androgenetic Alopecia
-저널: ACS applied materials & interfaces
-저자: Pan S, Huang Q, Ren X 외
+제목: Adeno-associated virus-mediated Rspo1 expression in the dermis activates hair-follicle stem cells and induces anagen entry
+저널: Experimental & molecular medicine
+저자: Song H, Yuan VL, Zhang HL 외
 발행: 2026 Dec 18
-원문: https://pubmed.ncbi.nlm.nih.gov/43210091/
+원문: https://pubmed.ncbi.nlm.nih.gov/43206502/
 
 [한눈에 보기]
-- Androgenetic alopecia (AGA) is a prevalent dermatologic condition imposing a considerable psychological burden, yet conventional therapies are hampered by low bioavailability and frequent dosing, which calls for safer and more effective strategies.
-- Within the hair follicle's longitudinal functional zonation, hair follicle stem cells (HFSCs) in the upper bulge region are susceptible to oxidative and inflammatory stress, whereas human dermal papilla cells (HDPCs) in the basal dermal papilla serve as the primary site of androgen metabolism.
-- The upper layer carries quercetin-loaded zeolitic imidazolate framework-8 nanoparticles (Qu@ZIF-8), while the needle tips contain finasteride-loaded nanostructured lipid carriers (FIN-NLC).
+- Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.
+- Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.
+- However, the liver tropism of AAV raises significant safety concerns.
 
 [상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
 ◆ 배경 — Background (자동 구분)
-  · Androgenetic alopecia (AGA) is a prevalent dermatologic condition imposing a considerable psychological burden, yet conventional therapies are hampered by low bioavailability and frequent dosing, which calls for safer and more effective strategies.
-  · Within the hair follicle's longitudinal functional zonation, hair follicle stem cells (HFSCs) in the upper bulge region are susceptible to oxidative and inflammatory stress, whereas human dermal papilla cells (HDPCs) in the basal dermal papilla serve as the primary site of androgen metabolism.
-  · Here, we report a hierarchical bilayer dissolving microneedle (MN) system designed for the combined treatment of AGA.
+  · Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.
+  · Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.
+  · However, the liver tropism of AAV raises significant safety concerns.
 
 ◆ 주요 결과 — Results (자동 구분)
-  · The bilayer architecture allows the two nanodrugs to be loaded in separate compartments, thereby preventing their mutual interaction during fabrication and enabling release at different skin depths after insertion, so that each drug can exert its local effect at the corresponding cell regions while avoiding waste.
-  · The upper layer carries quercetin-loaded zeolitic imidazolate framework-8 nanoparticles (Qu@ZIF-8), while the needle tips contain finasteride-loaded nanostructured lipid carriers (FIN-NLC).
-  · This design provides complementary therapeutic actions, namely antioxidant and stem cell support from the upper layer, and localized inhibition of dihydrotestosterone production from the lower layer.
-  · In vitro studies confirm favorable release profiles and cellular effects on both HFSCs and HDPCs.
-  · In an AGA mouse model, the bilayer system (FZQ-MN) shows enhanced hair regrowth vs minoxidil control and single-drug MNs, with lower toxicity and improved hair quality.
+  · In this study, we found that AAV can efficiently deliver reporter genes to the dermis of the skin.
+  · AAV-mediated delivery of the Agouti signaling protein (ASIP) gene to the skin induced a durable conversion of black hair to yellowish-brown that persisted throughout the animal's lifetime.
+  · AAV-mediated delivery of the Rspo1 gene, a Wnt pathway activator targeting hair-follicle cells, induced precocious hair growth with no observable adverse effects.
+  · We also identified a dermis-enriched promoter, Gpnmb (GPN), to prevent expression in the liver and the panniculus carnosus muscle.
+  · RNA-sequencing analysis revealed that Rspo1 overexpression driven by GPN activates hair-follicle stem cells through coordinated upregulation of the Wnt and Hedgehog signaling pathways.
 
 ◆ 결론 — Conclusion (자동 구분)
-  · The enhanced efficacy of hierarchical FZQ-MN arises from the combined action of the two nanodrugs delivered in a spatially separated manner, offering a promising strategy for effective AGA management.
+  · Taken together, localized delivery of the AAV-GPN-Rspo1 system constitutes a safe, targeted, and durable therapeutic strategy with potential for treating hair loss.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

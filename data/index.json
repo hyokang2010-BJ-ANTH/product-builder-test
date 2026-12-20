@@ -1,7 +1,20 @@
 {
-  "count": 112,
-  "updated": "2026-12-20",
+  "count": 113,
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "dir": "2026-12-21",
+      "title": "Adeno-associated virus-mediated Rspo1 expression in the dermis activates hair-follicle stem cells and induces anagen entry",
+      "journal": "Experimental & molecular medicine",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206502/",
+      "hook_accent": "줄기세포",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-21/paper_card.png",
+      "pptx": "2026-12-21/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-20",
       "dir": "2026-12-20",
