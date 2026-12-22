@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "topic": {
     "source_type": "paper",
-    "pmid": "43206502",
-    "title": "Adeno-associated virus-mediated Rspo1 expression in the dermis activates hair-follicle stem cells and induces anagen entry",
-    "journal": "Experimental & molecular medicine",
-    "pub_date": "2026 Dec 18",
+    "pmid": "43222563",
+    "title": "Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications",
+    "journal": "Acta dermatovenerologica Alpina, Pannonica, et Adriatica",
+    "pub_date": "2026 Dec",
     "authors": [
-      "Song H",
-      "Yuan VL",
-      "Zhang HL"
+      "Al Chalabi QS",
+      "Al Obaidi AM",
+      "Al Harbawi AL"
     ],
     "pubtypes": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43206502/",
-    "id": "pmid:43206502",
-    "abstract": "Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects. Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression. However, the liver tropism of AAV raises significant safety concerns. In this study, we found that AAV can efficiently deliver reporter genes to the dermis of the skin. AAV-mediated delivery of the Agouti signaling protein (ASIP) gene to the skin induced a durable conversion of black hair to yellowish-brown that persisted throughout the animal's lifetime. AAV-mediated delivery of the Rspo1 gene, a Wnt pathway activator targeting hair-follicle cells, induced precocious hair growth with no observable adverse effects. We also identified a dermis-enriched promoter, Gpnmb (GPN), to prevent expression in the liver and the panniculus carnosus muscle. RNA-sequencing analysis revealed that Rspo1 overexpression driven by GPN activates hair-follicle stem cells through coordinated upregulation of the Wnt and Hedgehog signaling pathways. Taken together, localized delivery of the AAV-GPN-Rspo1 system constitutes a safe, targeted, and durable therapeutic strategy with potential for treating hair loss. A proposed hair-growth approach uses an optimal capsid carrying a dermis-specific promoter, GPN, and a hair follicle-targeting gene, Rspo1. Arrows link injection into a mouse to hair follicle stem cell activation and a patch of hair growth, then to an illustration of injection into a balding human scalp."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222563/",
+    "id": "pmid:43222563",
+    "abstract": "Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course. Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent. This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles. The review was conducted using major medical databases. Studies reporting trichoscopic findings in AA were analyzed with respect to marker frequency and their association with disease activity, severity, and therapeutic response. Black dots, exclamation mark hairs, and broken hairs were associated with active disease, whereas short vellus hairs indicated remission or therapeutic response. Yellow dots showed variability related to disease chronicity and patient age. Standardization of trichoscopic markers and their integration into scoring systems may improve reproducibility and routine clinical application."
   },
   "script": {
-    "hook": "줄기세포 오늘 나온 최신 연구를 정리했습니다",
-    "hook_accent": "줄기세포",
+    "hook": "원형탈모 오늘 나온 최신 연구를 정리했습니다",
+    "hook_accent": "원형탈모",
     "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
-    "intro": "《Experimental & molecular medicine》 - Adeno-associated virus-mediated Rspo1 expression in the dermis activates hair-follicle stem cells and induces anagen entry",
+    "intro": "《Acta dermatovenerologica Alpina, Pannonica, et Adriatica》 - Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications",
     "highlights": [
-      "Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.",
-      "Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.",
-      "However, the liver tropism of AAV raises significant safety concerns."
+      "Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.",
+      "Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.",
+      "This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles."
     ],
     "sections": [
       {
@@ -34,9 +35,17 @@
         "title": "Background (자동 구분)",
         "kind": "intro",
         "sentences": [
-          "Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.",
-          "Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.",
-          "However, the liver tropism of AAV raises significant safety concerns."
+          "Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.",
+          "Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods (자동 구분)",
+        "kind": "methods",
+        "sentences": [
+          "The review was conducted using major medical databases.",
+          "Studies reporting trichoscopic findings in AA were analyzed with respect to marker frequency and their association with disease activity, severity, and therapeutic response."
         ]
       },
       {
@@ -44,26 +53,17 @@
         "title": "Results (자동 구분)",
         "kind": "results",
         "sentences": [
-          "In this study, we found that AAV can efficiently deliver reporter genes to the dermis of the skin.",
-          "AAV-mediated delivery of the Agouti signaling protein (ASIP) gene to the skin induced a durable conversion of black hair to yellowish-brown that persisted throughout the animal's lifetime.",
-          "AAV-mediated delivery of the Rspo1 gene, a Wnt pathway activator targeting hair-follicle cells, induced precocious hair growth with no observable adverse effects.",
-          "We also identified a dermis-enriched promoter, Gpnmb (GPN), to prevent expression in the liver and the panniculus carnosus muscle.",
-          "RNA-sequencing analysis revealed that Rspo1 overexpression driven by GPN activates hair-follicle stem cells through coordinated upregulation of the Wnt and Hedgehog signaling pathways."
-        ]
-      },
-      {
-        "label": "결론",
-        "title": "Conclusion (자동 구분)",
-        "kind": "conclusion",
-        "sentences": [
-          "Taken together, localized delivery of the AAV-GPN-Rspo1 system constitutes a safe, targeted, and durable therapeutic strategy with potential for treating hair loss."
+          "This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.",
+          "Black dots, exclamation mark hairs, and broken hairs were associated with active disease, whereas short vellus hairs indicated remission or therapeutic response.",
+          "Yellow dots showed variability related to disease chronicity and patient age.",
+          "Standardization of trichoscopic markers and their integration into scoring systems may improve reproducibility and routine clinical application."
         ]
       }
     ],
     "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
-    "full_script": "[훅] 줄기세포 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Adeno-associated virus-mediated Rspo1 expression in the dermis activates hair-follicle stem cells and induces anagen entry\n저널: Experimental & molecular medicine\n저자: Song H, Yuan VL, Zhang HL 외\n발행: 2026 Dec 18\n원문: https://pubmed.ncbi.nlm.nih.gov/43206502/\n\n[한눈에 보기]\n- Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.\n- Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.\n- However, the liver tropism of AAV raises significant safety concerns.\n\n[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.\n  · Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.\n  · However, the liver tropism of AAV raises significant safety concerns.\n\n◆ 주요 결과 — Results (자동 구분)\n  · In this study, we found that AAV can efficiently deliver reporter genes to the dermis of the skin.\n  · AAV-mediated delivery of the Agouti signaling protein (ASIP) gene to the skin induced a durable conversion of black hair to yellowish-brown that persisted throughout the animal's lifetime.\n  · AAV-mediated delivery of the Rspo1 gene, a Wnt pathway activator targeting hair-follicle cells, induced precocious hair growth with no observable adverse effects.\n  · We also identified a dermis-enriched promoter, Gpnmb (GPN), to prevent expression in the liver and the panniculus carnosus muscle.\n  · RNA-sequencing analysis revealed that Rspo1 overexpression driven by GPN activates hair-follicle stem cells through coordinated upregulation of the Wnt and Hedgehog signaling pathways.\n\n◆ 결론 — Conclusion (자동 구분)\n  · Taken together, localized delivery of the AAV-GPN-Rspo1 system constitutes a safe, targeted, and durable therapeutic strategy with potential for treating hair loss.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
-    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43206502/",
-    "reference_title": "Adeno-associated virus-mediated Rspo1 expression in the dermis activates hair-follicle stem cells and induces anagen entry",
+    "full_script": "[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications\n저널: Acta dermatovenerologica Alpina, Pannonica, et Adriatica\n저자: Al Chalabi QS, Al Obaidi AM, Al Harbawi AL 외\n발행: 2026 Dec\n원문: https://pubmed.ncbi.nlm.nih.gov/43222563/\n\n[한눈에 보기]\n- Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.\n- Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.\n- This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.\n\n[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.\n  · Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.\n\n◆ 연구 방법 — Methods (자동 구분)\n  · The review was conducted using major medical databases.\n  · Studies reporting trichoscopic findings in AA were analyzed with respect to marker frequency and their association with disease activity, severity, and therapeutic response.\n\n◆ 주요 결과 — Results (자동 구분)\n  · This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.\n  · Black dots, exclamation mark hairs, and broken hairs were associated with active disease, whereas short vellus hairs indicated remission or therapeutic response.\n  · Yellow dots showed variability related to disease chronicity and patient age.\n  · Standardization of trichoscopic markers and their integration into scoring systems may improve reproducibility and routine clinical application.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43222563/",
+    "reference_title": "Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications",
     "reference_type": "paper"
   },
   "assets": {

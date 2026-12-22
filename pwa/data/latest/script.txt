@@ -1,33 +1,32 @@
-[훅] 줄기세포 오늘 나온 최신 연구를 정리했습니다
+[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Adeno-associated virus-mediated Rspo1 expression in the dermis activates hair-follicle stem cells and induces anagen entry
-저널: Experimental & molecular medicine
-저자: Song H, Yuan VL, Zhang HL 외
-발행: 2026 Dec 18
-원문: https://pubmed.ncbi.nlm.nih.gov/43206502/
+제목: Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications
+저널: Acta dermatovenerologica Alpina, Pannonica, et Adriatica
+저자: Al Chalabi QS, Al Obaidi AM, Al Harbawi AL 외
+발행: 2026 Dec
+원문: https://pubmed.ncbi.nlm.nih.gov/43222563/
 
 [한눈에 보기]
-- Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.
-- Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.
-- However, the liver tropism of AAV raises significant safety concerns.
+- Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.
+- Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.
+- This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.
 
 [상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
 ◆ 배경 — Background (자동 구분)
-  · Hair loss and other skin disorders affect a vast population worldwide, yet current treatment options are often limited by inadequate efficacy and undesirable side effects.
-  · Gene therapy has emerged as a promising alternative, with adeno-associated virus (AAV) recognized as a leading in vivo delivery vector owing to its efficient transduction, low immunogenicity, and capacity for long-term gene expression.
-  · However, the liver tropism of AAV raises significant safety concerns.
+  · Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.
+  · Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.
+
+◆ 연구 방법 — Methods (자동 구분)
+  · The review was conducted using major medical databases.
+  · Studies reporting trichoscopic findings in AA were analyzed with respect to marker frequency and their association with disease activity, severity, and therapeutic response.
 
 ◆ 주요 결과 — Results (자동 구분)
-  · In this study, we found that AAV can efficiently deliver reporter genes to the dermis of the skin.
-  · AAV-mediated delivery of the Agouti signaling protein (ASIP) gene to the skin induced a durable conversion of black hair to yellowish-brown that persisted throughout the animal's lifetime.
-  · AAV-mediated delivery of the Rspo1 gene, a Wnt pathway activator targeting hair-follicle cells, induced precocious hair growth with no observable adverse effects.
-  · We also identified a dermis-enriched promoter, Gpnmb (GPN), to prevent expression in the liver and the panniculus carnosus muscle.
-  · RNA-sequencing analysis revealed that Rspo1 overexpression driven by GPN activates hair-follicle stem cells through coordinated upregulation of the Wnt and Hedgehog signaling pathways.
-
-◆ 결론 — Conclusion (자동 구분)
-  · Taken together, localized delivery of the AAV-GPN-Rspo1 system constitutes a safe, targeted, and durable therapeutic strategy with potential for treating hair loss.
+  · This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.
+  · Black dots, exclamation mark hairs, and broken hairs were associated with active disease, whereas short vellus hairs indicated remission or therapeutic response.
+  · Yellow dots showed variability related to disease chronicity and patient age.
+  · Standardization of trichoscopic markers and their integration into scoring systems may improve reproducibility and routine clinical application.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
