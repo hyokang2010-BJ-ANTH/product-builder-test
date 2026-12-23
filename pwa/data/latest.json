@@ -1,69 +1,109 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "topic": {
     "source_type": "paper",
-    "pmid": "43222563",
-    "title": "Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications",
-    "journal": "Acta dermatovenerologica Alpina, Pannonica, et Adriatica",
-    "pub_date": "2026 Dec",
+    "pmid": "43225724",
+    "title": "Acceptance Counts: A Social Psychological Perspective on Young Men's Responses to Baldness",
+    "journal": "Europe's journal of psychology",
+    "pub_date": "2026 Nov",
     "authors": [
-      "Al Chalabi QS",
-      "Al Obaidi AM",
-      "Al Harbawi AL"
+      "Kranz D",
+      "Jankowski GS"
     ],
     "pubtypes": [
-      "Journal Article",
-      "Review"
+      "Journal Article"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43222563/",
-    "id": "pmid:43222563",
-    "abstract": "Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course. Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent. This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles. The review was conducted using major medical databases. Studies reporting trichoscopic findings in AA were analyzed with respect to marker frequency and their association with disease activity, severity, and therapeutic response. Black dots, exclamation mark hairs, and broken hairs were associated with active disease, whereas short vellus hairs indicated remission or therapeutic response. Yellow dots showed variability related to disease chronicity and patient age. Standardization of trichoscopic markers and their integration into scoring systems may improve reproducibility and routine clinical application."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225724/",
+    "id": "pmid:43225724",
+    "abstract": "Objectives: Male pattern balding is a common and benign process. However, some men report intense distress because of it. Consistent with transactional coping theory and the idea of coping norms, this distress may not necessarily arise from baldness itself but rather from social judgments of men's responses to baldness. Across four studies (total N = 686 young adults aged 18 to 35 years; 61% women), the present research investigated which ways of responding to baldness were perceived as appropriate (Studies 1a and 1b) and to what extent appropriate responses to baldness affected social attractiveness judgments (Studies 2a and 2b). Methods and results: Studies 1a and 1b revealed that participants mostly recommended a hypothetical male friend to accept his baldness or to pursue medical services (e.g., using pharmaceuticals), with the latter recommendation still relatively frequently given even when participants knew about the benign character of baldness. Recommendations for cosmetic services (e.g., using special shampoos) and compensation (e.g., gaining muscle) were less frequently made, and avoidance (e.g., of mirrors) was never recommended. Assessing impression formation, participants of Studies 2a and 2b rated balding men who accepted their baldness as most, and avoidant men as least, socially attractive. Compensating men and men pursuing medical or cosmetic services were ranked as moderately socially attractive. Participant gender was controlled for in all analyses. Conclusions: Collectively, these results suggest acceptance of baldness is judged most appropriate and makes the most favorable social impression, offering an important counter to commercialized baldness treatment.",
+    "pmcid": "PMC13892835"
   },
   "script": {
-    "hook": "원형탈모 오늘 나온 최신 연구를 정리했습니다",
-    "hook_accent": "원형탈모",
-    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
-    "intro": "《Acta dermatovenerologica Alpina, Pannonica, et Adriatica》 - Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications",
+    "hook": "61% 이 숫자, 탈모 연구가 새로 내놨습니다",
+    "hook_accent": "61%",
+    "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+    "intro": "《Europe's journal of psychology》 - Acceptance Counts: A Social Psychological Perspective on Young Men's Responses to Baldness",
     "highlights": [
-      "Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.",
-      "Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.",
-      "This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles."
+      "Objectives: Male pattern balding is a common and benign process.",
+      "However, some men report intense distress because of it.",
+      "Across four studies (total N = 686 young adults aged 18 to 35 years; 61% women), the present research investigated which ways of responding to baldness were perceived as appropriate (Studies 1a and 1b) and to what extent appropriate responses to baldness affected social attractiveness judgments (Studies 2a and 2b)."
     ],
     "sections": [
       {
-        "label": "배경",
-        "title": "Background (자동 구분)",
-        "kind": "intro",
+        "label": "그 밖의 내용",
+        "title": "Physical and Social Attractiveness of Men With Baldness",
+        "kind": "other",
         "sentences": [
-          "Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.",
-          "Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent."
+          "Indeed, a large body of research confirms the belief that “what is beautiful is good” and, conversely, “what is ugly is bad” (for meta-analyses, see Feingold, 1992; Langlois et al., 2000).",
+          "Most studies report that bald men are perceived as less physically attractive than non-bald men (Cash, 1990; Hellström & Telke, 1994; Mannes, 2013; Moerman, 1988; for conflicting results, see Sigelman et al., 1990; Wogalter & Hosie, 1991)."
         ]
       },
       {
-        "label": "연구 방법",
-        "title": "Methods (자동 구분)",
-        "kind": "methods",
+        "label": "결론",
+        "title": "Individual and Social Perspectives on Responding to Baldness",
+        "kind": "conclusion",
         "sentences": [
-          "The review was conducted using major medical databases.",
-          "Studies reporting trichoscopic findings in AA were analyzed with respect to marker frequency and their association with disease activity, severity, and therapeutic response."
+          "(2005; see also Cash & Grasso, 2005) differentiated between three types of response to body image issues: compensation, avoidance, and acceptance.",
+          "Importantly, such responses are always embedded in the sociocultural context a person lives in, as transactional coping theorists emphasize (Folkman & Moskowitz, 2004; Lazarus & Folkman, 1984).",
+          "The less someone complies with these norms, the less respect and support they will receive (Taylor et al., 2004; Weber, 2003)."
         ]
       },
       {
-        "label": "주요 결과",
-        "title": "Results (자동 구분)",
-        "kind": "results",
+        "label": "그 밖의 내용",
+        "title": "The Present Research",
+        "kind": "other",
         "sentences": [
-          "This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.",
-          "Black dots, exclamation mark hairs, and broken hairs were associated with active disease, whereas short vellus hairs indicated remission or therapeutic response.",
-          "Yellow dots showed variability related to disease chronicity and patient age.",
-          "Standardization of trichoscopic markers and their integration into scoring systems may improve reproducibility and routine clinical application."
+          "Based upon transactional coping theory (Folkman & Moskowitz, 2004; Lazarus & Folkman, 1984), the idea of coping norms (Pearlin & Schooler, 1978), and the differentiation between three response types regarding body image concerns (Cash et al., 2005; Cash & Grasso, 2005), we suggest two effects: first, a correspondence between the third-person appropriateness evaluations of different baldness-related responses and their adaptive value found in previous first-person research, especially the significant advantage of baldness acceptance over compensation and avoidance (Kranz, 2011), and, second, a correspondence between third-person coping appropriateness evaluations and overall social impression making:"
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "Study 1a",
+        "kind": "other",
+        "sentences": [
+          "The 4 (recommendation type) × 2 (participant gender) mixed ANOVA yielded a significant recommendation type main effect, F(2.53, 385.07) = 35.55, p < .001, ηp2 = .19, which was further moderated by participant gender F(2.53, 385.07) = 8.01, p < .001, ηp2= .05."
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "Study 1b",
+        "kind": "other",
+        "sentences": [
+          "The 4 (recommendation type) × 2 (participant gender) mixed ANOVA yielded a significant main effect of recommendation type, F(2.44, 422.41) = 93.69, p < .001, ηp2 = .35, which was further moderated by participant gender F(2.44, 422.41) = 3.38, p < .05, ηp2 = .02."
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "Study 2a",
+        "kind": "other",
+        "sentences": [
+          "Regarding target age, there was only a significant gender effect, F(1, 203) = 7.67, p = .006, ηp2 = .04, indicating slightly higher age ratings provided by female compared to male participants (Ms = 26.96 vs. 26.06, SDs = 2.29 vs. 1.94)."
+        ]
+      },
+      {
+        "label": "그 밖의 내용",
+        "title": "Study 2b",
+        "kind": "other",
+        "sentences": [
+          "The focal 5 (target response type) × 2 (participant gender) mixed ANOVA of the social attractiveness ratings yielded a significant main effect for target response type, F(3.63, 544.38) = 95.30, p < .001, ηp2 = .39; as the assumption of sphericity was violated, χ2 (9) = 44.36, p < .001, the degrees of freedom were corrected using Huynh-Feldt estimates of sphericity (ε = .91)."
+        ]
+      },
+      {
+        "label": "고찰",
+        "title": "General Discussion",
+        "kind": "discussion",
+        "sentences": [
+          "Referring to the theoretical framework on transactional coping (Lazarus & Folkman, 1984) and normative coping (Pearlin & Schooler, 1978), we tested two hypotheses.",
+          "When the same health issue is described with more medicalized language (e.g., mild hypospadias in young boys; low-grade prostate cancer in older men), research has shown people are more likely to pursue invasive treatment (Nickel et al., 2017; Roen & Hegarty, 2018).",
+          "Illich (1982, p. 466), the scholar who coined the term, described medicalization a “process that disables ordinary people from caring for themselves and makes them dependent on the provision of a service called (health) care.” There is an unfortunate interplay between the loss of personal autonomy in favor of the medical system and the medical, especially, pharmaceutical, industry with its strong financial interest in disease mongering (Moynihan & Henry, 2006).",
+          "On online baldness forums, for example, one can find both mutual encouragement to accept hair loss, reflecting a societal trend toward body positivity (Cohen et al., 2021), as well as encouragement to use medical services, reflecting a rival trend toward body aestheticization (Laughter et al., 2023; for a content analysis of baldness forum postings, see Jankowski et al., 2021)."
         ]
       }
     ],
     "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
-    "full_script": "[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications\n저널: Acta dermatovenerologica Alpina, Pannonica, et Adriatica\n저자: Al Chalabi QS, Al Obaidi AM, Al Harbawi AL 외\n발행: 2026 Dec\n원문: https://pubmed.ncbi.nlm.nih.gov/43222563/\n\n[한눈에 보기]\n- Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.\n- Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.\n- This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.\n\n[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · Alopecia areata (AA) is a common autoimmune hair disorder with an unpredictable clinical course.\n  · Trichoscopy is a non-invasive diagnostic tool that improves diagnostic accuracy and provides information on disease activity and treatment response; however, interpretation of its markers remains inconsistent.\n\n◆ 연구 방법 — Methods (자동 구분)\n  · The review was conducted using major medical databases.\n  · Studies reporting trichoscopic findings in AA were analyzed with respect to marker frequency and their association with disease activity, severity, and therapeutic response.\n\n◆ 주요 결과 — Results (자동 구분)\n  · This narrative review proposes a clinically oriented classification of trichoscopic markers in AA according to their diagnostic, activity-related, prognostic, and monitoring roles.\n  · Black dots, exclamation mark hairs, and broken hairs were associated with active disease, whereas short vellus hairs indicated remission or therapeutic response.\n  · Yellow dots showed variability related to disease chronicity and patient age.\n  · Standardization of trichoscopic markers and their integration into scoring systems may improve reproducibility and routine clinical application.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
-    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43222563/",
-    "reference_title": "Trichoscopic markers of alopecia areata: a narrative review of diagnostic, activity-related, and prognostic implications",
+    "full_script": "[훅] 61% 이 숫자, 탈모 연구가 새로 내놨습니다\n\n[논문 정보]\n제목: Acceptance Counts: A Social Psychological Perspective on Young Men's Responses to Baldness\n저널: Europe's journal of psychology\n저자: Kranz D, Jankowski GS 외\n발행: 2026 Nov\n원문: https://pubmed.ncbi.nlm.nih.gov/43225724/\n\n[한눈에 보기]\n- Objectives: Male pattern balding is a common and benign process.\n- However, some men report intense distress because of it.\n- Across four studies (total N = 686 young adults aged 18 to 35 years; 61% women), the present research investigated which ways of responding to baldness were perceived as appropriate (Studies 1a and 1b) and to what extent appropriate responses to baldness affected social attractiveness judgments (Studies 2a and 2b).\n\n[상세 내용] (논문 전문 8개 섹션에서 발췌)\n\n◆ 그 밖의 내용 — Physical and Social Attractiveness of Men With Baldness\n  · Indeed, a large body of research confirms the belief that “what is beautiful is good” and, conversely, “what is ugly is bad” (for meta-analyses, see Feingold, 1992; Langlois et al., 2000).\n  · Most studies report that bald men are perceived as less physically attractive than non-bald men (Cash, 1990; Hellström & Telke, 1994; Mannes, 2013; Moerman, 1988; for conflicting results, see Sigelman et al., 1990; Wogalter & Hosie, 1991).\n\n◆ 결론 — Individual and Social Perspectives on Responding to Baldness\n  · (2005; see also Cash & Grasso, 2005) differentiated between three types of response to body image issues: compensation, avoidance, and acceptance.\n  · Importantly, such responses are always embedded in the sociocultural context a person lives in, as transactional coping theorists emphasize (Folkman & Moskowitz, 2004; Lazarus & Folkman, 1984).\n  · The less someone complies with these norms, the less respect and support they will receive (Taylor et al., 2004; Weber, 2003).\n\n◆ 그 밖의 내용 — The Present Research\n  · Based upon transactional coping theory (Folkman & Moskowitz, 2004; Lazarus & Folkman, 1984), the idea of coping norms (Pearlin & Schooler, 1978), and the differentiation between three response types regarding body image concerns (Cash et al., 2005; Cash & Grasso, 2005), we suggest two effects: first, a correspondence between the third-person appropriateness evaluations of different baldness-related responses and their adaptive value found in previous first-person research, especially the significant advantage of baldness acceptance over compensation and avoidance (Kranz, 2011), and, second, a correspondence between third-person coping appropriateness evaluations and overall social impression making:\n\n◆ 그 밖의 내용 — Study 1a\n  · The 4 (recommendation type) × 2 (participant gender) mixed ANOVA yielded a significant recommendation type main effect, F(2.53, 385.07) = 35.55, p < .001, ηp2 = .19, which was further moderated by participant gender F(2.53, 385.07) = 8.01, p < .001, ηp2= .05.\n\n◆ 그 밖의 내용 — Study 1b\n  · The 4 (recommendation type) × 2 (participant gender) mixed ANOVA yielded a significant main effect of recommendation type, F(2.44, 422.41) = 93.69, p < .001, ηp2 = .35, which was further moderated by participant gender F(2.44, 422.41) = 3.38, p < .05, ηp2 = .02.\n\n◆ 그 밖의 내용 — Study 2a\n  · Regarding target age, there was only a significant gender effect, F(1, 203) = 7.67, p = .006, ηp2 = .04, indicating slightly higher age ratings provided by female compared to male participants (Ms = 26.96 vs. 26.06, SDs = 2.29 vs. 1.94).\n\n◆ 그 밖의 내용 — Study 2b\n  · The focal 5 (target response type) × 2 (participant gender) mixed ANOVA of the social attractiveness ratings yielded a significant main effect for target response type, F(3.63, 544.38) = 95.30, p < .001, ηp2 = .39; as the assumption of sphericity was violated, χ2 (9) = 44.36, p < .001, the degrees of freedom were corrected using Huynh-Feldt estimates of sphericity (ε = .91).\n\n◆ 고찰 — General Discussion\n  · Referring to the theoretical framework on transactional coping (Lazarus & Folkman, 1984) and normative coping (Pearlin & Schooler, 1978), we tested two hypotheses.\n  · When the same health issue is described with more medicalized language (e.g., mild hypospadias in young boys; low-grade prostate cancer in older men), research has shown people are more likely to pursue invasive treatment (Nickel et al., 2017; Roen & Hegarty, 2018).\n  · Illich (1982, p. 466), the scholar who coined the term, described medicalization a “process that disables ordinary people from caring for themselves and makes them dependent on the provision of a service called (health) care.” There is an unfortunate interplay between the loss of personal autonomy in favor of the medical system and the medical, especially, pharmaceutical, industry with its strong financial interest in disease mongering (Moynihan & Henry, 2006).\n  · On online baldness forums, for example, one can find both mutual encouragement to accept hair loss, reflecting a societal trend toward body positivity (Cohen et al., 2021), as well as encouragement to use medical services, reflecting a rival trend toward body aestheticization (Laughter et al., 2023; for a content analysis of baldness forum postings, see Jankowski et al., 2021).\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43225724/",
+    "reference_title": "Acceptance Counts: A Social Psychological Perspective on Young Men's Responses to Baldness",
     "reference_type": "paper"
   },
   "assets": {
@@ -76,15 +116,51 @@
       "images/frame_01_hook.jpg",
       "images/frame_02_paper_intro.jpg",
       "images/frame_04_key_finding_1.jpg",
+      "images/frame_05_paper_table.jpg",
       "images/frame_06_key_finding_2.jpg",
       "images/frame_07_my_take.jpg",
       "images/frame_08_cta.jpg"
     ],
     "pptx": "slides.pptx",
     "paper_figures": [],
-    "paper_tables": [],
-    "paper_source": null,
-    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
-    "paper_figure_note": null
+    "paper_tables": [
+      {
+        "kind": "table",
+        "label": "Table 1",
+        "caption": "Recommendation Types Used in Studies 1a and 1b",
+        "rows": [
+          [
+            "Recommendation type",
+            "Definition"
+          ],
+          [
+            "Compensation",
+            "Recommendations to look attractive despite baldness, such as improving one’s physique or improving one’s dress and hair style (including the recommendation to wear trendy headgear; Alfonso et al. 2005)"
+          ],
+          [
+            "Avoidance",
+            "Recommendations to thwart or escape any self- or other confrontation with baldness (e.g., by avoiding mirrors and other reflective surfaces or by avoiding thinking or talking about baldness)"
+          ],
+          [
+            "Acceptance",
+            "Recommendations in the continuum from positive recognition of baldness as a natural part of aging to its full integration into one’s positive body image (including the recommendation to shave one’s head; Mannes, 2013)"
+          ],
+          [
+            "Medical Services",
+            "Recommendations to undergo an examination or consultation from a medical physician (e.g., a general practitioner or dermatologist) or to use balding products or services typically accessed via a medical professional (e.g., pharmaceutical drugs or hair transplants"
+          ],
+          [
+            "Cosmetic Treatment",
+            "Recommendations to use nonmedical cosmetic products designed to treat baldness (e.g., anti-baldness shampoos or lotions)."
+          ]
+        ]
+      }
+    ],
+    "paper_source": {
+      "pmcid": "PMC13892835",
+      "license_note": "재사용 가능 라이선스"
+    },
+    "paper_skip_reason": null,
+    "paper_figure_note": "이 논문에는 그림 1개가 있지만 PMC가 이미지 직접 접근을 막아 자동으로 가져오지 못했습니다. 원문(PMC13892835)에서 직접 캡처해 쓰세요."
   }
 }

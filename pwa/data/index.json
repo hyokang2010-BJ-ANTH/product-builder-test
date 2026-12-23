@@ -1,7 +1,20 @@
 {
-  "count": 114,
-  "updated": "2026-12-22",
+  "count": 115,
+  "updated": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-23",
+      "dir": "2026-12-23",
+      "title": "Acceptance Counts: A Social Psychological Perspective on Young Men's Responses to Baldness",
+      "journal": "Europe's journal of psychology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225724/",
+      "hook_accent": "61%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-23/paper_card.png",
+      "pptx": "2026-12-23/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-22",
       "dir": "2026-12-22",
