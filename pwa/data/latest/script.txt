@@ -1,48 +1,42 @@
-[훅] 61% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 25% 이 숫자, 탈모 연구가 새로 내놨습니다
 
 [논문 정보]
-제목: Acceptance Counts: A Social Psychological Perspective on Young Men's Responses to Baldness
-저널: Europe's journal of psychology
-저자: Kranz D, Jankowski GS 외
-발행: 2026 Nov
-원문: https://pubmed.ncbi.nlm.nih.gov/43225724/
+제목: Burden and Quality of Life Across Alopecia Areata Severity: A 254-Patient French Observational Study
+저널: Dermatology and therapy
+저자: Passeron T, Hébert V, Tamzali A 외
+발행: 2026 Dec 23
+원문: https://pubmed.ncbi.nlm.nih.gov/43231424/
 
 [한눈에 보기]
-- Objectives: Male pattern balding is a common and benign process.
-- However, some men report intense distress because of it.
-- Across four studies (total N = 686 young adults aged 18 to 35 years; 61% women), the present research investigated which ways of responding to baldness were perceived as appropriate (Studies 1a and 1b) and to what extent appropriate responses to baldness affected social attractiveness judgments (Studies 2a and 2b).
+- Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50).
+- The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.
+- Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50.
 
-[상세 내용] (논문 전문 8개 섹션에서 발췌)
+[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 그 밖의 내용 — Physical and Social Attractiveness of Men With Baldness
-  · Indeed, a large body of research confirms the belief that “what is beautiful is good” and, conversely, “what is ugly is bad” (for meta-analyses, see Feingold, 1992; Langlois et al., 2000).
-  · Most studies report that bald men are perceived as less physically attractive than non-bald men (Cash, 1990; Hellström & Telke, 1994; Mannes, 2013; Moerman, 1988; for conflicting results, see Sigelman et al., 1990; Wogalter & Hosie, 1991).
+◆ 배경 — Introduction
+  · Alopecia areata (AA) is characterised by varying degrees of non-cicatricial hair loss.
+  · Despite validated assessments and emerging therapies, standardised evaluation of disease severity, patient burden and quality of life (QoL) remains challenging.
+  · A comprehensive assessment to inform therapeutic management is needed.
+  · The primary objective was to describe the burden of AA; secondary objectives included evaluating clinical characteristics, treatments and their impact on burden and QoL.
 
-◆ 결론 — Individual and Social Perspectives on Responding to Baldness
-  · (2005; see also Cash & Grasso, 2005) differentiated between three types of response to body image issues: compensation, avoidance, and acceptance.
-  · Importantly, such responses are always embedded in the sociocultural context a person lives in, as transactional coping theorists emphasize (Folkman & Moskowitz, 2004; Lazarus & Folkman, 1984).
-  · The less someone complies with these norms, the less respect and support they will receive (Taylor et al., 2004; Weber, 2003).
+◆ 연구 방법 — Methods
+  · The French multicentre AALERT observational study included patients aged ≥ 12 years with ≥ 25% scalp hair loss.
+  · Data was collected during a single visit using standardised clinician- and patient-reported outcomes, including Alopecia Areata Patient Priority Outcomes questionnaire; Severity of Alopecia Tool (SALT); eyebrow, eyelash and fingernail assessments; Dermatology Life Quality Index (DLQI); Patient Unique Stigmatisation Holistic tool in Dermatology (PUSH-D); Hospital Anxiety and Depression Scale; and Rosenberg Self-Esteem scale.
+  · Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50).
 
-◆ 그 밖의 내용 — The Present Research
-  · Based upon transactional coping theory (Folkman & Moskowitz, 2004; Lazarus & Folkman, 1984), the idea of coping norms (Pearlin & Schooler, 1978), and the differentiation between three response types regarding body image concerns (Cash et al., 2005; Cash & Grasso, 2005), we suggest two effects: first, a correspondence between the third-person appropriateness evaluations of different baldness-related responses and their adaptive value found in previous first-person research, especially the significant advantage of baldness acceptance over compensation and avoidance (Kranz, 2011), and, second, a correspondence between third-person coping appropriateness evaluations and overall social impression making:
+◆ 주요 결과 — Results
+  · Among 254 patients, demographics were well balanced across SALT categories, but disease manifestations varied.
+  · Higher SALT scores (≥ 50) had more eyebrow and eyelash involvements.
+  · Nail involvement, burden, and QoL were similar irrespective of SALT scores.
+  · The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.
+  · Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50.
+  · Thus, patients with moderate AA (by hair loss extent) had a similar psychosocial impact compared with those with severe AA.
 
-◆ 그 밖의 내용 — Study 1a
-  · The 4 (recommendation type) × 2 (participant gender) mixed ANOVA yielded a significant recommendation type main effect, F(2.53, 385.07) = 35.55, p < .001, ηp2 = .19, which was further moderated by participant gender F(2.53, 385.07) = 8.01, p < .001, ηp2= .05.
-
-◆ 그 밖의 내용 — Study 1b
-  · The 4 (recommendation type) × 2 (participant gender) mixed ANOVA yielded a significant main effect of recommendation type, F(2.44, 422.41) = 93.69, p < .001, ηp2 = .35, which was further moderated by participant gender F(2.44, 422.41) = 3.38, p < .05, ηp2 = .02.
-
-◆ 그 밖의 내용 — Study 2a
-  · Regarding target age, there was only a significant gender effect, F(1, 203) = 7.67, p = .006, ηp2 = .04, indicating slightly higher age ratings provided by female compared to male participants (Ms = 26.96 vs. 26.06, SDs = 2.29 vs. 1.94).
-
-◆ 그 밖의 내용 — Study 2b
-  · The focal 5 (target response type) × 2 (participant gender) mixed ANOVA of the social attractiveness ratings yielded a significant main effect for target response type, F(3.63, 544.38) = 95.30, p < .001, ηp2 = .39; as the assumption of sphericity was violated, χ2 (9) = 44.36, p < .001, the degrees of freedom were corrected using Huynh-Feldt estimates of sphericity (ε = .91).
-
-◆ 고찰 — General Discussion
-  · Referring to the theoretical framework on transactional coping (Lazarus & Folkman, 1984) and normative coping (Pearlin & Schooler, 1978), we tested two hypotheses.
-  · When the same health issue is described with more medicalized language (e.g., mild hypospadias in young boys; low-grade prostate cancer in older men), research has shown people are more likely to pursue invasive treatment (Nickel et al., 2017; Roen & Hegarty, 2018).
-  · Illich (1982, p. 466), the scholar who coined the term, described medicalization a “process that disables ordinary people from caring for themselves and makes them dependent on the provision of a service called (health) care.” There is an unfortunate interplay between the loss of personal autonomy in favor of the medical system and the medical, especially, pharmaceutical, industry with its strong financial interest in disease mongering (Moynihan & Henry, 2006).
-  · On online baldness forums, for example, one can find both mutual encouragement to accept hair loss, reflecting a societal trend toward body positivity (Cohen et al., 2021), as well as encouragement to use medical services, reflecting a rival trend toward body aestheticization (Laughter et al., 2023; for a content analysis of baldness forum postings, see Jankowski et al., 2021).
+◆ 결론 — Conclusion
+  · AA imposes a substantial burden on patients irrespective of hair loss extent.
+  · These findings support incorporating psychosocial burden and quality of life, in addition to scalp hair loss, into clinical assessment and therapeutic decision-making.
+  · Further studies are needed to determine the potential benefits of systemic treatment in patients with SALT scores < 50.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-24",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43231424",
+    "title": "Burden and Quality of Life Across Alopecia Areata Severity: A 254-Patient French Observational Study",
+    "journal": "Dermatology and therapy",
+    "pub_date": "2026 Dec 23",
+    "authors": [
+      "Passeron T",
+      "Hébert V",
+      "Tamzali A"
+    ],
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231424/",
+    "id": "pmid:43231424",
+    "abstract": "Introduction: Alopecia areata (AA) is characterised by varying degrees of non-cicatricial hair loss. Despite validated assessments and emerging therapies, standardised evaluation of disease severity, patient burden and quality of life (QoL) remains challenging. A comprehensive assessment to inform therapeutic management is needed. The primary objective was to describe the burden of AA; secondary objectives included evaluating clinical characteristics, treatments and their impact on burden and QoL. Methods: The French multicentre AALERT observational study included patients aged ≥ 12 years with ≥ 25% scalp hair loss. Data was collected during a single visit using standardised clinician- and patient-reported outcomes, including Alopecia Areata Patient Priority Outcomes questionnaire; Severity of Alopecia Tool (SALT); eyebrow, eyelash and fingernail assessments; Dermatology Life Quality Index (DLQI); Patient Unique Stigmatisation Holistic tool in Dermatology (PUSH-D); Hospital Anxiety and Depression Scale; and Rosenberg Self-Esteem scale. Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50). Results: Among 254 patients, demographics were well balanced across SALT categories, but disease manifestations varied. Higher SALT scores (≥ 50) had more eyebrow and eyelash involvements. Nail involvement, burden, and QoL were similar irrespective of SALT scores. The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50. Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50. Thus, patients with moderate AA (by hair loss extent) had a similar psychosocial impact compared with those with severe AA. Conclusion: AA imposes a substantial burden on patients irrespective of hair loss extent. These findings support incorporating psychosocial burden and quality of life, in addition to scalp hair loss, into clinical assessment and therapeutic decision-making. Further studies are needed to determine the potential benefits of systemic treatment in patients with SALT scores < 50."
+  },
+  "script": {
+    "hook": "25% 이 숫자, 탈모 연구가 새로 내놨습니다",
+    "hook_accent": "25%",
+    "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+    "intro": "《Dermatology and therapy》 - Burden and Quality of Life Across Alopecia Areata Severity: A 254-Patient French Observational Study",
+    "highlights": [
+      "Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50).",
+      "The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.",
+      "Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Introduction",
+        "kind": "intro",
+        "sentences": [
+          "Alopecia areata (AA) is characterised by varying degrees of non-cicatricial hair loss.",
+          "Despite validated assessments and emerging therapies, standardised evaluation of disease severity, patient burden and quality of life (QoL) remains challenging.",
+          "A comprehensive assessment to inform therapeutic management is needed.",
+          "The primary objective was to describe the burden of AA; secondary objectives included evaluating clinical characteristics, treatments and their impact on burden and QoL."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods",
+        "kind": "methods",
+        "sentences": [
+          "The French multicentre AALERT observational study included patients aged ≥ 12 years with ≥ 25% scalp hair loss.",
+          "Data was collected during a single visit using standardised clinician- and patient-reported outcomes, including Alopecia Areata Patient Priority Outcomes questionnaire; Severity of Alopecia Tool (SALT); eyebrow, eyelash and fingernail assessments; Dermatology Life Quality Index (DLQI); Patient Unique Stigmatisation Holistic tool in Dermatology (PUSH-D); Hospital Anxiety and Depression Scale; and Rosenberg Self-Esteem scale.",
+          "Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50)."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
+        "sentences": [
+          "Among 254 patients, demographics were well balanced across SALT categories, but disease manifestations varied.",
+          "Higher SALT scores (≥ 50) had more eyebrow and eyelash involvements.",
+          "Nail involvement, burden, and QoL were similar irrespective of SALT scores.",
+          "The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.",
+          "Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50.",
+          "Thus, patients with moderate AA (by hair loss extent) had a similar psychosocial impact compared with those with severe AA."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusion",
+        "kind": "conclusion",
+        "sentences": [
+          "AA imposes a substantial burden on patients irrespective of hair loss extent.",
+          "These findings support incorporating psychosocial burden and quality of life, in addition to scalp hair loss, into clinical assessment and therapeutic decision-making.",
+          "Further studies are needed to determine the potential benefits of systemic treatment in patients with SALT scores < 50."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 25% 이 숫자, 탈모 연구가 새로 내놨습니다\n\n[논문 정보]\n제목: Burden and Quality of Life Across Alopecia Areata Severity: A 254-Patient French Observational Study\n저널: Dermatology and therapy\n저자: Passeron T, Hébert V, Tamzali A 외\n발행: 2026 Dec 23\n원문: https://pubmed.ncbi.nlm.nih.gov/43231424/\n\n[한눈에 보기]\n- Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50).\n- The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.\n- Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50.\n\n[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Introduction\n  · Alopecia areata (AA) is characterised by varying degrees of non-cicatricial hair loss.\n  · Despite validated assessments and emerging therapies, standardised evaluation of disease severity, patient burden and quality of life (QoL) remains challenging.\n  · A comprehensive assessment to inform therapeutic management is needed.\n  · The primary objective was to describe the burden of AA; secondary objectives included evaluating clinical characteristics, treatments and their impact on burden and QoL.\n\n◆ 연구 방법 — Methods\n  · The French multicentre AALERT observational study included patients aged ≥ 12 years with ≥ 25% scalp hair loss.\n  · Data was collected during a single visit using standardised clinician- and patient-reported outcomes, including Alopecia Areata Patient Priority Outcomes questionnaire; Severity of Alopecia Tool (SALT); eyebrow, eyelash and fingernail assessments; Dermatology Life Quality Index (DLQI); Patient Unique Stigmatisation Holistic tool in Dermatology (PUSH-D); Hospital Anxiety and Depression Scale; and Rosenberg Self-Esteem scale.\n  · Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50).\n\n◆ 주요 결과 — Results\n  · Among 254 patients, demographics were well balanced across SALT categories, but disease manifestations varied.\n  · Higher SALT scores (≥ 50) had more eyebrow and eyelash involvements.\n  · Nail involvement, burden, and QoL were similar irrespective of SALT scores.\n  · The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.\n  · Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50.\n  · Thus, patients with moderate AA (by hair loss extent) had a similar psychosocial impact compared with those with severe AA.\n\n◆ 결론 — Conclusion\n  · AA imposes a substantial burden on patients irrespective of hair loss extent.\n  · These findings support incorporating psychosocial burden and quality of life, in addition to scalp hair loss, into clinical assessment and therapeutic decision-making.\n  · Further studies are needed to determine the potential benefits of systemic treatment in patients with SALT scores < 50.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43231424/",
+    "reference_title": "Burden and Quality of Life Across Alopecia Areata Severity: A 254-Patient French Observational Study",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}
