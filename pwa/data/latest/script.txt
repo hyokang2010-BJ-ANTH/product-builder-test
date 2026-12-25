@@ -1,42 +1,31 @@
-[훅] 25% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Burden and Quality of Life Across Alopecia Areata Severity: A 254-Patient French Observational Study
-저널: Dermatology and therapy
-저자: Passeron T, Hébert V, Tamzali A 외
-발행: 2026 Dec 23
-원문: https://pubmed.ncbi.nlm.nih.gov/43231424/
+제목: Distinct immune-dermal remodeling and shared SEMA3C reduction in androgenetic alopecia and alopecia areata
+저널: Frontiers in medicine
+저자: Du J, Li J, Zhu B 외
+발행: 2026
+원문: https://pubmed.ncbi.nlm.nih.gov/43236023/
 
 [한눈에 보기]
-- Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50).
-- The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.
-- Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50.
+- Hair follicle regeneration depends on coordinated epithelial, mesenchymal and immune interactions, but how distinct hair-loss disorders reshape this niche remains unclear.
+- Here we integrate publicly available single-cell transcriptomic and chromatin accessibility data from 27 donors with healthy scalp, androgenetic alopecia or alopecia areata.
+- Cell-cell communication analysis inferred preferential signaling from CD4 T cells to dermal papilla cells in alopecia areata and to the DS1 dermal sheath population in androgenetic alopecia.
 
-[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 배경 — Introduction
-  · Alopecia areata (AA) is characterised by varying degrees of non-cicatricial hair loss.
-  · Despite validated assessments and emerging therapies, standardised evaluation of disease severity, patient burden and quality of life (QoL) remains challenging.
-  · A comprehensive assessment to inform therapeutic management is needed.
-  · The primary objective was to describe the burden of AA; secondary objectives included evaluating clinical characteristics, treatments and their impact on burden and QoL.
+◆ 배경 — Background (자동 구분)
+  · Hair follicle regeneration depends on coordinated epithelial, mesenchymal and immune interactions, but how distinct hair-loss disorders reshape this niche remains unclear.
+  · Here we integrate publicly available single-cell transcriptomic and chromatin accessibility data from 27 donors with healthy scalp, androgenetic alopecia or alopecia areata.
 
-◆ 연구 방법 — Methods
-  · The French multicentre AALERT observational study included patients aged ≥ 12 years with ≥ 25% scalp hair loss.
-  · Data was collected during a single visit using standardised clinician- and patient-reported outcomes, including Alopecia Areata Patient Priority Outcomes questionnaire; Severity of Alopecia Tool (SALT); eyebrow, eyelash and fingernail assessments; Dermatology Life Quality Index (DLQI); Patient Unique Stigmatisation Holistic tool in Dermatology (PUSH-D); Hospital Anxiety and Depression Scale; and Rosenberg Self-Esteem scale.
-  · Analyses were descriptive and stratified by SALT scores (25-49 vs ≥ 50).
+◆ 주요 결과 — Results (자동 구분)
+  · Cell-cell communication analysis inferred preferential signaling from CD4 T cells to dermal papilla cells in alopecia areata and to the DS1 dermal sheath population in androgenetic alopecia.
+  · Both diseases exhibited dermal-state remodeling, with attenuation of growth-supportive programs and the emergence of disease-context-specific regulatory states.
+  · SEMA3C was a healthy enriched mesenchymal niche factor reduced in both diseases.
+  · Recombinant SEMA3C promoted human hair follicle elongation, maintained follicles in anagen and attenuated testosterone-induced growth suppression ex vivo.
 
-◆ 주요 결과 — Results
-  · Among 254 patients, demographics were well balanced across SALT categories, but disease manifestations varied.
-  · Higher SALT scores (≥ 50) had more eyebrow and eyelash involvements.
-  · Nail involvement, burden, and QoL were similar irrespective of SALT scores.
-  · The mean DLQI score was 7.9 (SD 6.8) with SALT scores 25-49 and 8.9 (SD 6.8) with scores ≥ 50.
-  · Similarly, the mean global PUSH-D score was 33.0 (SD 14.3) with SALT scores 25-49 and 35.3 (SD 14.7) with scores ≥ 50.
-  · Thus, patients with moderate AA (by hair loss extent) had a similar psychosocial impact compared with those with severe AA.
-
-◆ 결론 — Conclusion
-  · AA imposes a substantial burden on patients irrespective of hair loss extent.
-  · These findings support incorporating psychosocial burden and quality of life, in addition to scalp hair loss, into clinical assessment and therapeutic decision-making.
-  · Further studies are needed to determine the potential benefits of systemic treatment in patients with SALT scores < 50.
+◆ 결론 — Conclusion (자동 구분)
+  · These findings link disease-specific immune-dermal interactions to distinct patterns of dermal remodeling and identify SEMA3C as a shared dermal niche factor with growth-supportive activity in human follicles.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

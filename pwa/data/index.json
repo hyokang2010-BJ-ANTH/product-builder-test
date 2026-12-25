@@ -1,7 +1,20 @@
 {
-  "count": 116,
-  "updated": "2026-12-24",
+  "count": 117,
+  "updated": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "dir": "2026-12-25",
+      "title": "Distinct immune-dermal remodeling and shared SEMA3C reduction in androgenetic alopecia and alopecia areata",
+      "journal": "Frontiers in medicine",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236023/",
+      "hook_accent": "원형탈모",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-25/paper_card.png",
+      "pptx": "2026-12-25/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-24",
       "dir": "2026-12-24",

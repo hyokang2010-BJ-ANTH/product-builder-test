@@ -1,16 +1,15 @@
 [출처]
-논문: Burden and Quality of Life Across Alopecia Areata Severity: A 254-Patient French Observational Study
-게재: Dermatology and therapy
-원문: https://pubmed.ncbi.nlm.nih.gov/43231424/
+논문: Distinct immune-dermal remodeling and shared SEMA3C reduction in androgenetic alopecia and alopecia areata
+게재: Frontiers in medicine
+원문: https://pubmed.ncbi.nlm.nih.gov/43236023/
 
 [이미지 출처]
-- Male pattern baldness.jpg / Originally uploaded by Lkinkade (Transferred by XenonX3) / CC BY-SA 2.5
-  https://commons.wikimedia.org/wiki/File:Male_pattern_baldness.jpg
-- Dick Cheney 1983 (cropped).jpg / Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989
+- Stages of Female Pattern Baldness.png / Sinclair R, Torkamani N, Jones L / CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Stages_of_Female_Pattern_Baldness.png
+- Male pattern baldness viewed from behind.jpg / Angellis / CC0
+  https://commons.wikimedia.org/wiki/File:Male_pattern_baldness_viewed_from_behind.jpg
 
-Collection: White House Photographic Collection, 1/20/1981 - 1/20/1989 / Public domain
-  https://commons.wikimedia.org/wiki/File:Dick_Cheney_1983_(cropped).jpg
-
-※ CC BY-SA 이미지가 포함되어 있습니다. 저작자 표시가 필수이며,
-  동일조건변경허락(ShareAlike) 조항이 영상 전체에 적용될 수 있으니
-  상업적 이용 시 해당 이미지를 교체하는 편이 안전합니다.
+[논문 본문 그림·표]
+- PubMed Central PMC13896003 (재사용 가능 라이선스)
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13896003/
+  ※ 오픈액세스 논문의 그림·표이며, 위 원문 출처를 함께 표기하세요.

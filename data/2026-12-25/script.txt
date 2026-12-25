@@ -1,0 +1,35 @@
+[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다
+
+[논문 정보]
+제목: Distinct immune-dermal remodeling and shared SEMA3C reduction in androgenetic alopecia and alopecia areata
+저널: Frontiers in medicine
+저자: Du J, Li J, Zhu B 외
+발행: 2026
+원문: https://pubmed.ncbi.nlm.nih.gov/43236023/
+
+[한눈에 보기]
+- Hair follicle regeneration depends on coordinated epithelial, mesenchymal and immune interactions, but how distinct hair-loss disorders reshape this niche remains unclear.
+- Here we integrate publicly available single-cell transcriptomic and chromatin accessibility data from 27 donors with healthy scalp, androgenetic alopecia or alopecia areata.
+- Cell-cell communication analysis inferred preferential signaling from CD4 T cells to dermal papilla cells in alopecia areata and to the DS1 dermal sheath population in androgenetic alopecia.
+
+[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+
+◆ 배경 — Background (자동 구분)
+  · Hair follicle regeneration depends on coordinated epithelial, mesenchymal and immune interactions, but how distinct hair-loss disorders reshape this niche remains unclear.
+  · Here we integrate publicly available single-cell transcriptomic and chromatin accessibility data from 27 donors with healthy scalp, androgenetic alopecia or alopecia areata.
+
+◆ 주요 결과 — Results (자동 구분)
+  · Cell-cell communication analysis inferred preferential signaling from CD4 T cells to dermal papilla cells in alopecia areata and to the DS1 dermal sheath population in androgenetic alopecia.
+  · Both diseases exhibited dermal-state remodeling, with attenuation of growth-supportive programs and the emergence of disease-context-specific regulatory states.
+  · SEMA3C was a healthy enriched mesenchymal niche factor reduced in both diseases.
+  · Recombinant SEMA3C promoted human hair follicle elongation, maintained follicles in anagen and attenuated testosterone-induced growth suppression ex vivo.
+
+◆ 결론 — Conclusion (자동 구분)
+  · These findings link disease-specific immune-dermal interactions to distinct patterns of dermal remodeling and identify SEMA3C as a shared dermal niche factor with growth-supportive activity in human follicles.
+
+[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
+
+------------------------------------------------------------
+※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).
+   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.
+   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.
