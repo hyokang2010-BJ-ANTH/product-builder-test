@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43235966",
+    "title": "Beyond sleep: Melatonin signaling and therapeutic frontiers in scalp skin and hair follicle biology",
+    "journal": "Histology and histopathology",
+    "pub_date": "2026 Dec 24",
+    "authors": [
+      "Favero G",
+      "Sulas F",
+      "Franchini MG"
+    ],
+    "pubtypes": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235966/",
+    "id": "pmid:43235966",
+    "abstract": "The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing. Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment. Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning. Melatonin (MLT) is a pleiotropic molecule involved in circadian regulation, antioxidant defense, inflammatory responses, and cellular homeostasis. Beyond its production by the pineal gland, MLT is synthesized locally in peripheral tissues/organs, including skin and HFs, where it may contribute to follicular homeostasis and hair-cycle regulation. This narrative review critically examines the multifaceted roles of MLT in scalp HF function, with particular emphasis on hair growth regulation. Relevant literature was identified through searches of PubMed and Google Scholar. Evidence from animal models, human HF cultures, and clinical studies was examined separately to distinguish mechanistic findings from observations supporting potential clinical applications. Available findings suggest that MLT may modulate follicular development, stem cell activity, and hair-cycle progression through receptor-dependent and receptor-independent mechanisms. Its antioxidant, anti-inflammatory, and cytoprotective properties may help preserve the HF microenvironment and support hair growth. However, methodological heterogeneity and limited clinical evidence constrain conclusions regarding its therapeutic efficacy and dermatological application. Further well-designed randomized controlled trials and advanced HF regeneration models are needed to clarify its mechanisms of action."
+  },
+  "script": {
+    "hook": "오늘의 논문 Histology and histopathology에 실린 새 연구입니다",
+    "hook_accent": "오늘의 논문",
+    "hook_sub": "Histology and histopathology에 실린 새 연구입니다",
+    "intro": "《Histology and histopathology》 - Beyond sleep: Melatonin signaling and therapeutic frontiers in scalp skin and hair follicle biology",
+    "highlights": [
+      "The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.",
+      "Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.",
+      "Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Background (자동 구분)",
+        "kind": "intro",
+        "sentences": [
+          "The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.",
+          "Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.",
+          "Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results (자동 구분)",
+        "kind": "results",
+        "sentences": [
+          "Melatonin (MLT) is a pleiotropic molecule involved in circadian regulation, antioxidant defense, inflammatory responses, and cellular homeostasis.",
+          "Beyond its production by the pineal gland, MLT is synthesized locally in peripheral tissues/organs, including skin and HFs, where it may contribute to follicular homeostasis and hair-cycle regulation.",
+          "This narrative review critically examines the multifaceted roles of MLT in scalp HF function, with particular emphasis on hair growth regulation.",
+          "Relevant literature was identified through searches of PubMed and Google Scholar.",
+          "Evidence from animal models, human HF cultures, and clinical studies was examined separately to distinguish mechanistic findings from observations supporting potential clinical applications."
+        ]
+      },
+      {
+        "label": "결론",
+        "title": "Conclusion (자동 구분)",
+        "kind": "conclusion",
+        "sentences": [
+          "Available findings suggest that MLT may modulate follicular development, stem cell activity, and hair-cycle progression through receptor-dependent and receptor-independent mechanisms."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 오늘의 논문 Histology and histopathology에 실린 새 연구입니다\n\n[논문 정보]\n제목: Beyond sleep: Melatonin signaling and therapeutic frontiers in scalp skin and hair follicle biology\n저널: Histology and histopathology\n저자: Favero G, Sulas F, Franchini MG 외\n발행: 2026 Dec 24\n원문: https://pubmed.ncbi.nlm.nih.gov/43235966/\n\n[한눈에 보기]\n- The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.\n- Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.\n- Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning.\n\n[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.\n  · Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.\n  · Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning.\n\n◆ 주요 결과 — Results (자동 구분)\n  · Melatonin (MLT) is a pleiotropic molecule involved in circadian regulation, antioxidant defense, inflammatory responses, and cellular homeostasis.\n  · Beyond its production by the pineal gland, MLT is synthesized locally in peripheral tissues/organs, including skin and HFs, where it may contribute to follicular homeostasis and hair-cycle regulation.\n  · This narrative review critically examines the multifaceted roles of MLT in scalp HF function, with particular emphasis on hair growth regulation.\n  · Relevant literature was identified through searches of PubMed and Google Scholar.\n  · Evidence from animal models, human HF cultures, and clinical studies was examined separately to distinguish mechanistic findings from observations supporting potential clinical applications.\n\n◆ 결론 — Conclusion (자동 구분)\n  · Available findings suggest that MLT may modulate follicular development, stem cell activity, and hair-cycle progression through receptor-dependent and receptor-independent mechanisms.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43235966/",
+    "reference_title": "Beyond sleep: Melatonin signaling and therapeutic frontiers in scalp skin and hair follicle biology",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}

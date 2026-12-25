@@ -1,31 +1,33 @@
-[훅] 원형탈모 오늘 나온 최신 연구를 정리했습니다
+[훅] 오늘의 논문 Histology and histopathology에 실린 새 연구입니다
 
 [논문 정보]
-제목: Distinct immune-dermal remodeling and shared SEMA3C reduction in androgenetic alopecia and alopecia areata
-저널: Frontiers in medicine
-저자: Du J, Li J, Zhu B 외
-발행: 2026
-원문: https://pubmed.ncbi.nlm.nih.gov/43236023/
+제목: Beyond sleep: Melatonin signaling and therapeutic frontiers in scalp skin and hair follicle biology
+저널: Histology and histopathology
+저자: Favero G, Sulas F, Franchini MG 외
+발행: 2026 Dec 24
+원문: https://pubmed.ncbi.nlm.nih.gov/43235966/
 
 [한눈에 보기]
-- Hair follicle regeneration depends on coordinated epithelial, mesenchymal and immune interactions, but how distinct hair-loss disorders reshape this niche remains unclear.
-- Here we integrate publicly available single-cell transcriptomic and chromatin accessibility data from 27 donors with healthy scalp, androgenetic alopecia or alopecia areata.
-- Cell-cell communication analysis inferred preferential signaling from CD4 T cells to dermal papilla cells in alopecia areata and to the DS1 dermal sheath population in androgenetic alopecia.
+- The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.
+- Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.
+- Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning.
 
 [상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
 ◆ 배경 — Background (자동 구분)
-  · Hair follicle regeneration depends on coordinated epithelial, mesenchymal and immune interactions, but how distinct hair-loss disorders reshape this niche remains unclear.
-  · Here we integrate publicly available single-cell transcriptomic and chromatin accessibility data from 27 donors with healthy scalp, androgenetic alopecia or alopecia areata.
+  · The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.
+  · Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.
+  · Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning.
 
 ◆ 주요 결과 — Results (자동 구분)
-  · Cell-cell communication analysis inferred preferential signaling from CD4 T cells to dermal papilla cells in alopecia areata and to the DS1 dermal sheath population in androgenetic alopecia.
-  · Both diseases exhibited dermal-state remodeling, with attenuation of growth-supportive programs and the emergence of disease-context-specific regulatory states.
-  · SEMA3C was a healthy enriched mesenchymal niche factor reduced in both diseases.
-  · Recombinant SEMA3C promoted human hair follicle elongation, maintained follicles in anagen and attenuated testosterone-induced growth suppression ex vivo.
+  · Melatonin (MLT) is a pleiotropic molecule involved in circadian regulation, antioxidant defense, inflammatory responses, and cellular homeostasis.
+  · Beyond its production by the pineal gland, MLT is synthesized locally in peripheral tissues/organs, including skin and HFs, where it may contribute to follicular homeostasis and hair-cycle regulation.
+  · This narrative review critically examines the multifaceted roles of MLT in scalp HF function, with particular emphasis on hair growth regulation.
+  · Relevant literature was identified through searches of PubMed and Google Scholar.
+  · Evidence from animal models, human HF cultures, and clinical studies was examined separately to distinguish mechanistic findings from observations supporting potential clinical applications.
 
 ◆ 결론 — Conclusion (자동 구분)
-  · These findings link disease-specific immune-dermal interactions to distinct patterns of dermal remodeling and identify SEMA3C as a shared dermal niche factor with growth-supportive activity in human follicles.
+  · Available findings suggest that MLT may modulate follicular development, stem cell activity, and hair-cycle progression through receptor-dependent and receptor-independent mechanisms.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
