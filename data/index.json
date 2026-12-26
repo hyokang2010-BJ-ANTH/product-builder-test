@@ -1,7 +1,20 @@
 {
-  "count": 118,
-  "updated": "2026-12-26",
+  "count": 119,
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "dir": "2026-12-27",
+      "title": "Male Fertility and Alopecia Treatments: A Narrative Review",
+      "journal": "International journal of dermatology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242124/",
+      "hook_accent": "오늘의 논문",
+      "hook_sub": "International journal of dermatology에 실린 새 연구입니다",
+      "thumb": "2026-12-27/paper_card.png",
+      "pptx": "2026-12-27/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-26",
       "dir": "2026-12-26",

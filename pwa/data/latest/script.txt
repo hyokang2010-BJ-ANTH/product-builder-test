@@ -1,33 +1,33 @@
-[훅] 오늘의 논문 Histology and histopathology에 실린 새 연구입니다
+[훅] 오늘의 논문 International journal of dermatology에 실린 새 연구입니다
 
 [논문 정보]
-제목: Beyond sleep: Melatonin signaling and therapeutic frontiers in scalp skin and hair follicle biology
-저널: Histology and histopathology
-저자: Favero G, Sulas F, Franchini MG 외
-발행: 2026 Dec 24
-원문: https://pubmed.ncbi.nlm.nih.gov/43235966/
+제목: Male Fertility and Alopecia Treatments: A Narrative Review
+저널: International journal of dermatology
+저자: Zappi I, Falletta A, Maas D 외
+발행: 2026 Dec 25
+원문: https://pubmed.ncbi.nlm.nih.gov/43242124/
 
 [한눈에 보기]
-- The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.
-- Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.
-- Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning.
+- Randomized controlled trial evidence demonstrates no clinically significant adverse effects of finasteride 1 mg daily on semen parameters.
+- In contrast, finasteride 5 mg daily and dutasteride 0.5 mg daily have been associated with reductions in sperm count, semen volume, and motility, although most changes are reversible.
+- Topical and intradermal 5-alpha-reductase inhibitors may offer lower-risk alternatives, although reproductive safety data are lacking.
 
 [상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
 ◆ 배경 — Background (자동 구분)
-  · The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing.
-  · Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment.
-  · Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning.
+  · Androgenetic alopecia is among the most common dermatologic conditions affecting men, with onset frequently occurring during the reproductive years.
+  · As rates of delayed paternity continue to rise, more men are initiating or maintaining alopecia treatments while planning for conception, bringing questions of reproductive safety into routine clinical practice.
+
+◆ 연구 방법 — Methods (자동 구분)
+  · We reviewed the literature regarding the effects of topical and oral finasteride, dutasteride, and minoxidil on semen parameters, fertility outcomes, and paternal teratogenicity.
 
 ◆ 주요 결과 — Results (자동 구분)
-  · Melatonin (MLT) is a pleiotropic molecule involved in circadian regulation, antioxidant defense, inflammatory responses, and cellular homeostasis.
-  · Beyond its production by the pineal gland, MLT is synthesized locally in peripheral tissues/organs, including skin and HFs, where it may contribute to follicular homeostasis and hair-cycle regulation.
-  · This narrative review critically examines the multifaceted roles of MLT in scalp HF function, with particular emphasis on hair growth regulation.
-  · Relevant literature was identified through searches of PubMed and Google Scholar.
-  · Evidence from animal models, human HF cultures, and clinical studies was examined separately to distinguish mechanistic findings from observations supporting potential clinical applications.
-
-◆ 결론 — Conclusion (자동 구분)
-  · Available findings suggest that MLT may modulate follicular development, stem cell activity, and hair-cycle progression through receptor-dependent and receptor-independent mechanisms.
+  · Randomized controlled trial evidence demonstrates no clinically significant adverse effects of finasteride 1 mg daily on semen parameters.
+  · In contrast, finasteride 5 mg daily and dutasteride 0.5 mg daily have been associated with reductions in sperm count, semen volume, and motility, although most changes are reversible.
+  · Available evidence does not demonstrate a clinically meaningful increase in male infertility with finasteride or dutasteride, and paternal teratogenicity via semen transfer appears negligible.
+  · Topical and intradermal 5-alpha-reductase inhibitors may offer lower-risk alternatives, although reproductive safety data are lacking.
+  · Clinical studies have not demonstrated consistent evidence linking topical minoxidil to infertility.
+  · Human data regarding oral minoxidil and fertility are lacking; however, animal studies have demonstrated testicular and epididymal histologic changes, hormonal alterations, and evidence of oxidative stress at doses substantially exceeding those used clinically for alopecia.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

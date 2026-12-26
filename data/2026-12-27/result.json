@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-27",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43242124",
+    "title": "Male Fertility and Alopecia Treatments: A Narrative Review",
+    "journal": "International journal of dermatology",
+    "pub_date": "2026 Dec 25",
+    "authors": [
+      "Zappi I",
+      "Falletta A",
+      "Maas D"
+    ],
+    "pubtypes": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242124/",
+    "id": "pmid:43242124",
+    "abstract": "Androgenetic alopecia is among the most common dermatologic conditions affecting men, with onset frequently occurring during the reproductive years. As rates of delayed paternity continue to rise, more men are initiating or maintaining alopecia treatments while planning for conception, bringing questions of reproductive safety into routine clinical practice. We reviewed the literature regarding the effects of topical and oral finasteride, dutasteride, and minoxidil on semen parameters, fertility outcomes, and paternal teratogenicity. Randomized controlled trial evidence demonstrates no clinically significant adverse effects of finasteride 1 mg daily on semen parameters. In contrast, finasteride 5 mg daily and dutasteride 0.5 mg daily have been associated with reductions in sperm count, semen volume, and motility, although most changes are reversible. Available evidence does not demonstrate a clinically meaningful increase in male infertility with finasteride or dutasteride, and paternal teratogenicity via semen transfer appears negligible. Topical and intradermal 5-alpha-reductase inhibitors may offer lower-risk alternatives, although reproductive safety data are lacking. Clinical studies have not demonstrated consistent evidence linking topical minoxidil to infertility. Human data regarding oral minoxidil and fertility are lacking; however, animal studies have demonstrated testicular and epididymal histologic changes, hormonal alterations, and evidence of oxidative stress at doses substantially exceeding those used clinically for alopecia. The clinical relevance of these findings remains uncertain. Current evidence supports cautious but not prohibitive use of alopecia therapies in men planning conception. Individualized risk-benefit assessment and fertility counseling are recommended. Prospective studies evaluating fertility outcomes, pregnancy outcomes, and offspring health are needed to better inform counseling."
+  },
+  "script": {
+    "hook": "오늘의 논문 International journal of dermatology에 실린 새 연구입니다",
+    "hook_accent": "오늘의 논문",
+    "hook_sub": "International journal of dermatology에 실린 새 연구입니다",
+    "intro": "《International journal of dermatology》 - Male Fertility and Alopecia Treatments: A Narrative Review",
+    "highlights": [
+      "Randomized controlled trial evidence demonstrates no clinically significant adverse effects of finasteride 1 mg daily on semen parameters.",
+      "In contrast, finasteride 5 mg daily and dutasteride 0.5 mg daily have been associated with reductions in sperm count, semen volume, and motility, although most changes are reversible.",
+      "Topical and intradermal 5-alpha-reductase inhibitors may offer lower-risk alternatives, although reproductive safety data are lacking."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Background (자동 구분)",
+        "kind": "intro",
+        "sentences": [
+          "Androgenetic alopecia is among the most common dermatologic conditions affecting men, with onset frequently occurring during the reproductive years.",
+          "As rates of delayed paternity continue to rise, more men are initiating or maintaining alopecia treatments while planning for conception, bringing questions of reproductive safety into routine clinical practice."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods (자동 구분)",
+        "kind": "methods",
+        "sentences": [
+          "We reviewed the literature regarding the effects of topical and oral finasteride, dutasteride, and minoxidil on semen parameters, fertility outcomes, and paternal teratogenicity."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results (자동 구분)",
+        "kind": "results",
+        "sentences": [
+          "Randomized controlled trial evidence demonstrates no clinically significant adverse effects of finasteride 1 mg daily on semen parameters.",
+          "In contrast, finasteride 5 mg daily and dutasteride 0.5 mg daily have been associated with reductions in sperm count, semen volume, and motility, although most changes are reversible.",
+          "Available evidence does not demonstrate a clinically meaningful increase in male infertility with finasteride or dutasteride, and paternal teratogenicity via semen transfer appears negligible.",
+          "Topical and intradermal 5-alpha-reductase inhibitors may offer lower-risk alternatives, although reproductive safety data are lacking.",
+          "Clinical studies have not demonstrated consistent evidence linking topical minoxidil to infertility.",
+          "Human data regarding oral minoxidil and fertility are lacking; however, animal studies have demonstrated testicular and epididymal histologic changes, hormonal alterations, and evidence of oxidative stress at doses substantially exceeding those used clinically for alopecia."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 오늘의 논문 International journal of dermatology에 실린 새 연구입니다\n\n[논문 정보]\n제목: Male Fertility and Alopecia Treatments: A Narrative Review\n저널: International journal of dermatology\n저자: Zappi I, Falletta A, Maas D 외\n발행: 2026 Dec 25\n원문: https://pubmed.ncbi.nlm.nih.gov/43242124/\n\n[한눈에 보기]\n- Randomized controlled trial evidence demonstrates no clinically significant adverse effects of finasteride 1 mg daily on semen parameters.\n- In contrast, finasteride 5 mg daily and dutasteride 0.5 mg daily have been associated with reductions in sperm count, semen volume, and motility, although most changes are reversible.\n- Topical and intradermal 5-alpha-reductase inhibitors may offer lower-risk alternatives, although reproductive safety data are lacking.\n\n[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Background (자동 구분)\n  · Androgenetic alopecia is among the most common dermatologic conditions affecting men, with onset frequently occurring during the reproductive years.\n  · As rates of delayed paternity continue to rise, more men are initiating or maintaining alopecia treatments while planning for conception, bringing questions of reproductive safety into routine clinical practice.\n\n◆ 연구 방법 — Methods (자동 구분)\n  · We reviewed the literature regarding the effects of topical and oral finasteride, dutasteride, and minoxidil on semen parameters, fertility outcomes, and paternal teratogenicity.\n\n◆ 주요 결과 — Results (자동 구분)\n  · Randomized controlled trial evidence demonstrates no clinically significant adverse effects of finasteride 1 mg daily on semen parameters.\n  · In contrast, finasteride 5 mg daily and dutasteride 0.5 mg daily have been associated with reductions in sperm count, semen volume, and motility, although most changes are reversible.\n  · Available evidence does not demonstrate a clinically meaningful increase in male infertility with finasteride or dutasteride, and paternal teratogenicity via semen transfer appears negligible.\n  · Topical and intradermal 5-alpha-reductase inhibitors may offer lower-risk alternatives, although reproductive safety data are lacking.\n  · Clinical studies have not demonstrated consistent evidence linking topical minoxidil to infertility.\n  · Human data regarding oral minoxidil and fertility are lacking; however, animal studies have demonstrated testicular and epididymal histologic changes, hormonal alterations, and evidence of oxidative stress at doses substantially exceeding those used clinically for alopecia.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43242124/",
+    "reference_title": "Male Fertility and Alopecia Treatments: A Narrative Review",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}
