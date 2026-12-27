@@ -1,7 +1,20 @@
 {
-  "count": 119,
-  "updated": "2026-12-27",
+  "count": 120,
+  "updated": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "dir": "2026-12-28",
+      "title": "Hair loss in inflammatory bowel disease: primer for the IBDologist from the IBD MILESTONE program",
+      "journal": "Inflammatory bowel diseases",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243078/",
+      "hook_accent": "오늘의 논문",
+      "hook_sub": "Inflammatory bowel diseases에 실린 새 연구입니다",
+      "thumb": "2026-12-28/paper_card.png",
+      "pptx": "2026-12-28/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-27",
       "dir": "2026-12-27",
