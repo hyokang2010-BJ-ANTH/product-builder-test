@@ -1,39 +1,33 @@
-[훅] 오늘의 논문 Inflammatory bowel diseases에 실린 새 연구입니다
+[훅] 모발 재생 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Hair loss in inflammatory bowel disease: primer for the IBDologist from the IBD MILESTONE program
-저널: Inflammatory bowel diseases
-저자: Trimark PF, LaSenna C, Rieder F 외
-발행: 2026 Dec 26
-원문: https://pubmed.ncbi.nlm.nih.gov/43243078/
+제목: Modulation of fibroblast lipid metabolism by let-7b-5p-loaded SFL-sEVs attenuates scarring and promotes hair follicle regeneration in burn wounds
+저널: Frontiers in cell and developmental biology
+저자: Xu B, Zhang Y, Cao P 외
+발행: 2026
+원문: https://pubmed.ncbi.nlm.nih.gov/43249604/
 
 [한눈에 보기]
-- Background: Patients with inflammatory bowel disease (IBD) may present to their gastroenterologist with concerns about hair loss (alopecia).
-- While the literature is expanding regarding IBD-associated alopecia, many papers do not list specific alopecia diagnoses or fail to isolate specific causes of alopecia.
-- Methods: A narrative review of PubMed/MEDLINE was completed using terms related to "inflammatory bowel disease," "alopecia," "hair loss," and "dermatologic manifestations," considering articles from any start date through February 2026.
+- Introduction: Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.
+- Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood.
+- Results: SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member.
 
-[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
 
-◆ 배경 — Background
-  · Patients with inflammatory bowel disease (IBD) may present to their gastroenterologist with concerns about hair loss (alopecia).
-  · While the literature is expanding regarding IBD-associated alopecia, many papers do not list specific alopecia diagnoses or fail to isolate specific causes of alopecia.
-  · Inflammation, medications, malnutrition, procedures, and psychological stressors can all contribute to IBD-associated hair loss.
+◆ 배경 — Introduction
+  · Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.
+  · Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood.
 
 ◆ 연구 방법 — Methods
-  · A narrative review of PubMed/MEDLINE was completed using terms related to "inflammatory bowel disease," "alopecia," "hair loss," and "dermatologic manifestations," considering articles from any start date through February 2026.
-  · Case reports, observational studies, clinical trials, systematic reviews, and meta-analyses were considered.
+  · Small EVs were isolated from three-dimensionally cultured human DPCs (SFL-sEVs) by ultracentrifugation and characterized by TEM, Western blotting, and nanoparticle tracking analysis. miRNA profiling was performed by small RNA sequencing.
+  · In vitro functions were assessed in hypertrophic scar fibroblasts (HSFs), and therapeutic efficacy was evaluated in a mouse model of deep second-degree burn injury.
 
 ◆ 주요 결과 — Results
-  · Telogen effluvium (TE), androgenic alopecia (AGA), and alopecia areata (AA) are the most common alopecia diagnoses associated with IBD.
-  · The prevalence of TE and AGA in IBD is unknown.
-  · AA, while significantly associated with IBD, still has a low incidence in IBD patients.
-  · TE is typically caused by medications and poor nutrition.
-  · Iron, vitamin D, and zinc deficiencies, often seen in IBD patients, can cause TE, as can protein-calorie malnutrition.
-  · Several medications are associated with TE, while Janus kinase inhibitors are a promising treatment for both IBD and AA.
-
-◆ 결론 — Conclusions
-  · Patients with IBD most commonly describe TE.
-  · Initial diagnostic workup and treatment for TE, AGA, and AA are reviewed, as is when to refer to dermatology.
+  · SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member.
+  · They were internalized by HSFs and suppressed fibrotic markers while promoting hair follicle inductive capacity.
+  · Mechanistically, let-7b-5p delivered by SFL-sEVs directly targeted DKK3, thereby reducing lipid accumulation and activating the Wnt/β-catenin pathway, inducing a dermal papilla (DP)-like phenotypic shift in HSFs.
+  · In vivo, local administration of SFL-sEVs accelerated wound closure, reduced scar formation, and promoted hair follicle regeneration.
+  · Discussion: Our findings establish SFL-sEVs as a promising nanomedicine for burn wound repair and identify the let-7b-5p/DKK3/lipid metabolism/Wnt/β-catenin axis as a candidate mechanism linking reduced lipid accumulation to hair follicle regeneration.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

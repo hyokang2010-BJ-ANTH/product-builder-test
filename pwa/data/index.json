@@ -1,7 +1,20 @@
 {
-  "count": 120,
-  "updated": "2026-12-28",
+  "count": 121,
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "dir": "2026-12-29",
+      "title": "Modulation of fibroblast lipid metabolism by let-7b-5p-loaded SFL-sEVs attenuates scarring and promotes hair follicle regeneration in burn wounds",
+      "journal": "Frontiers in cell and developmental biology",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249604/",
+      "hook_accent": "모발 재생",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-29/paper_card.png",
+      "pptx": "2026-12-29/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-28",
       "dir": "2026-12-28",

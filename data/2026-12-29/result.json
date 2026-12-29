@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-29",
+  "topic": {
+    "source_type": "paper",
+    "pmid": "43249604",
+    "title": "Modulation of fibroblast lipid metabolism by let-7b-5p-loaded SFL-sEVs attenuates scarring and promotes hair follicle regeneration in burn wounds",
+    "journal": "Frontiers in cell and developmental biology",
+    "pub_date": "2026",
+    "authors": [
+      "Xu B",
+      "Zhang Y",
+      "Cao P"
+    ],
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249604/",
+    "id": "pmid:43249604",
+    "abstract": "Introduction: Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles. Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood. Methods: Small EVs were isolated from three-dimensionally cultured human DPCs (SFL-sEVs) by ultracentrifugation and characterized by TEM, Western blotting, and nanoparticle tracking analysis. miRNA profiling was performed by small RNA sequencing. In vitro functions were assessed in hypertrophic scar fibroblasts (HSFs), and therapeutic efficacy was evaluated in a mouse model of deep second-degree burn injury. Results: SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member. They were internalized by HSFs and suppressed fibrotic markers while promoting hair follicle inductive capacity. Mechanistically, let-7b-5p delivered by SFL-sEVs directly targeted DKK3, thereby reducing lipid accumulation and activating the Wnt/β-catenin pathway, inducing a dermal papilla (DP)-like phenotypic shift in HSFs. In vivo, local administration of SFL-sEVs accelerated wound closure, reduced scar formation, and promoted hair follicle regeneration. Discussion: Our findings establish SFL-sEVs as a promising nanomedicine for burn wound repair and identify the let-7b-5p/DKK3/lipid metabolism/Wnt/β-catenin axis as a candidate mechanism linking reduced lipid accumulation to hair follicle regeneration."
+  },
+  "script": {
+    "hook": "모발 재생 오늘 나온 최신 연구를 정리했습니다",
+    "hook_accent": "모발 재생",
+    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+    "intro": "《Frontiers in cell and developmental biology》 - Modulation of fibroblast lipid metabolism by let-7b-5p-loaded SFL-sEVs attenuates scarring and promotes hair follicle regeneration in burn wounds",
+    "highlights": [
+      "Introduction: Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.",
+      "Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood.",
+      "Results: SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member."
+    ],
+    "sections": [
+      {
+        "label": "배경",
+        "title": "Introduction",
+        "kind": "intro",
+        "sentences": [
+          "Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.",
+          "Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood."
+        ]
+      },
+      {
+        "label": "연구 방법",
+        "title": "Methods",
+        "kind": "methods",
+        "sentences": [
+          "Small EVs were isolated from three-dimensionally cultured human DPCs (SFL-sEVs) by ultracentrifugation and characterized by TEM, Western blotting, and nanoparticle tracking analysis. miRNA profiling was performed by small RNA sequencing.",
+          "In vitro functions were assessed in hypertrophic scar fibroblasts (HSFs), and therapeutic efficacy was evaluated in a mouse model of deep second-degree burn injury."
+        ]
+      },
+      {
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
+        "sentences": [
+          "SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member.",
+          "They were internalized by HSFs and suppressed fibrotic markers while promoting hair follicle inductive capacity.",
+          "Mechanistically, let-7b-5p delivered by SFL-sEVs directly targeted DKK3, thereby reducing lipid accumulation and activating the Wnt/β-catenin pathway, inducing a dermal papilla (DP)-like phenotypic shift in HSFs.",
+          "In vivo, local administration of SFL-sEVs accelerated wound closure, reduced scar formation, and promoted hair follicle regeneration.",
+          "Discussion: Our findings establish SFL-sEVs as a promising nanomedicine for burn wound repair and identify the let-7b-5p/DKK3/lipid metabolism/Wnt/β-catenin axis as a candidate mechanism linking reduced lipid accumulation to hair follicle regeneration."
+        ]
+      }
+    ],
+    "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
+    "full_script": "[훅] 모발 재생 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Modulation of fibroblast lipid metabolism by let-7b-5p-loaded SFL-sEVs attenuates scarring and promotes hair follicle regeneration in burn wounds\n저널: Frontiers in cell and developmental biology\n저자: Xu B, Zhang Y, Cao P 외\n발행: 2026\n원문: https://pubmed.ncbi.nlm.nih.gov/43249604/\n\n[한눈에 보기]\n- Introduction: Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.\n- Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood.\n- Results: SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member.\n\n[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Introduction\n  · Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.\n  · Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood.\n\n◆ 연구 방법 — Methods\n  · Small EVs were isolated from three-dimensionally cultured human DPCs (SFL-sEVs) by ultracentrifugation and characterized by TEM, Western blotting, and nanoparticle tracking analysis. miRNA profiling was performed by small RNA sequencing.\n  · In vitro functions were assessed in hypertrophic scar fibroblasts (HSFs), and therapeutic efficacy was evaluated in a mouse model of deep second-degree burn injury.\n\n◆ 주요 결과 — Results\n  · SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member.\n  · They were internalized by HSFs and suppressed fibrotic markers while promoting hair follicle inductive capacity.\n  · Mechanistically, let-7b-5p delivered by SFL-sEVs directly targeted DKK3, thereby reducing lipid accumulation and activating the Wnt/β-catenin pathway, inducing a dermal papilla (DP)-like phenotypic shift in HSFs.\n  · In vivo, local administration of SFL-sEVs accelerated wound closure, reduced scar formation, and promoted hair follicle regeneration.\n  · Discussion: Our findings establish SFL-sEVs as a promising nanomedicine for burn wound repair and identify the let-7b-5p/DKK3/lipid metabolism/Wnt/β-catenin axis as a candidate mechanism linking reduced lipid accumulation to hair follicle regeneration.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43249604/",
+    "reference_title": "Modulation of fibroblast lipid metabolism by let-7b-5p-loaded SFL-sEVs attenuates scarring and promotes hair follicle regeneration in burn wounds",
+    "reference_type": "paper"
+  },
+  "assets": {
+    "paper_card": "paper_card.png",
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
+    "frames": [
+      "images/frame_01_hook.jpg",
+      "images/frame_02_paper_intro.jpg",
+      "images/frame_04_key_finding_1.jpg",
+      "images/frame_06_key_finding_2.jpg",
+      "images/frame_07_my_take.jpg",
+      "images/frame_08_cta.jpg"
+    ],
+    "pptx": "slides.pptx",
+    "paper_figures": [],
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
+  }
+}
