@@ -1,7 +1,20 @@
 {
-  "count": 121,
-  "updated": "2026-12-29",
+  "count": 122,
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "dir": "2026-12-30",
+      "title": "Evidence and clinical implications of low-dose oral minoxidil for pattern hair loss",
+      "journal": "Frontiers in medicine",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252207/",
+      "hook_accent": "미녹시딜",
+      "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
+      "thumb": "2026-12-30/paper_card.png",
+      "pptx": "2026-12-30/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-29",
       "dir": "2026-12-29",

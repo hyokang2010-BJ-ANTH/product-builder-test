@@ -1,33 +1,51 @@
-[훅] 모발 재생 오늘 나온 최신 연구를 정리했습니다
+[훅] 미녹시딜 오늘 나온 최신 연구를 정리했습니다
 
 [논문 정보]
-제목: Modulation of fibroblast lipid metabolism by let-7b-5p-loaded SFL-sEVs attenuates scarring and promotes hair follicle regeneration in burn wounds
-저널: Frontiers in cell and developmental biology
-저자: Xu B, Zhang Y, Cao P 외
+제목: Evidence and clinical implications of low-dose oral minoxidil for pattern hair loss
+저널: Frontiers in medicine
+저자: Liu X, Bai L, Li L 외
 발행: 2026
-원문: https://pubmed.ncbi.nlm.nih.gov/43249604/
+원문: https://pubmed.ncbi.nlm.nih.gov/43252207/
 
 [한눈에 보기]
-- Introduction: Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.
-- Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood.
-- Results: SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member.
+- This Mini Review examines its efficacy, cardiovascular tolerability, and clinical implications using a structured evidence map of 36 reports (search through July 2026) and a non-systematic PubMed update till 23 October 2026.
+- The direct 5-versus-2.5-mg comparison was also inconclusive.
+- Sponsor announcements concerning extended-release minoxidil are considered separately: the reported 8.5- or 17-mg daily schedules exceed the LDOM range, and their safety cannot be inferred from formulation alone.
 
-[상세 내용] (초록 3개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (논문 전문 8개 섹션에서 발췌)
 
 ◆ 배경 — Introduction
-  · Deep second-degree burns often result in delayed wound healing, excessive scar formation, and permanent loss of hair follicles.
-  · Extracellular vesicles (EVs) derived from dermal papilla cells (DPCs) have emerged as a promising nanomedicine, but the underlying mechanisms remain poorly understood.
+  · Oral minoxidil was approved decades ago as an antihypertensive.
+  · At doses of up to 5 mg/day, it has become a common off-label option for androgenetic alopecia (AGA) and female pattern hair loss (FPHL), particularly when topical treatment is poorly tolerated, inconvenient, or perceived as ineffective (1–3).
+  · Network meta-analyses show that rankings depend on sex and outcome (Supplementary Table S2): in men, dutasteride 0.5 mg ranked highest for total hair count (oral minoxidil 5 mg ranked highest for terminal hair count in one analysis), and in women, finasteride 5 mg ranked first, followed by topical 5% minoxidil and minoxidil 1 mg/day (9–11).
 
-◆ 연구 방법 — Methods
-  · Small EVs were isolated from three-dimensionally cultured human DPCs (SFL-sEVs) by ultracentrifugation and characterized by TEM, Western blotting, and nanoparticle tracking analysis. miRNA profiling was performed by small RNA sequencing.
-  · In vitro functions were assessed in hypertrophic scar fibroblasts (HSFs), and therapeutic efficacy was evaluated in a mouse model of deep second-degree burn injury.
+◆ 그 밖의 내용 — Basis for this Mini Review
+  · PubMed was searched until 25 July 2026; Scopus, CENTRAL, Embase, and Web of Science exports were added on 26 July.
+  · Of 2,011 imported records, 36 reports entered the map: 31 AGA/FPHL-specific reports, four contextual cohorts, and one case report.
 
-◆ 주요 결과 — Results
-  · SFL-sEVs were enriched in let-7 family miRNAs, with let-7b-5p being the most abundant family member.
-  · They were internalized by HSFs and suppressed fibrotic markers while promoting hair follicle inductive capacity.
-  · Mechanistically, let-7b-5p delivered by SFL-sEVs directly targeted DKK3, thereby reducing lipid accumulation and activating the Wnt/β-catenin pathway, inducing a dermal papilla (DP)-like phenotypic shift in HSFs.
-  · In vivo, local administration of SFL-sEVs accelerated wound closure, reduced scar formation, and promoted hair follicle regeneration.
-  · Discussion: Our findings establish SFL-sEVs as a promising nanomedicine for burn wound repair and identify the let-7b-5p/DKK3/lipid metabolism/Wnt/β-catenin axis as a candidate mechanism linking reduced lipid accumulation to hair follicle regeneration.
+◆ 그 밖의 내용 — What the LDOM evidence shows
+  · Peripheral edema occurred in 1/45 oral participants in the oral-versus-topical trial (18), in 0/50 versus 2/50 participants at week 12 in the dose comparison trial (with dizziness in 0/50 versus 2/50) (20), in 3/30 participants in a 5-mg cohort (which also recorded asymptomatic hypotension after the first dose in 3/30) (29), in 5/60 participants in a cohort with frequent co-therapy (30), and in 0/25 men receiving 1.25 mg/day (a convenience sample without a comparator) (32).
+
+◆ 그 밖의 내용 — Why the LDOM evidence resists pooling
+  · Mapped contextual combination cohorts, such as oral minoxidil with finasteride, cannot isolate the contribution of minoxidil (46).
+
+◆ 그 밖의 내용 — Extended-release minoxidil as formulation-specific context
+  · Sponsor announcements describe placebo-controlled male trials of extended-release minoxidil VDPHL01 at 8.5 mg once or twice daily, with month-6 non-vellus target-area hair count and a prespecified patient-reported outcome (15–17).
+
+◆ 고찰 — Discussion
+  · Tachycardia/arrhythmia, hypotension below 90/60 mmHg, and renal impairment/dialysis require precaution.
+  · For adult women, the panel identified 1.25 mg/day as a commonly used starting dose and 0.625–5 mg/day as a commonly used prescribing range.
+  · These are consensus recommendations rather than a trial-validated dosing or monitoring algorithm (48–50).
+  · Separate statements concern hair transplant patients and children younger than 12 years (51, 52).
+
+◆ 고찰 — Limitations
+  · This Mini Review draws on an unregistered map with a retrospective protocol and limited post hoc GRADE assessment.
+  · Supplementary Sections S6–S10 detail the eligibility criteria, selection counts, report membership, and certainty judgments; a complete report-level exclusion ledger and separate not-retrieved count cannot be reconstructed.
+
+◆ 결론 — Conclusion
+  · Hair outcomes improved in many treated adults in controlled and uncontrolled studies, but without placebo-only controls, the observed within-group improvement cannot be attributed to LDOM alone.
+  · The direct trials do not resolve uncertainty about overall superiority to topical treatment and dose superiority within 2.5–5 mg/day.
+  · Point estimates and an exploratory secondary vertex photographic outcome suggest a possible regional benefit that merits adequately powered testing; overall superiority was not demonstrated.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
