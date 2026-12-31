@@ -1,97 +1,65 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "topic": {
     "source_type": "paper",
-    "pmid": "43252207",
-    "title": "Evidence and clinical implications of low-dose oral minoxidil for pattern hair loss",
-    "journal": "Frontiers in medicine",
-    "pub_date": "2026",
+    "pmid": "43258093",
+    "title": "Laser and Light-Based Therapies for Pseudofolliculitis Barbae in Skin of Color: A Systematic Review",
+    "journal": "Lasers in surgery and medicine",
+    "pub_date": "2026 Dec 30",
     "authors": [
-      "Liu X",
-      "Bai L",
-      "Li L"
+      "Al-Jabouri N",
+      "Edwards N",
+      "Akuffo-Addo E"
     ],
     "pubtypes": [
       "Journal Article",
       "Review"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43252207/",
-    "id": "pmid:43252207",
-    "abstract": "Low-dose oral minoxidil (LDOM; swallowed immediate-release tablets, up to 5 mg/day) is prescribed off label for androgenetic alopecia and female pattern hair loss. This Mini Review examines its efficacy, cardiovascular tolerability, and clinical implications using a structured evidence map of 36 reports (search through July 2026) and a non-systematic PubMed update till 23 October 2026. The map's eligibility criteria, selection flow, included reports, and post hoc Grading of Recommendations Assessment, Development and Evaluation (GRADE) profiles are documented. In the mapped oral-versus-topical trial, terminal-density point estimates favored oral treatment, particularly at the vertex, but confidence intervals included no difference; an exploratory secondary vertex photographic outcome favored oral treatment. No mapped randomized comparison of swallowed LDOM had a placebo-only (inactive-control) arm. The direct 5-versus-2.5-mg comparison was also inconclusive. These findings do not establish equivalence. A placebo-controlled sublingual trial outside the map concerns a distinct route. Cardiovascular components cannot be summed into a participant-level composite without overlap data. Clinical use requires attention to contraindications, comorbidity, concomitant drugs, and pregnancy potential. Sponsor announcements concerning extended-release minoxidil are considered separately: the reported 8.5- or 17-mg daily schedules exceed the LDOM range, and their safety cannot be inferred from formulation alone. We propose five reporting standards for comparable efficacy and safety evidence.",
-    "pmcid": "PMC13916501"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258093/",
+    "id": "pmid:43258093",
+    "abstract": "Objectives: To evaluate the efficacy, recurrence, and pigmentary safety of laser and light-based therapies for Fitzpatrick (FST) IV-VI patients with pseudofolliculitis barbae (PFB). Materials and methods: Following PRISMA guidelines, MEDLINE, PubMed, Embase, Web of Science, and Central were systematically searched through April 2026. Primary studies were included if they reported light or laser-based therapy outcomes for FST IV-VI patients with PFB. Two reviewers independently screened studies, extracted data, and assessed quality using the JBI tool. Due to outcome heterogeneity, results were narratively synthesized. Results: Seven studies comprising 184 patients were included. Long-pulsed neodymium:yttrium-aluminum-garnet (LP Nd:YAG, 1064 nm) laser was the most frequently studied modality and demonstrated significant reductions in inflammatory papules and hair density, with papule reduction ranging from 76% to 98%. Combination therapy with topical eflornithine achieved the greatest treatment response, producing 96.1% papule reduction and 91.7% hair density reduction. Recurrence was common, with most studies reporting progressive loss of benefit within 6 months and one long-term cohort demonstrating recurrence in 84% of patients. Pigmentary adverse events were generally mild and transient. LP Nd:YAG demonstrated a favorable safety profile when appropriate cooling and fluence adjustments were used, whereas the 810 nm diode laser exhibited a narrower safety margin in FST VI patients. Conclusion: LP Nd:YAG laser is the most-supported laser modality for the management of PFB in SoC, offering meaningful clinical improvement with a favorable pigmentary safety profile. Adjunctive eflornithine may further enhance treatment efficacy. However, recurrence is common, suggesting that maintenance treatment strategies may be necessary for long-term disease control. Larger randomized controlled trials with standardized outcome measures and longer follow-up durations are needed to better characterize the efficacy and safety of these treatments in FST IV-VI populations."
   },
   "script": {
-    "hook": "미녹시딜 오늘 나온 최신 연구를 정리했습니다",
-    "hook_accent": "미녹시딜",
-    "hook_sub": "오늘 나온 최신 연구를 정리했습니다",
-    "intro": "《Frontiers in medicine》 - Evidence and clinical implications of low-dose oral minoxidil for pattern hair loss",
+    "hook": "98% 이 숫자, 탈모 연구가 새로 내놨습니다",
+    "hook_accent": "98%",
+    "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+    "intro": "《Lasers in surgery and medicine》 - Laser and Light-Based Therapies for Pseudofolliculitis Barbae in Skin of Color: A Systematic Review",
     "highlights": [
-      "This Mini Review examines its efficacy, cardiovascular tolerability, and clinical implications using a structured evidence map of 36 reports (search through July 2026) and a non-systematic PubMed update till 23 October 2026.",
-      "The direct 5-versus-2.5-mg comparison was also inconclusive.",
-      "Sponsor announcements concerning extended-release minoxidil are considered separately: the reported 8.5- or 17-mg daily schedules exceed the LDOM range, and their safety cannot be inferred from formulation alone."
+      "Long-pulsed neodymium:yttrium-aluminum-garnet (LP Nd:YAG, 1064 nm) laser was the most frequently studied modality and demonstrated significant reductions in inflammatory papules and hair density, with papule reduction ranging from 76% to 98%.",
+      "Combination therapy with topical eflornithine achieved the greatest treatment response, producing 96.1% papule reduction and 91.7% hair density reduction.",
+      "Recurrence was common, with most studies reporting progressive loss of benefit within 6 months and one long-term cohort demonstrating recurrence in 84% of patients."
     ],
     "sections": [
       {
         "label": "배경",
-        "title": "Introduction",
+        "title": "Objectives",
         "kind": "intro",
         "sentences": [
-          "Oral minoxidil was approved decades ago as an antihypertensive.",
-          "At doses of up to 5 mg/day, it has become a common off-label option for androgenetic alopecia (AGA) and female pattern hair loss (FPHL), particularly when topical treatment is poorly tolerated, inconvenient, or perceived as ineffective (1–3).",
-          "Network meta-analyses show that rankings depend on sex and outcome (Supplementary Table S2): in men, dutasteride 0.5 mg ranked highest for total hair count (oral minoxidil 5 mg ranked highest for terminal hair count in one analysis), and in women, finasteride 5 mg ranked first, followed by topical 5% minoxidil and minoxidil 1 mg/day (9–11)."
+          "To evaluate the efficacy, recurrence, and pigmentary safety of laser and light-based therapies for Fitzpatrick (FST) IV-VI patients with pseudofolliculitis barbae (PFB)."
         ]
       },
       {
-        "label": "그 밖의 내용",
-        "title": "Basis for this Mini Review",
-        "kind": "other",
+        "label": "연구 방법",
+        "title": "Methods",
+        "kind": "methods",
         "sentences": [
-          "PubMed was searched until 25 July 2026; Scopus, CENTRAL, Embase, and Web of Science exports were added on 26 July.",
-          "Of 2,011 imported records, 36 reports entered the map: 31 AGA/FPHL-specific reports, four contextual cohorts, and one case report."
+          "Following PRISMA guidelines, MEDLINE, PubMed, Embase, Web of Science, and Central were systematically searched through April 2026.",
+          "Primary studies were included if they reported light or laser-based therapy outcomes for FST IV-VI patients with PFB.",
+          "Two reviewers independently screened studies, extracted data, and assessed quality using the JBI tool.",
+          "Due to outcome heterogeneity, results were narratively synthesized."
         ]
       },
       {
-        "label": "그 밖의 내용",
-        "title": "What the LDOM evidence shows",
-        "kind": "other",
+        "label": "주요 결과",
+        "title": "Results",
+        "kind": "results",
         "sentences": [
-          "Peripheral edema occurred in 1/45 oral participants in the oral-versus-topical trial (18), in 0/50 versus 2/50 participants at week 12 in the dose comparison trial (with dizziness in 0/50 versus 2/50) (20), in 3/30 participants in a 5-mg cohort (which also recorded asymptomatic hypotension after the first dose in 3/30) (29), in 5/60 participants in a cohort with frequent co-therapy (30), and in 0/25 men receiving 1.25 mg/day (a convenience sample without a comparator) (32)."
-        ]
-      },
-      {
-        "label": "그 밖의 내용",
-        "title": "Why the LDOM evidence resists pooling",
-        "kind": "other",
-        "sentences": [
-          "Mapped contextual combination cohorts, such as oral minoxidil with finasteride, cannot isolate the contribution of minoxidil (46)."
-        ]
-      },
-      {
-        "label": "그 밖의 내용",
-        "title": "Extended-release minoxidil as formulation-specific context",
-        "kind": "other",
-        "sentences": [
-          "Sponsor announcements describe placebo-controlled male trials of extended-release minoxidil VDPHL01 at 8.5 mg once or twice daily, with month-6 non-vellus target-area hair count and a prespecified patient-reported outcome (15–17)."
-        ]
-      },
-      {
-        "label": "고찰",
-        "title": "Discussion",
-        "kind": "discussion",
-        "sentences": [
-          "Tachycardia/arrhythmia, hypotension below 90/60 mmHg, and renal impairment/dialysis require precaution.",
-          "For adult women, the panel identified 1.25 mg/day as a commonly used starting dose and 0.625–5 mg/day as a commonly used prescribing range.",
-          "These are consensus recommendations rather than a trial-validated dosing or monitoring algorithm (48–50).",
-          "Separate statements concern hair transplant patients and children younger than 12 years (51, 52)."
-        ]
-      },
-      {
-        "label": "고찰",
-        "title": "Limitations",
-        "kind": "discussion",
-        "sentences": [
-          "This Mini Review draws on an unregistered map with a retrospective protocol and limited post hoc GRADE assessment.",
-          "Supplementary Sections S6–S10 detail the eligibility criteria, selection counts, report membership, and certainty judgments; a complete report-level exclusion ledger and separate not-retrieved count cannot be reconstructed."
+          "Seven studies comprising 184 patients were included.",
+          "Long-pulsed neodymium:yttrium-aluminum-garnet (LP Nd:YAG, 1064 nm) laser was the most frequently studied modality and demonstrated significant reductions in inflammatory papules and hair density, with papule reduction ranging from 76% to 98%.",
+          "Combination therapy with topical eflornithine achieved the greatest treatment response, producing 96.1% papule reduction and 91.7% hair density reduction.",
+          "Recurrence was common, with most studies reporting progressive loss of benefit within 6 months and one long-term cohort demonstrating recurrence in 84% of patients.",
+          "Pigmentary adverse events were generally mild and transient.",
+          "LP Nd:YAG demonstrated a favorable safety profile when appropriate cooling and fluence adjustments were used, whereas the 810 nm diode laser exhibited a narrower safety margin in FST VI patients."
         ]
       },
       {
@@ -99,86 +67,38 @@
         "title": "Conclusion",
         "kind": "conclusion",
         "sentences": [
-          "Hair outcomes improved in many treated adults in controlled and uncontrolled studies, but without placebo-only controls, the observed within-group improvement cannot be attributed to LDOM alone.",
-          "The direct trials do not resolve uncertainty about overall superiority to topical treatment and dose superiority within 2.5–5 mg/day.",
-          "Point estimates and an exploratory secondary vertex photographic outcome suggest a possible regional benefit that merits adequately powered testing; overall superiority was not demonstrated."
+          "LP Nd:YAG laser is the most-supported laser modality for the management of PFB in SoC, offering meaningful clinical improvement with a favorable pigmentary safety profile.",
+          "Adjunctive eflornithine may further enhance treatment efficacy.",
+          "However, recurrence is common, suggesting that maintenance treatment strategies may be necessary for long-term disease control.",
+          "Larger randomized controlled trials with standardized outcome measures and longer follow-up durations are needed to better characterize the efficacy and safety of these treatments in FST IV-VI populations."
         ]
       }
     ],
     "cta": "더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!",
-    "full_script": "[훅] 미녹시딜 오늘 나온 최신 연구를 정리했습니다\n\n[논문 정보]\n제목: Evidence and clinical implications of low-dose oral minoxidil for pattern hair loss\n저널: Frontiers in medicine\n저자: Liu X, Bai L, Li L 외\n발행: 2026\n원문: https://pubmed.ncbi.nlm.nih.gov/43252207/\n\n[한눈에 보기]\n- This Mini Review examines its efficacy, cardiovascular tolerability, and clinical implications using a structured evidence map of 36 reports (search through July 2026) and a non-systematic PubMed update till 23 October 2026.\n- The direct 5-versus-2.5-mg comparison was also inconclusive.\n- Sponsor announcements concerning extended-release minoxidil are considered separately: the reported 8.5- or 17-mg daily schedules exceed the LDOM range, and their safety cannot be inferred from formulation alone.\n\n[상세 내용] (논문 전문 8개 섹션에서 발췌)\n\n◆ 배경 — Introduction\n  · Oral minoxidil was approved decades ago as an antihypertensive.\n  · At doses of up to 5 mg/day, it has become a common off-label option for androgenetic alopecia (AGA) and female pattern hair loss (FPHL), particularly when topical treatment is poorly tolerated, inconvenient, or perceived as ineffective (1–3).\n  · Network meta-analyses show that rankings depend on sex and outcome (Supplementary Table S2): in men, dutasteride 0.5 mg ranked highest for total hair count (oral minoxidil 5 mg ranked highest for terminal hair count in one analysis), and in women, finasteride 5 mg ranked first, followed by topical 5% minoxidil and minoxidil 1 mg/day (9–11).\n\n◆ 그 밖의 내용 — Basis for this Mini Review\n  · PubMed was searched until 25 July 2026; Scopus, CENTRAL, Embase, and Web of Science exports were added on 26 July.\n  · Of 2,011 imported records, 36 reports entered the map: 31 AGA/FPHL-specific reports, four contextual cohorts, and one case report.\n\n◆ 그 밖의 내용 — What the LDOM evidence shows\n  · Peripheral edema occurred in 1/45 oral participants in the oral-versus-topical trial (18), in 0/50 versus 2/50 participants at week 12 in the dose comparison trial (with dizziness in 0/50 versus 2/50) (20), in 3/30 participants in a 5-mg cohort (which also recorded asymptomatic hypotension after the first dose in 3/30) (29), in 5/60 participants in a cohort with frequent co-therapy (30), and in 0/25 men receiving 1.25 mg/day (a convenience sample without a comparator) (32).\n\n◆ 그 밖의 내용 — Why the LDOM evidence resists pooling\n  · Mapped contextual combination cohorts, such as oral minoxidil with finasteride, cannot isolate the contribution of minoxidil (46).\n\n◆ 그 밖의 내용 — Extended-release minoxidil as formulation-specific context\n  · Sponsor announcements describe placebo-controlled male trials of extended-release minoxidil VDPHL01 at 8.5 mg once or twice daily, with month-6 non-vellus target-area hair count and a prespecified patient-reported outcome (15–17).\n\n◆ 고찰 — Discussion\n  · Tachycardia/arrhythmia, hypotension below 90/60 mmHg, and renal impairment/dialysis require precaution.\n  · For adult women, the panel identified 1.25 mg/day as a commonly used starting dose and 0.625–5 mg/day as a commonly used prescribing range.\n  · These are consensus recommendations rather than a trial-validated dosing or monitoring algorithm (48–50).\n  · Separate statements concern hair transplant patients and children younger than 12 years (51, 52).\n\n◆ 고찰 — Limitations\n  · This Mini Review draws on an unregistered map with a retrospective protocol and limited post hoc GRADE assessment.\n  · Supplementary Sections S6–S10 detail the eligibility criteria, selection counts, report membership, and certainty judgments; a complete report-level exclusion ledger and separate not-retrieved count cannot be reconstructed.\n\n◆ 결론 — Conclusion\n  · Hair outcomes improved in many treated adults in controlled and uncontrolled studies, but without placebo-only controls, the observed within-group improvement cannot be attributed to LDOM alone.\n  · The direct trials do not resolve uncertainty about overall superiority to topical treatment and dose superiority within 2.5–5 mg/day.\n  · Point estimates and an exploratory secondary vertex photographic outcome suggest a possible regional benefit that merits adequately powered testing; overall superiority was not demonstrated.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
-    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43252207/",
-    "reference_title": "Evidence and clinical implications of low-dose oral minoxidil for pattern hair loss",
+    "full_script": "[훅] 98% 이 숫자, 탈모 연구가 새로 내놨습니다\n\n[논문 정보]\n제목: Laser and Light-Based Therapies for Pseudofolliculitis Barbae in Skin of Color: A Systematic Review\n저널: Lasers in surgery and medicine\n저자: Al-Jabouri N, Edwards N, Akuffo-Addo E 외\n발행: 2026 Dec 30\n원문: https://pubmed.ncbi.nlm.nih.gov/43258093/\n\n[한눈에 보기]\n- Long-pulsed neodymium:yttrium-aluminum-garnet (LP Nd:YAG, 1064 nm) laser was the most frequently studied modality and demonstrated significant reductions in inflammatory papules and hair density, with papule reduction ranging from 76% to 98%.\n- Combination therapy with topical eflornithine achieved the greatest treatment response, producing 96.1% papule reduction and 91.7% hair density reduction.\n- Recurrence was common, with most studies reporting progressive loss of benefit within 6 months and one long-term cohort demonstrating recurrence in 84% of patients.\n\n[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)\n\n◆ 배경 — Objectives\n  · To evaluate the efficacy, recurrence, and pigmentary safety of laser and light-based therapies for Fitzpatrick (FST) IV-VI patients with pseudofolliculitis barbae (PFB).\n\n◆ 연구 방법 — Methods\n  · Following PRISMA guidelines, MEDLINE, PubMed, Embase, Web of Science, and Central were systematically searched through April 2026.\n  · Primary studies were included if they reported light or laser-based therapy outcomes for FST IV-VI patients with PFB.\n  · Two reviewers independently screened studies, extracted data, and assessed quality using the JBI tool.\n  · Due to outcome heterogeneity, results were narratively synthesized.\n\n◆ 주요 결과 — Results\n  · Seven studies comprising 184 patients were included.\n  · Long-pulsed neodymium:yttrium-aluminum-garnet (LP Nd:YAG, 1064 nm) laser was the most frequently studied modality and demonstrated significant reductions in inflammatory papules and hair density, with papule reduction ranging from 76% to 98%.\n  · Combination therapy with topical eflornithine achieved the greatest treatment response, producing 96.1% papule reduction and 91.7% hair density reduction.\n  · Recurrence was common, with most studies reporting progressive loss of benefit within 6 months and one long-term cohort demonstrating recurrence in 84% of patients.\n  · Pigmentary adverse events were generally mild and transient.\n  · LP Nd:YAG demonstrated a favorable safety profile when appropriate cooling and fluence adjustments were used, whereas the 810 nm diode laser exhibited a narrower safety margin in FST VI patients.\n\n◆ 결론 — Conclusion\n  · LP Nd:YAG laser is the most-supported laser modality for the management of PFB in SoC, offering meaningful clinical improvement with a favorable pigmentary safety profile.\n  · Adjunctive eflornithine may further enhance treatment efficacy.\n  · However, recurrence is common, suggesting that maintenance treatment strategies may be necessary for long-term disease control.\n  · Larger randomized controlled trials with standardized outcome measures and longer follow-up durations are needed to better characterize the efficacy and safety of these treatments in FST IV-VI populations.\n\n[CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!\n\n------------------------------------------------------------\n※ 위 본문 문장은 논문 원문을 그대로 발췌한 것입니다(영문).\n   번역·의역과 사실 확인을 거친 뒤 영상에 사용하세요.\n   자동 추출은 문장을 고르는 것이지 내용을 이해하는 것이 아닙니다.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/43258093/",
+    "reference_title": "Laser and Light-Based Therapies for Pseudofolliculitis Barbae in Skin of Color: A Systematic Review",
     "reference_type": "paper"
   },
   "assets": {
     "paper_card": "paper_card.png",
-    "topic_images": [],
+    "topic_images": [
+      "images/topic_1.jpg",
+      "images/topic_2.jpg"
+    ],
     "frames": [
       "images/frame_01_hook.jpg",
       "images/frame_02_paper_intro.jpg",
       "images/frame_04_key_finding_1.jpg",
-      "images/frame_05_paper_table.jpg",
       "images/frame_06_key_finding_2.jpg",
       "images/frame_07_my_take.jpg",
       "images/frame_08_cta.jpg"
     ],
     "pptx": "slides.pptx",
     "paper_figures": [],
-    "paper_tables": [
-      {
-        "kind": "table",
-        "label": "Table 1",
-        "caption": "Mapped LDOM evidence and the announced extended-release trial design.",
-        "rows": [
-          [
-            "Question",
-            "Current LDOM evidence (evidence map)",
-            "Extended-release phase 3 program (publicly announced design, men)"
-          ],
-          [
-            "Efficacy against placebo",
-            "No randomized comparison of swallowed LDOM in the map had a placebo-only (inactive-control) arm",
-            "Placebo-controlled; month-6 non-vellus hair count"
-          ],
-          [
-            "Oral versus topical",
-            "One 24-week active-comparator, double-dummy 5-mg/day trial: terminal-density estimates favored oral treatment but were imprecise; the exploratory secondary vertex photographic result is hypothesis-generating; overall superiority and equivalence not established",
-            "Not designed to compare with topical minoxidil"
-          ],
-          [
-            "Dose comparison",
-            "5 versus 2.5 mg/day: no significant difference; low certainty",
-            "Two dosing schedules of one formulation versus placebo"
-          ],
-          [
-            "Patient-reported outcome",
-            "Heterogeneous; mostly unblinded",
-            "Prespecified co-primary scale"
-          ],
-          [
-            "Cardiovascular components",
-            "Study-level counts; non-comparable windows; very low certainty",
-            "Treatment-emergent adverse events and cardiac events of special interest, reported against placebo"
-          ],
-          [
-            "Women",
-            "Small trials; no compatible density estimate; frequent co-therapy",
-            "Study “306” in women; no results reported yet"
-          ],
-          [
-            "Peer-reviewed full data",
-            "Available for most verified reports",
-            "Not yet available"
-          ]
-        ]
-      }
-    ],
-    "paper_source": {
-      "pmcid": "PMC13916501",
-      "license_note": "재사용 가능 라이선스"
-    },
-    "paper_skip_reason": null,
-    "paper_figure_note": "이 논문에는 그림 1개가 있지만 PMC가 이미지 직접 접근을 막아 자동으로 가져오지 못했습니다. 원문(PMC13916501)에서 직접 캡처해 쓰세요."
+    "paper_tables": [],
+    "paper_source": null,
+    "paper_skip_reason": "PMC 오픈액세스로 공개되지 않은 논문",
+    "paper_figure_note": null
   }
 }

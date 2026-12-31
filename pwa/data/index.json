@@ -1,7 +1,20 @@
 {
-  "count": 122,
-  "updated": "2026-12-30",
+  "count": 123,
+  "updated": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-31",
+      "dir": "2026-12-31",
+      "title": "Laser and Light-Based Therapies for Pseudofolliculitis Barbae in Skin of Color: A Systematic Review",
+      "journal": "Lasers in surgery and medicine",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258093/",
+      "hook_accent": "98%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2026-12-31/paper_card.png",
+      "pptx": "2026-12-31/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-30",
       "dir": "2026-12-30",
