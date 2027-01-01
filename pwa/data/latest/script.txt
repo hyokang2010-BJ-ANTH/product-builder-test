@@ -1,41 +1,51 @@
-[훅] 98% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 97.6% 이 숫자, 탈모 연구가 새로 내놨습니다
 
 [논문 정보]
-제목: Laser and Light-Based Therapies for Pseudofolliculitis Barbae in Skin of Color: A Systematic Review
-저널: Lasers in surgery and medicine
-저자: Al-Jabouri N, Edwards N, Akuffo-Addo E 외
-발행: 2026 Dec 30
-원문: https://pubmed.ncbi.nlm.nih.gov/43258093/
+제목: Follicle-retentive nanoparticles enable localized TGF-β3 mRNA delivery for androgenetic alopecia treatment
+저널: Materials today. Bio
+저자: Xue W, Jiang Y, Luo J 외
+발행: 2027 Feb
+원문: https://pubmed.ncbi.nlm.nih.gov/43261371/
 
 [한눈에 보기]
-- Long-pulsed neodymium:yttrium-aluminum-garnet (LP Nd:YAG, 1064 nm) laser was the most frequently studied modality and demonstrated significant reductions in inflammatory papules and hair density, with papule reduction ranging from 76% to 98%.
-- Combination therapy with topical eflornithine achieved the greatest treatment response, producing 96.1% papule reduction and 91.7% hair density reduction.
-- Recurrence was common, with most studies reporting progressive loss of benefit within 6 months and one long-term cohort demonstrating recurrence in 84% of patients.
+- Androgenetic alopecia (AGA) is characterized by progressive follicular miniaturization and impaired activation of hair follicle stem cells (HFSCs).
+- In a dihydrotestosterone (DHT)-induced AGA mouse model, T3-PLH promoted telogen-to-anagen transition and achieved 97.6% hair coverage recovery by day 18, showing superior efficacy compared with minoxidil treatment.
+- T3-PLH increased TGF-β3 and p-Smad2/3 fluorescence signals, promoted HFSC activation, and improved the perifollicular regenerative environment by attenuating inflammation and enhancing vascular support.
 
-[상세 내용] (초록 4개 항목 정리 — 이 논문은 전문이 아직 공개되지 않아 초록을 씁니다)
+[상세 내용] (논문 전문 6개 섹션에서 발췌)
 
-◆ 배경 — Objectives
-  · To evaluate the efficacy, recurrence, and pigmentary safety of laser and light-based therapies for Fitzpatrick (FST) IV-VI patients with pseudofolliculitis barbae (PFB).
-
-◆ 연구 방법 — Methods
-  · Following PRISMA guidelines, MEDLINE, PubMed, Embase, Web of Science, and Central were systematically searched through April 2026.
-  · Primary studies were included if they reported light or laser-based therapy outcomes for FST IV-VI patients with PFB.
-  · Two reviewers independently screened studies, extracted data, and assessed quality using the JBI tool.
-  · Due to outcome heterogeneity, results were narratively synthesized.
+◆ 배경 — Introduction
+  · Androgenetic alopecia (AGA) is the most common form of chronic hair loss, characterized by progressive follicle miniaturization and shortened anagen phase.
+  · Although androgen signaling is recognized as a major driver of AGA, growing evidence suggests that impaired regenerative signaling within the follicular microenvironment also contributes to failed hair follicle regeneration,,.
+  · Notably, hair follicle stem cells (HFSCs) remain largely preserved in balding scalp regions, which exhibit prolonged quiescence and reduced activation capacity.
 
 ◆ 주요 결과 — Results
-  · Seven studies comprising 184 patients were included.
-  · Long-pulsed neodymium:yttrium-aluminum-garnet (LP Nd:YAG, 1064 nm) laser was the most frequently studied modality and demonstrated significant reductions in inflammatory papules and hair density, with papule reduction ranging from 76% to 98%.
-  · Combination therapy with topical eflornithine achieved the greatest treatment response, producing 96.1% papule reduction and 91.7% hair density reduction.
-  · Recurrence was common, with most studies reporting progressive loss of benefit within 6 months and one long-term cohort demonstrating recurrence in 84% of patients.
-  · Pigmentary adverse events were generally mild and transient.
-  · LP Nd:YAG demonstrated a favorable safety profile when appropriate cooling and fluence adjustments were used, whereas the 810 nm diode laser exhibited a narrower safety margin in FST VI patients.
+  · Physicochemical characterization demonstrated that T3-PLH possessed average diameter of 176 nm with polydispersity index (PDI 0.13), Zeta potential of −14.7 mV, and mRNA encapsulation efficiency of 80.9% (Fig. 2c–f).
+  · (e) Confocal colocalization of the platelet-membrane shell and LNP core over time, with the corresponding Pearson's correlation coefficient (PCC; 0.61, 0.42, and 0.25 at 12, 24, and 48 h; n = 5).
+  · (e) Confocal colocalization of the platelet-membrane shell and LNP core over time, with the corresponding Pearson's correlation coefficient (PCC; 0.61, 0.42, and 0.25 at 12, 24, and 48 h; n = 5).
+  · The PCC value gradually decreased to 0.42 at 24 h and 0.25 at 48 h.
+  · (a) Representative images of the DHT-induced HFSC scratch migration assay at 0, 12, 24, and 48 h across different groups.
+  · (a) Representative images of the DHT-induced HFSC scratch migration assay at 0, 12, 24, and 48 h across different groups.
+  · Quantitative analysis further confirmed that T3-PLH achieved the highest hair recovery rate, reaching 55.7% on day 15 and 97.6% on day 18.
+  · More importantly, the proportion of proliferating HFSCs (SOX9+/Ki67+) reached 42.1%, being markedly higher than those of PBS (10.6%), T3-LNP (38.3%) and Minoxidil (23.7%) groups.
 
-◆ 결론 — Conclusion
-  · LP Nd:YAG laser is the most-supported laser modality for the management of PFB in SoC, offering meaningful clinical improvement with a favorable pigmentary safety profile.
-  · Adjunctive eflornithine may further enhance treatment efficacy.
-  · However, recurrence is common, suggesting that maintenance treatment strategies may be necessary for long-term disease control.
-  · Larger randomized controlled trials with standardized outcome measures and longer follow-up durations are needed to better characterize the efficacy and safety of these treatments in FST IV-VI populations.
+◆ 고찰 — Discussion
+  · Local delivery of TGF-β3 mRNA encapsulated within PLH promoted hair regeneration in the DHT-induced AGA model.
+  · Prolonged perifollicular retention and local protein expression were accompanied by increased HFSC proliferation, lower IL-6 expression and greater perifollicular vascularization.
+  · Building on our previous PLH platform for dermal collagen mRNA delivery, the present study extends this approach from dermal matrix repair to modulation of follicular regeneration.
+  · The rationale for delivering TGF-β3 mRNA arises from TGF-β3's role as a signal of skin-resident regulatory T cells that promotes HFSC proliferation through Smad2/3 signaling.
+
+◆ 결론 — Conclusions
+  · In summary, this study establishes a localized TGF-β3 mRNA replacement strategy to restore impaired regenerative signaling in androgenetic alopecia.
+  · Using PLH as a delivery platform, T3-PLH enabled prolonged perifollicular retention and sustained local TGF-β3 expression while reducing systemic redistribution compared with conventional LNPs.
+  · In a DHT-induced AGA model, T3-PLH promoted hair regrowth, accompanied by increased TGF-β3 and p-Smad2/3 staining, higher HFSC proliferation-associated markers, promoted telogen-to-anagen transition, reduced IL-6 expression, and enhanced perifollicular vascularization.
+
+◆ 그 밖의 내용 — Experimental section
+  · A lipid cocktail was prepared in ethanol containing SM102 (50% by weight), cholesterol (38.5%), DSPC (10%), and DMG-PEG2000 (1.5%); the mixture was passed through a 0.22 μm sterilizing filter.
+  · Fluorescence emission spectra (490–600 nm) were subsequently recorded on a Hitachi F-4600 fluorimeter at an excitation wavelength of 488 nm.
+
+◆ 그 밖의 내용 — CRediT authorship contribution statement
+  · Wenliang Xue: Writing – original draft, Visualization, Validation, Project administration, Methodology, Investigation, Formal analysis, Data curation.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 

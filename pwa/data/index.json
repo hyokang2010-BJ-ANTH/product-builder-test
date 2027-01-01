@@ -1,7 +1,20 @@
 {
-  "count": 123,
-  "updated": "2026-12-31",
+  "count": 124,
+  "updated": "2027-01-01",
   "items": [
+    {
+      "date": "2027-01-01",
+      "dir": "2027-01-01",
+      "title": "Follicle-retentive nanoparticles enable localized TGF-β3 mRNA delivery for androgenetic alopecia treatment",
+      "journal": "Materials today. Bio",
+      "source_type": "paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261371/",
+      "hook_accent": "97.6%",
+      "hook_sub": "이 숫자, 탈모 연구가 새로 내놨습니다",
+      "thumb": "2027-01-01/paper_card.png",
+      "pptx": "2027-01-01/slides.pptx",
+      "has_paper_figures": false
+    },
     {
       "date": "2026-12-31",
       "dir": "2026-12-31",
