@@ -1,51 +1,53 @@
-[훅] 97.6% 이 숫자, 탈모 연구가 새로 내놨습니다
+[훅] 50% 이 숫자, 탈모 연구가 새로 내놨습니다
 
 [논문 정보]
-제목: Follicle-retentive nanoparticles enable localized TGF-β3 mRNA delivery for androgenetic alopecia treatment
-저널: Materials today. Bio
-저자: Xue W, Jiang Y, Luo J 외
-발행: 2027 Feb
-원문: https://pubmed.ncbi.nlm.nih.gov/43261371/
+제목: Androgenetic alopecia and prostate diseases: a review of androgen signaling, 5α-reductase inhibitors, and detection bias
+저널: Frontiers in pharmacology
+저자: Xu Y, Zhang Y, Zhang G 외
+발행: 2026
+원문: https://pubmed.ncbi.nlm.nih.gov/43260783/
 
 [한눈에 보기]
-- Androgenetic alopecia (AGA) is characterized by progressive follicular miniaturization and impaired activation of hair follicle stem cells (HFSCs).
-- In a dihydrotestosterone (DHT)-induced AGA mouse model, T3-PLH promoted telogen-to-anagen transition and achieved 97.6% hair coverage recovery by day 18, showing superior efficacy compared with minoxidil treatment.
-- T3-PLH increased TGF-β3 and p-Smad2/3 fluorescence signals, promoted HFSC activation, and improved the perifollicular regenerative environment by attenuating inflammation and enhancing vascular support.
+- Background: Androgenetic alopecia (AGA) and prostate diseases share androgen-dependent biology, yet their clinical association is strongly confounded by age, metabolic syndrome, family history, and detection bias.
+- Methods: We narratively reviewed PubMed, Embase, Web of Science, Cochrane Library, and ClinicalTrials.gov from inception to Oct.10.2026, prioritizing human studies, randomized trials, meta-analyses, and clinical guidelines.
+- In the Prostate Cancer Prevention Trial and the Reduction by Dutasteride of Prostate Cancer Events (REDUCE) trial, finasteride and dutasteride reduced the risk of overall prostate cancer but were associated with a higher proportion of high-grade tumors at biopsy, and both suppress serum prostate-specific antigen by approximately 50%, complicating cancer detection.
 
-[상세 내용] (논문 전문 6개 섹션에서 발췌)
+[상세 내용] (논문 전문 9개 섹션에서 발췌)
 
 ◆ 배경 — Introduction
-  · Androgenetic alopecia (AGA) is the most common form of chronic hair loss, characterized by progressive follicle miniaturization and shortened anagen phase.
-  · Although androgen signaling is recognized as a major driver of AGA, growing evidence suggests that impaired regenerative signaling within the follicular microenvironment also contributes to failed hair follicle regeneration,,.
-  · Notably, hair follicle stem cells (HFSCs) remain largely preserved in balding scalp regions, which exhibit prolonged quiescence and reduced activation capacity.
+  · Androgenetic alopecia (AGA) is the most common form of progressive hair loss in men, affecting a substantial proportion of the adult male population and increasing steadily with age (Devjani et al., 2023).
+  · It results from androgen-dependent miniaturization of genetically susceptible scalp follicles, with a characteristic distribution over the vertex, mid-scalp, and frontal hairline (Deng et al., 2023).
+  · This is an attractive hypothesis, since both conditions can be assessed and, in the case of prostate disease, treated through the same pharmacological pathway (Wang et al., 2025; Hanelin et al., 2025).
 
-◆ 주요 결과 — Results
-  · Physicochemical characterization demonstrated that T3-PLH possessed average diameter of 176 nm with polydispersity index (PDI 0.13), Zeta potential of −14.7 mV, and mRNA encapsulation efficiency of 80.9% (Fig. 2c–f).
-  · (e) Confocal colocalization of the platelet-membrane shell and LNP core over time, with the corresponding Pearson's correlation coefficient (PCC; 0.61, 0.42, and 0.25 at 12, 24, and 48 h; n = 5).
-  · (e) Confocal colocalization of the platelet-membrane shell and LNP core over time, with the corresponding Pearson's correlation coefficient (PCC; 0.61, 0.42, and 0.25 at 12, 24, and 48 h; n = 5).
-  · The PCC value gradually decreased to 0.42 at 24 h and 0.25 at 48 h.
-  · (a) Representative images of the DHT-induced HFSC scratch migration assay at 0, 12, 24, and 48 h across different groups.
-  · (a) Representative images of the DHT-induced HFSC scratch migration assay at 0, 12, 24, and 48 h across different groups.
-  · Quantitative analysis further confirmed that T3-PLH achieved the highest hair recovery rate, reaching 55.7% on day 15 and 97.6% on day 18.
-  · More importantly, the proportion of proliferating HFSCs (SOX9+/Ki67+) reached 42.1%, being markedly higher than those of PBS (10.6%), T3-LNP (38.3%) and Minoxidil (23.7%) groups.
+◆ 그 밖의 내용 — Shared androgen biology and the limits of mechanistic plausibility
+  · In genetically susceptible scalp follicles, DHT binding to AR in dermal papilla cells drives progressive follicular miniaturization; in the prostate, AR signaling drives benign prostatic growth and, over time, contributes to carcinogenesis (Wang et al., 2025; Hanelin et al., 2025).
+  · SRD5A2 predominates in the prostate and in some follicular compartments, whereas SRD5A1 is more widely expressed, but the biochemical endpoint—local DHT synthesis—is shared (Wang et al., 2026; Ruksiriwanich et al., 2022).
 
-◆ 고찰 — Discussion
-  · Local delivery of TGF-β3 mRNA encapsulated within PLH promoted hair regeneration in the DHT-induced AGA model.
-  · Prolonged perifollicular retention and local protein expression were accompanied by increased HFSC proliferation, lower IL-6 expression and greater perifollicular vascularization.
-  · Building on our previous PLH platform for dermal collagen mRNA delivery, the present study extends this approach from dermal matrix repair to modulation of follicular regeneration.
-  · The rationale for delivering TGF-β3 mRNA arises from TGF-β3's role as a signal of skin-resident regulatory T cells that promotes HFSC proliferation through Smad2/3 signaling.
+◆ 그 밖의 내용 — Epidemiological associations between androgenetic alopecia and prostatic diseases
+  · A case-control study showed that patients with early-onset AGA had significantly larger prostate volumes than controls (29.65 vs. 20.24 mL, P < 0.0001), and International Prostate Symptom Scores (IPSS) were also significantly higher (4.93 vs. 1.23, P < 0.0001); after adjusting for confounders including age, abdominal obesity, blood glucose, and insulin, a strong association between AGA and BPH persisted (OR = 5.14, 95% CI 1.23–47.36, P = 0.041) (Arias-Santiago et al., 2012).
 
-◆ 결론 — Conclusions
-  · In summary, this study establishes a localized TGF-β3 mRNA replacement strategy to restore impaired regenerative signaling in androgenetic alopecia.
-  · Using PLH as a delivery platform, T3-PLH enabled prolonged perifollicular retention and sustained local TGF-β3 expression while reducing systemic redistribution compared with conventional LNPs.
-  · In a DHT-induced AGA model, T3-PLH promoted hair regrowth, accompanied by increased TGF-β3 and p-Smad2/3 staining, higher HFSC proliferation-associated markers, promoted telogen-to-anagen transition, reduced IL-6 expression, and enhanced perifollicular vascularization.
+◆ 그 밖의 내용 — Mendelian randomization (MR): why the evidence is inconclusive
+  · Genetically predicted MPB showed a borderline inverse association with prostate cancer (IVW: OR 0.986, 95% CI 0.974–0.999, P = 0.033), concordant across sensitivity analyses, and a nominally positive association with BPH in the weighted median analysis (OR 1.027, 95% CI 1.003–1.052, P = 0.024); no association was found with prostatitis (Wang et al., 2025).
 
-◆ 그 밖의 내용 — Experimental section
-  · A lipid cocktail was prepared in ethanol containing SM102 (50% by weight), cholesterol (38.5%), DSPC (10%), and DMG-PEG2000 (1.5%); the mixture was passed through a 0.22 μm sterilizing filter.
-  · Fluorescence emission spectra (490–600 nm) were subsequently recorded on a Hitachi F-4600 fluorimeter at an excitation wavelength of 488 nm.
+◆ 그 밖의 내용 — Pharmacology of 5α-reductase inhibitors (5ARIs)
+  · The Reduction by Dutasteride of Prostate Cancer Events (REDUCE) randomized 8,231 men aged 50–75 years with PSA 2.5–10 ng/mL and a prior negative biopsy to dutasteride 0.5 mg daily or placebo for 4 years, with protocol-mandated biopsies at 2 and 4 years (Andriole et al., 2010).
 
-◆ 그 밖의 내용 — CRediT authorship contribution statement
-  · Wenliang Xue: Writing – original draft, Visualization, Validation, Project administration, Methodology, Investigation, Formal analysis, Data curation.
+◆ 그 밖의 내용 — PSA suppression and detection bias
+  · Finasteride and dutasteride reduce serum PSA by approximately 50% after 6–12 months of therapy (Chang et al., 1995; Heinlein and Chang, 2004; Feldman and Feldman, 2001; Guess et al., 1993).
+
+◆ 그 밖의 내용 — Androgen receptor–targeted therapies (ADT)- and enzalutamide-associated alopecia
+  · Major trials such as AFFIRM, PREVAIL, PROSPER, ARCHES, and ENZAMET reported fatigue, hypertension, musculoskeletal pain, and seizures, but alopecia was not a consistent prespecified adverse event (Scher et al., 2012; Beer et al., 2014; Hussain et al., 2018; Armstrong et al., 2019; Davis et al., 2019).
+
+◆ 고찰 — Clinical implications
+  · AGA alone is not a guideline-based indication for PSA testing or prostate biopsy.
+  · Decisions about early detection should follow shared decision-making, incorporating age, family history, race, prior PSA, DRE findings, and life expectancy (Wei et al., 2023; National Comprehensive Cancer Network, 2024; Nguyen et al., 2015).
+  · Men with AGA may have greater androgen sensitivity, but this is not equivalent to a clinically actionable PCa risk.
+  · Over-screening based on hair phenotype can cause unnecessary biopsies, infection, bleeding, and overdiagnosis of indolent cancer (Nguyen et al., 2015; Higgins and Thompson, 2002).
+
+◆ 결론 — Conclusion
+  · AGA, BPH, and PCa share the AR–SRD5A–DHT axis, but their clinical relationships are heterogeneous and heavily influenced by age, race, metabolic factors, healthcare access, and detection bias. 5ARIs reduce overall PCa detection in PCPT and REDUCE but suppress PSA by about 50%, creating a persistent risk of delayed diagnosis if PSA is not adjusted.
+  · AGA may be a marker of androgen sensitivity, but current evidence does not support using AGA alone to initiate PSA screening or prostate biopsy.
+  · Men on 5ARIs for AGA require baseline and serial PSA monitoring with doubled values.
 
 [CTA] 더 자세한 내용은 원문 링크에서 확인하세요. 매일 새로운 탈모 연구, 팔로우하고 놓치지 마세요!
 
